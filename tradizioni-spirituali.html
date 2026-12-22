@@ -1101,7 +1101,7 @@ function openTradModal(id) {
   const oldImg = hero.querySelector('img'); if (oldImg) oldImg.remove();
   const oldFb = hero.querySelector('.nx-fallback'); if (oldFb) oldFb.remove();
   const heroInner = poster
-    ? `<img src="${poster}" alt="${t.title}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">${t.icon}</span></div>`
+    ? `<img loading="lazy" decoding="async" src="${poster}" alt="${t.title}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">${t.icon}</span></div>`
     : `<div class="nx-fallback"><span class="nx-fallback-icon">${t.icon}</span></div>`;
   hero.insertAdjacentHTML('afterbegin', heroInner);
 
