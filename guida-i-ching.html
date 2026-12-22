@@ -920,21 +920,9 @@ signalGooglefcPresent();
   </footer>
 
   <!-- Premium Modal -->
-  <div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="premium-title">
-    <div class="modal-overlay" onclick="closePremiumModal()"></div>
-    <div class="modal-content">
-      <h2 id="premium-title">✦ Funzione Premium</h2>
-      <p id="premium-text">Sblocca letture illimitate, interpretazioni complete e consulti avanzati.</p>
-      <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-      <button class="btn-premium-buy" id="premium-btn"
-        onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-      <button class="btn-premium-skip" id="premium-skip"
-        onclick="closePremiumModal()">Continua Gratis</button>
-    </div>
-  </div>
+  
 
   <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
   /* ── LANG Object ── */
   const LANG = {
@@ -943,11 +931,6 @@ signalGooglefcPresent();
       music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
       theme: { day: '☀️ Giorno', night: '🌙 Notte' },
       ctaExplore: '🔍 Scopri le Altre Categorie',
-      premiumTitle: '✦ Funzione Premium',
-      premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati.',
-      premiumPrice: 'Solo 4,99€ una tantum',
-      premiumBtn: 'Sblocca MYSTICA Premium',
-      premiumSkip: 'Continua Gratis',
       shareTitle: 'MYSTICA Oracoli',
       shareText: 'Scopri la guida completa all\'I Ching: storia, trigrammi, esagrammi e come consultare il Libro dei Mutamenti.',
       shareCopy: '🔗 Copia Link',
@@ -1081,11 +1064,6 @@ signalGooglefcPresent();
       music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
       theme: { day: '☀️ Day', night: '🌙 Night' },
       ctaExplore: '🔍 Explore Other Categories',
-      premiumTitle: '✦ Premium Feature',
-      premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations.',
-      premiumPrice: 'Only €4.99 one-time',
-      premiumBtn: 'Unlock MYSTICA Premium',
-      premiumSkip: 'Continue Free',
       shareTitle: 'MYSTICA Oracles',
       shareText: 'Discover the complete guide to the I Ching: history, trigrams, hexagrams and how to consult the Book of Changes.',
       shareCopy: '🔗 Copy Link',
@@ -1194,11 +1172,6 @@ signalGooglefcPresent();
       music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
       theme: { day: '☀️ Día', night: '🌙 Noche' },
       ctaExplore: '🔍 Explorar Otras Categorías',
-      premiumTitle: '✦ Función Premium',
-      premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas.',
-      premiumPrice: 'Solo 4,99€ pago único',
-      premiumBtn: 'Desbloquear MYSTICA Premium',
-      premiumSkip: 'Continuar Gratis',
       shareTitle: 'MYSTICA Oráculos',
       shareText: 'Descubre la guía completa del I Ching: historia, trigramas, hexagramas y cómo consultar el Libro de los Cambios.',
       shareCopy: '🔗 Copiar Enlace',
@@ -1558,20 +1531,8 @@ signalGooglefcPresent();
   });
 
   /* ── Premium Gate ── */
-  function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-    return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-  }
+  
+function isPremium(){return true;}
   function requirePremium() {
     if (isPremium()) return true;
     document.getElementById('premiumModal')?.classList.add('show');
@@ -1621,5 +1582,9 @@ function isPremium() {
       b.classList.toggle('active', b.dataset.lang === currentLang));
   });
   </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

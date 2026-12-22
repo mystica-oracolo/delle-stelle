@@ -74,7 +74,7 @@ signalGooglefcPresent();
       "name": "MYSTICA è davvero gratuita?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì, le funzioni base sono gratuite e senza limiti. Solo alcune funzioni avanzate richiedono lo sblocco Premium con un pagamento una tantum di 4,99€."
+        "text": "Sì, le funzioni base sono gratuite e senza limiti. Tutte le funzioni sono gratuite e senza limiti."
       }
     },
     {
@@ -385,7 +385,7 @@ p{margin-bottom:14px;color:var(--text);opacity:.9}
   <div class="hero">
     <span class="hero-icon" aria-hidden="true">🔮</span>
     <h2 id="hero-title">Chi Sono</h2>
-    <p id="hero-text">MYSTICA è la web app gratuita di divinazione e astrologia più completa in italiano. Nata dalla passione per il mistico e l'esoterico, è pensata per chiunque voglia esplorare il mondo degli oracoli senza barriere.</p>
+    <p id="hero-text">MYSTICA è una web app gratuita di divinazione e astrologia in italiano. Nata dalla passione per il mistico e l'esoterico, è pensata per chiunque voglia esplorare il mondo degli oracoli senza barriere.</p>
   </div>
 
   <section aria-labelledby="mission-title">
@@ -548,7 +548,7 @@ p{margin-bottom:14px;color:var(--text);opacity:.9}
         <span class="faq-icon" aria-hidden="true">+</span>
       </button>
       <div class="faq-answer" id="faq-ans-1" hidden="">
-        <p>Sì, MYSTICA è gratuita nella sua funzione base: tarocchi, oroscopo, I Ching, rune e la maggior parte degli oracoli sono accessibili senza costi e senza limiti di utilizzo. Alcune funzioni avanzate — come letture estese a 5+ carte, interpretazioni complete o lo storico illimitato — richiedono lo sblocco di MYSTICA Premium con un pagamento una tantum di 4,99€, senza abbonamenti ricorrenti.</p>
+        <p>Sì, MYSTICA è gratuita nella sua funzione base: tarocchi, oroscopo, I Ching, rune e la maggior parte degli oracoli sono accessibili senza costi e senza limiti di utilizzo. Tutte le funzioni, comprese letture estese e interpretazioni complete, sono gratuite e senza limiti.</p>
       </div>
     </div>
   
@@ -602,20 +602,9 @@ p{margin-bottom:14px;color:var(--text);opacity:.9}
   <p id="footer-disclaimer" class="footer-disclaimer">MYSTICA offre contenuti a scopo di intrattenimento, riflessione personale e approfondimento culturale. Non sostituisce consulenza medica, psicologica, legale o finanziaria professionale.</p>
 </footer>
 
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca letture illimitate, interpretazioni complete e consulti avanzati.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════
    MYSTICA Oracoli — about.html
@@ -640,11 +629,6 @@ const LANG = {
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Scopri MYSTICA, l\'oracolo gratuito che unisce tarocchi, oroscopo, I Ching e oltre 25 tradizioni esoteriche ✦',
     shareLabel: 'Condividi',
@@ -673,14 +657,14 @@ const LANG = {
       htmlLang: 'it',
       faqLD: [
         { q: 'Chi ha creato MYSTICA?', a: 'MYSTICA è stato ideato da Giovanni Petrolese, fondatore di Petro Corporation, laureato in Scienze Giuridiche con formazione in Criminologia e studioso delle tradizioni esoteriche occidentali.' },
-        { q: 'MYSTICA è davvero gratuita?', a: 'Sì, le funzioni base sono gratuite e senza limiti. Solo alcune funzioni avanzate richiedono lo sblocco Premium con un pagamento una tantum di 4,99€.' },
+        { q: 'MYSTICA è davvero gratuita?', a: 'Sì, le funzioni base sono gratuite e senza limiti. Tutte le funzioni sono gratuite e senza limiti.' },
         { q: 'Serve registrarsi per usare MYSTICA?', a: 'No, MYSTICA non richiede registrazione né account. Tutte le funzioni gratuite sono accessibili direttamente dal browser.' },
         { q: 'MYSTICA sostituisce un consulto professionale?', a: 'No, gli strumenti di MYSTICA sono spunti di riflessione personale, non sostituti di consulenza medica, psicologica, legale o finanziaria.' },
         { q: 'Come vengono trattati i miei dati personali?', a: 'I dati vengono salvati solo localmente nel tuo browser tramite localStorage e sessionStorage, senza trasmissione a terze parti.' }
       ]
     },
     heroTitle: 'Chi Sono',
-    heroText: 'MYSTICA è la web app gratuita di divinazione e astrologia più completa in italiano. Nata dalla passione per il mistico e l\'esoterico, è pensata per chiunque voglia esplorare il mondo degli oracoli senza barriere.',
+    heroText: 'MYSTICA è una web app gratuita di divinazione e astrologia in italiano. Nata dalla passione per il mistico e l\'esoterico, è pensata per chiunque voglia esplorare il mondo degli oracoli senza barriere.',
     missionTitle: 'La Nostra Missione',
     missionP1: 'MYSTICA nasce con un obiettivo preciso: rendere la divinazione, l\'astrologia e le tradizioni esoteriche accessibili a tutti, gratuitamente, in lingua italiana. Crediamo che la conoscenza di sé attraverso gli strumenti del mistico — tarocchi, oroscopo, rune, I Ching — sia un diritto, non un privilegio.',
     missionP2: 'In un panorama dominato da app a pagamento, abbonamenti ricorrenti e muri di registrazione, MYSTICA offre un\'alternativa completa e gratuita: oltre 25 oracoli, tarocchi con 78 carte, oroscopo personalizzato, I Ching con 64 esagrammi, rune norrene, numerologia e molto altro — tutto accessibile da browser, senza scaricare nulla, senza creare un account.',
@@ -752,7 +736,7 @@ const LANG = {
     faqTitle: 'Domande Frequenti',
     faq: [
       { q: 'Chi ha creato MYSTICA?', a: 'MYSTICA è stato ideato e sviluppato da Giovanni Petrolese, fondatore di Petro Corporation, laureato in Scienze Giuridiche con formazione in Criminologia e da anni studioso delle tradizioni esoteriche occidentali. Il progetto nasce dalla volontà di unire rigore nella ricerca e passione per il simbolismo, offrendo contenuti seri e documentati a chi si avvicina alla divinazione. Puoi leggere la sua storia completa nella sezione dedicata di questa pagina.' },
-      { q: 'MYSTICA è davvero gratuita?', a: 'Sì, MYSTICA è gratuita nella sua funzione base: tarocchi, oroscopo, I Ching, rune e la maggior parte degli oracoli sono accessibili senza costi e senza limiti di utilizzo. Alcune funzioni avanzate — come letture estese a 5+ carte, interpretazioni complete o lo storico illimitato — richiedono lo sblocco di MYSTICA Premium con un pagamento una tantum di 4,99€, senza abbonamenti ricorrenti.' },
+      { q: 'MYSTICA è davvero gratuita?', a: 'Sì, MYSTICA è gratuita nella sua funzione base: tarocchi, oroscopo, I Ching, rune e la maggior parte degli oracoli sono accessibili senza costi e senza limiti di utilizzo. Tutte le funzioni, comprese letture estese e interpretazioni complete, sono gratuite e senza limiti.' },
       { q: 'Serve registrarsi per usare MYSTICA?', a: 'No, MYSTICA non richiede alcuna registrazione né la creazione di un account. Puoi accedere a tutte le funzioni gratuite direttamente dal browser, su smartphone, tablet o computer. Le preferenze come lingua e tema vengono salvate localmente sul tuo dispositivo, senza che i tuoi dati personali vengano trasmessi o archiviati sui nostri server.' },
       { q: 'MYSTICA sostituisce un consulto professionale?', a: 'No. Gli strumenti offerti da MYSTICA — tarocchi, oroscopo, numerologia e gli altri oracoli — sono pensati come spunti di riflessione personale e approfondimento culturale delle tradizioni esoteriche, non come sostituti di un parere medico, psicologico, legale o finanziario professionale. In presenza di decisioni importanti, ti consigliamo sempre di consultare un professionista qualificato.' },
       { q: 'Come vengono trattati i miei dati personali?', a: 'I dati generati durante l\'utilizzo di MYSTICA — come le preferenze di lingua, tema e lo storico delle letture — vengono salvati esclusivamente in locale, tramite localStorage e sessionStorage del tuo browser, e non vengono trasmessi né condivisi con terze parti. Per ulteriori dettagli puoi consultare la nostra Privacy Policy.' }
@@ -791,11 +775,6 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'Discover MYSTICA, the free oracle combining tarot, horoscope, I Ching and 25+ esoteric traditions ✦',
     shareLabel: 'Share',
@@ -824,7 +803,7 @@ const LANG = {
       htmlLang: 'en',
       faqLD: [
         { q: 'Who created MYSTICA?', a: 'MYSTICA was created by Giovanni Petrolese, founder of Petro Corporation, a graduate in Legal Sciences with training in Criminology and a longtime scholar of Western esoteric traditions.' },
-        { q: 'Is MYSTICA really free?', a: 'Yes, core features are free with no limits. Only some advanced features require a one-time Premium unlock of €4.99.' },
+        { q: 'Is MYSTICA really free?', a: 'Yes, core features are free with no limits. All features are free with no limits.' },
         { q: 'Do I need to register to use MYSTICA?', a: 'No, MYSTICA requires no registration or account. All free features are accessible directly from your browser.' },
         { q: 'Does MYSTICA replace professional consultation?', a: 'No, MYSTICA\'s tools are meant for personal reflection, not as substitutes for medical, psychological, legal or financial advice.' },
         { q: 'How is my personal data handled?', a: 'Data is stored only locally in your browser via localStorage and sessionStorage, and is never transmitted to third parties.' }
@@ -903,7 +882,7 @@ const LANG = {
     faqTitle: 'Frequently Asked Questions',
     faq: [
       { q: 'Who created MYSTICA?', a: 'MYSTICA was conceived and developed by Giovanni Petrolese, founder of Petro Corporation. He holds a degree in Legal Sciences with specialist training in Criminology and has spent years studying Western esoteric traditions. The project unites rigorous research with a genuine passion for symbolism, offering serious, well-documented content to anyone approaching divination. His full story is available in the dedicated section of this page.' },
-      { q: 'Is MYSTICA really free?', a: 'Yes, MYSTICA\'s core features are completely free: tarot, horoscope, I Ching, runes and most oracles can be used without cost or usage limits. Some advanced features — extended 5+ card spreads, full interpretations, unlimited history — require unlocking MYSTICA Premium with a one-time payment of €4.99, with no recurring subscription.' },
+      { q: 'Is MYSTICA really free?', a: 'Yes, MYSTICA\'s core features are completely free: tarot, horoscope, I Ching, runes and most oracles can be used without cost or usage limits.
       { q: 'Do I need to register to use MYSTICA?', a: 'No, MYSTICA requires no registration and no account creation. You can access every free feature directly from your browser, on smartphone, tablet or computer. Preferences like language and theme are saved locally on your device, and no personal data is transmitted to or stored on our servers.' },
       { q: 'Does MYSTICA replace professional consultation?', a: 'No. The tools MYSTICA offers — tarot, horoscope, numerology and the other oracles — are meant as prompts for personal reflection and cultural exploration of esoteric traditions, not as substitutes for professional medical, psychological, legal or financial advice. For important decisions, always consult a qualified professional.' },
       { q: 'How is my personal data handled?', a: 'Data generated while using MYSTICA — such as language, theme preferences and reading history — is stored exclusively on your device via your browser\'s localStorage and sessionStorage, and is never transmitted to or shared with third parties. See our Privacy Policy for further details.' }
@@ -942,11 +921,6 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Descubre MYSTICA, el oráculo gratuito que une tarot, horóscopo, I Ching y más de 25 tradiciones esotéricas ✦',
     shareLabel: 'Compartir',
@@ -975,7 +949,7 @@ const LANG = {
       htmlLang: 'es',
       faqLD: [
         { q: '¿Quién creó MYSTICA?', a: 'MYSTICA fue creado por Giovanni Petrolese, fundador de Petro Corporation, licenciado en Ciencias Jurídicas con formación en Criminología y estudioso de las tradiciones esotéricas occidentales.' },
-        { q: '¿MYSTICA es realmente gratuita?', a: 'Sí, las funciones principales son gratuitas y sin límites. Solo algunas funciones avanzadas requieren el desbloqueo Premium con un pago único de 4,99€.' },
+        { q: '¿MYSTICA es realmente gratuita?', a: 'Sí, las funciones principales son gratuitas y sin límites. Todas las funciones son gratuitas y sin límites.' },
         { q: '¿Es necesario registrarse para usar MYSTICA?', a: 'No, MYSTICA no requiere registro ni cuenta. Todas las funciones gratuitas son accesibles directamente desde el navegador.' },
         { q: '¿MYSTICA sustituye una consulta profesional?', a: 'No, las herramientas de MYSTICA son estímulos de reflexión personal, no sustitutos de asesoramiento médico, psicológico, legal o financiero.' },
         { q: '¿Cómo se tratan mis datos personales?', a: 'Los datos se guardan solo localmente en tu navegador mediante localStorage y sessionStorage, sin transmisión a terceros.' }
@@ -1054,7 +1028,7 @@ const LANG = {
     faqTitle: 'Preguntas Frecuentes',
     faq: [
       { q: '¿Quién creó MYSTICA?', a: 'MYSTICA fue ideado y desarrollado por Giovanni Petrolese, fundador de Petro Corporation. Es licenciado en Ciencias Jurídicas con formación especializada en Criminología y lleva años estudiando las tradiciones esotéricas occidentales. El proyecto une el rigor de la investigación con una auténtica pasión por el simbolismo, ofreciendo contenidos serios y documentados. Puedes leer su historia completa en la sección dedicada de esta página.' },
-      { q: '¿MYSTICA es realmente gratuita?', a: 'Sí, las funciones principales de MYSTICA son totalmente gratuitas: tarot, horóscopo, I Ching, runas y la mayoría de los oráculos son accesibles sin coste ni límites de uso. Algunas funciones avanzadas —tiradas ampliadas de 5+ cartas, interpretaciones completas, historial ilimitado— requieren desbloquear MYSTICA Premium con un pago único de 4,99€, sin suscripciones recurrentes.' },
+      { q: '¿MYSTICA es realmente gratuita?', a: 'Sí, las funciones principales de MYSTICA son totalmente gratuitas: tarot, horóscopo, I Ching, runas y la mayoría de los oráculos son accesibles sin coste ni límites de uso.
       { q: '¿Es necesario registrarse para usar MYSTICA?', a: 'No, MYSTICA no requiere ningún registro ni la creación de una cuenta. Puedes acceder a todas las funciones gratuitas directamente desde el navegador, en smartphone, tablet u ordenador. Las preferencias como idioma y tema se guardan localmente en tu dispositivo, sin que tus datos personales se transmitan o almacenen en nuestros servidores.' },
       { q: '¿MYSTICA sustituye una consulta profesional?', a: 'No. Las herramientas que ofrece MYSTICA —tarot, horóscopo, numerología y demás oráculos— están pensadas como estímulos de reflexión personal y profundización cultural en las tradiciones esotéricas, no como sustitutos de un consejo médico, psicológico, legal o financiero profesional. Ante decisiones importantes, consulta siempre a un profesional cualificado.' },
       { q: '¿Cómo se tratan mis datos personales?', a: 'Los datos generados al usar MYSTICA —como las preferencias de idioma, tema e historial de lecturas— se guardan exclusivamente en local, mediante localStorage y sessionStorage de tu navegador, y no se transmiten ni se comparten con terceros. Para más detalles, consulta nuestra Política de Privacidad.' }
@@ -1316,20 +1290,8 @@ function applyTheme(isDay) {
 document.getElementById('themeToggle')?.addEventListener('click', () => { isDayMode = !isDayMode; applyTheme(isDayMode); });
 
 /* ── Premium Gate (nessuna funzione della pagina è gated: about.html è sempre libera) ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 function requirePremium(actionType) {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1406,5 +1368,9 @@ document.addEventListener('DOMContentLoaded', () => {
     b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

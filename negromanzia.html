@@ -863,30 +863,19 @@ main { display: block; }
       <a href="./about.html" id="footerAbout">Chi Siamo</a>
       <a href="./privacy.html" id="footerPrivacy">Privacy</a>
     </div>
-    <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+    <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
     <p id="footer-disclaimer" class="footer-disclaimer">Contenuto a scopo informativo, culturale e di intrattenimento. La Negromanzia Etica qui presentata non sostituisce consulenza medica, psicologica o legale.</p>
   </footer>
 
 </div>
 
 <!-- PREMIUM MODAL -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca letture illimitate dei Reami, storico delle consultazioni e approfondimenti rituali avanzati sulla Negromanzia Etica.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <!-- TOAST -->
 <div id="toastEl" class="toast" role="status" aria-live="polite"></div>
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════
    PARTICLES (decorativo)
@@ -920,17 +909,12 @@ const LANG = {
     music: { on: '🎵', off: '🔇' },
     theme: { day: '☀️', night: '🌙' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate dei Reami, storico delle consultazioni e approfondimenti rituali avanzati sulla Negromanzia Etica.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Ho consultato l\'Oracolo dei Reami sulla Negromanzia Etica di MYSTICA — un dialogo rispettoso con l\'invisibile. Provalo anche tu!',
     shareBtnLabel: 'Condividi',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Contenuto a scopo informativo, culturale e di intrattenimento. La Negromanzia Etica qui presentata non sostituisce consulenza medica, psicologica o legale.',
     footerHome: 'Home', footerContatti: 'Contatti', footerAbout: 'Chi Siamo', footerPrivacy: 'Privacy',
     heroSub: 'Arte dei Confini — Dialogo Etico con l\'Invisibile',
@@ -1017,17 +1001,12 @@ const LANG = {
     music: { on: '🎵', off: '🔇' },
     theme: { day: '☀️', night: '🌙' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited Realm readings, a full consultation history, and advanced ritual insights on Ethical Necromancy.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'I just consulted the Realm Oracle on MYSTICA\'s Ethical Necromancy — a respectful dialogue with the unseen. Try it yourself!',
     shareBtnLabel: 'Share',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Content for informational, cultural and entertainment purposes. The Ethical Necromancy presented here does not replace medical, psychological or legal advice.',
     footerHome: 'Home', footerContatti: 'Contact', footerAbout: 'About Us', footerPrivacy: 'Privacy',
     heroSub: 'The Art of Thresholds — An Ethical Dialogue with the Unseen',
@@ -1114,17 +1093,12 @@ const LANG = {
     music: { on: '🎵', off: '🔇' },
     theme: { day: '☀️', night: '🌙' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas de los Reinos, historial completo de consultas y contenidos rituales avanzados sobre la Necromancia Ética.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Acabo de consultar el Oráculo de los Reinos sobre la Necromancia Ética de MYSTICA — un diálogo respetuoso con lo invisible. ¡Pruébalo tú también!',
     shareBtnLabel: 'Compartir',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Contenido con fines informativos, culturales y de entretenimiento. La Necromancia Ética aquí presentada no sustituye el asesoramiento médico, psicológico o legal.',
     footerHome: 'Inicio', footerContatti: 'Contacto', footerAbout: 'Quiénes Somos', footerPrivacy: 'Privacidad',
     heroSub: 'El Arte de los Umbrales — Diálogo Ético con lo Invisible',
@@ -1404,18 +1378,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => { isDayM
 /* ══════════════════════════════════════════════════
    Premium Gate
    ══════════════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 function requirePremium(actionType) {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1698,5 +1662,9 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

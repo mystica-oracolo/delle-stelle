@@ -395,7 +395,7 @@ body.light-mode .unified-block.active{background:rgba(139,105,20,0.08);border-co
           "name": "L'oroscopo giornaliero di MYSTICA è gratuito?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sì, la lettura base con le sfere di Amore, Lavoro e Salute è gratuita. La versione Premium sblocca la Fortuna completa e la Guida Mistica del giorno."
+            "text": "Sì, la lettura base con le sfere di Amore, Lavoro e Salute è gratuita. La versione completa include la Fortuna completa e la Guida Mistica del giorno."
           }
         }
       ]
@@ -610,41 +610,13 @@ body.light-mode .unified-block.active{background:rgba(139,105,20,0.08);border-co
         <!-- PREMIUM: Fortuna — anteprima + gate -->
         <div class="tab-content" id="tabContentFortuna">
           <div class="tab-title">🍀 <span id="i18nFortunaTitle">Fortuna del Giorno</span></div>
-          <div class="premium-wrap" id="fortunaWrap">
-            <div class="premium-preview" id="fortunaPreview">
-              <p class="tab-text" id="tcFortuna"></p>
-              <div class="lucky-strip" id="luckyStrip"></div>
-            </div>
-            <div class="premium-overlay" id="fortunaOverlay">
-              <div style="text-align:center">
-                <div style="font-size:22px">🔒</div>
-                <div style="font-family:'Cinzel',serif;font-size:11px;color:var(--gold);letter-spacing:1px" id="i18nUnlockFortuna">Sblocca Fortuna completa</div>
-              </div>
-              <a href="#" onclick="openStripeCheckout();return false;" class="btn-premium" id="i18nPremiumCta">✦ MYSTICA Premium · 4,99€</a>
-              <button class="premium-dismiss" onclick="dismissPremium('fortuna')" id="i18nDismiss">Continua senza Premium</button>
-            </div>
-          </div>
+          
         </div>
 
         <!-- PREMIUM: Mistico -->
         <div class="tab-content" id="tabContentMistico">
           <div class="tab-title">🔮 <span id="i18nMisticoTitle">Guida Mistica</span></div>
-          <div class="premium-wrap" id="misticoWrap">
-            <div class="premium-preview" id="misticoPreview">
-              <div class="tab-title" style="margin-top:12px">💎 <span id="i18nPietreTitle">Pietre del Segno</span></div>
-              <div class="stones-list" id="stonesList"></div>
-              <div class="tab-title" style="margin-top:14px">🗝️ <span id="i18nOggettiTitle">Oggetti Magici</span></div>
-              <div class="objects-list" id="objectsList"></div>
-            </div>
-            <div class="premium-overlay" id="misticoOverlay">
-              <div style="text-align:center">
-                <div style="font-size:22px">🔒</div>
-                <div style="font-family:'Cinzel',serif;font-size:11px;color:var(--gold);letter-spacing:1px" id="i18nUnlockMistico">Sblocca Guida Mistica</div>
-              </div>
-              <a href="#" onclick="openStripeCheckout();return false;" class="btn-premium">✦ MYSTICA Premium · 4,99€</a>
-              <button class="premium-dismiss" onclick="dismissPremium('mistico')" id="i18nDismiss2">Continua senza Premium</button>
-            </div>
-          </div>
+          
         </div>
       </div>
 
@@ -701,7 +673,7 @@ body.light-mode .unified-block.active{background:rgba(139,105,20,0.08);border-co
       <a href="./index.html">MYSTICA</a> ·
       <a href="./privacy.html">Privacy</a> ·
       <a href="./termini.html">Termini</a><br>
-      <span id="i18nFooter">© 2025 PetroCorporation · Dott. Petrolese Giovanni</span>
+      <span id="i18nFooter">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</span>
     </div>
 
   </div>
@@ -710,7 +682,6 @@ body.light-mode .unified-block.active{background:rgba(139,105,20,0.08);border-co
 <div class="toast" id="toast"></div>
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 // ═══════════════════════════════════════════════
 // I18N — Traduzioni complete
@@ -727,7 +698,6 @@ const I18N = {
     i18nMisticoTitle:'Guida Mistica', i18nPietreTitle:'Pietre del Segno', i18nOggettiTitle:'Oggetti Magici',
     i18nAdviceTitle:'Messaggio delle Stelle', i18nGeneralTitle:'Energia del Giorno', i18nMoodTitle:'Energia di Oggi',
     i18nUnlockFortuna:'Sblocca Fortuna completa', i18nUnlockMistico:'Sblocca Guida Mistica',
-    i18nPremiumCta:'✦ MYSTICA Premium · 4,99€',
     i18nDismiss:'Continua senza Premium', i18nDismiss2:'Continua senza Premium',
     i18nBtnSave:'💾 Salva', i18nBtnShare:'🔮 Condividi', i18nBtnBack:'↩ Segni',
     i18nSeoTitle:"Guida all'Oroscopo",
@@ -752,7 +722,7 @@ const I18N = {
     i18nFaqA5:"L'astrologia occidentale usa lo zodiaco tropicale, ancorato alle stagioni. A causa della precessione degli equinozi, scoperta da Ipparco di Nicea nel II secolo a.C., lo zodiaco astronomico si è disallineato da quello tropicale usato negli oroscopi.",
     i18nFaqQ6:'Posso fidarmi scientificamente dell\'oroscopo?',
     i18nFaqA6:"L'astrologia non è riconosciuta come scienza dalla comunità scientifica, poiché non esiste un meccanismo fisico verificabile che collega le posizioni planetarie ai destini individuali. MYSTICA propone l'oroscopo come strumento di riflessione simbolica e introspezione, non come previsione scientifica.",
-    i18nFooter:'© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    i18nFooter:'© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     i18nToastSaved:'📚 Oroscopo salvato ✨', i18nToastCopied:'📋 Oroscopo copiato!',
     i18nMoodAmore:'Amore', i18nMoodLavoro:'Lavoro', i18nMoodSalute:'Salute',
     i18nLuckyNum:'Numero Fortunato', i18nLuckyColor:'Colore', i18nLuckyDay:'Giorno Potere', i18nLuckyPlanet:'Pianeta',
@@ -771,7 +741,6 @@ const I18N = {
     i18nMisticoTitle:'Mystic Guide', i18nPietreTitle:'Sign Stones', i18nOggettiTitle:'Magic Objects',
     i18nAdviceTitle:'Message from the Stars', i18nGeneralTitle:"Today's Energy", i18nMoodTitle:"Today's Mood",
     i18nUnlockFortuna:'Unlock Full Fortune', i18nUnlockMistico:'Unlock Mystic Guide',
-    i18nPremiumCta:'✦ MYSTICA Premium · €4.99',
     i18nDismiss:'Continue without Premium', i18nDismiss2:'Continue without Premium',
     i18nBtnSave:'💾 Save', i18nBtnShare:'🔮 Share', i18nBtnBack:'↩ Signs',
     i18nSeoTitle:'Horoscope Guide',
@@ -796,7 +765,7 @@ const I18N = {
     i18nFaqA5:"Western astrology uses the tropical zodiac, anchored to the seasons. Due to the precession of the equinoxes, discovered by Hipparchus of Nicaea in the 2nd century BC, the astronomical zodiac has drifted away from the tropical zodiac used in horoscopes.",
     i18nFaqQ6:'Can I scientifically trust the horoscope?',
     i18nFaqA6:"Astrology is not recognized as a science by the scientific community, since no verifiable physical mechanism links planetary positions to individual fates. MYSTICA offers the horoscope as a tool for symbolic reflection and introspection, not as scientific prediction.",
-    i18nFooter:'© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    i18nFooter:'© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     i18nToastSaved:'📚 Horoscope saved ✨', i18nToastCopied:'📋 Horoscope copied!',
     i18nMoodAmore:'Love', i18nMoodLavoro:'Work', i18nMoodSalute:'Health',
     i18nLuckyNum:'Lucky Number', i18nLuckyColor:'Color', i18nLuckyDay:'Power Day', i18nLuckyPlanet:'Planet',
@@ -815,7 +784,6 @@ const I18N = {
     i18nMisticoTitle:'Guía Mística', i18nPietreTitle:'Piedras del Signo', i18nOggettiTitle:'Objetos Mágicos',
     i18nAdviceTitle:'Mensaje de las Estrellas', i18nGeneralTitle:'Energía del Día', i18nMoodTitle:'Energía de Hoy',
     i18nUnlockFortuna:'Desbloquea Fortuna completa', i18nUnlockMistico:'Desbloquea Guía Mística',
-    i18nPremiumCta:'✦ MYSTICA Premium · 4,99€',
     i18nDismiss:'Continuar sin Premium', i18nDismiss2:'Continuar sin Premium',
     i18nBtnSave:'💾 Guardar', i18nBtnShare:'🔮 Compartir', i18nBtnBack:'↩ Signos',
     i18nSeoTitle:'Guía del Horóscopo',
@@ -840,7 +808,7 @@ const I18N = {
     i18nFaqA5:"La astrología occidental usa el zodíaco tropical, anclado a las estaciones. Por la precesión de los equinoccios, descubierta por Hiparco de Nicea en el siglo II a.C., el zodíaco astronómico se ha desalineado del zodíaco tropical usado en los horóscopos.",
     i18nFaqQ6:'¿Puedo confiar científicamente en el horóscopo?',
     i18nFaqA6:"La astrología no está reconocida como ciencia por la comunidad científica, ya que no existe un mecanismo físico verificable que conecte las posiciones planetarias con los destinos individuales. MYSTICA propone el horóscopo como herramienta de reflexión simbólica, no como predicción científica.",
-    i18nFooter:'© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    i18nFooter:'© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     i18nToastSaved:'📚 Horóscopo guardado ✨', i18nToastCopied:'📋 Horóscopo copiado!',
     i18nMoodAmore:'Amor', i18nMoodLavoro:'Trabajo', i18nMoodSalute:'Salud',
     i18nLuckyNum:'Número Suerte', i18nLuckyColor:'Color', i18nLuckyDay:'Día Poder', i18nLuckyPlanet:'Planeta',
@@ -1149,17 +1117,7 @@ function toast(msg) {
 // ═══════════════════════════════════════════════
 // PREMIUM checkout — collega il pagamento all'account
 // ═══════════════════════════════════════════════
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
+
 
 // ═══════════════════════════════════════════════
 // PREMIUM gate — dismiss mostra contenuto completo
@@ -1548,5 +1506,9 @@ function toggleFAQ(btn) {
 
 window.addEventListener('DOMContentLoaded', init);
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

@@ -867,7 +867,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
         <span class="faq-icon" aria-hidden="true">+</span>
       </button>
       <div class="faq-answer" id="faq-ans-4" hidden="">
-        <p>Sì. Il profilo numerologico completo include: Sentiero di Vita, Numero del Destino, Numero dell'Anima (solo vocali del nome), Numero della Personalità (solo consonanti), Anno Personale. Ognuno rivela un aspetto diverso. Con il Premium MYSTICA puoi calcolarli tutti insieme.</p>
+        <p>Sì. Il profilo numerologico completo include: Sentiero di Vita, Numero del Destino, Numero dell'Anima (solo vocali del nome), Numero della Personalità (solo consonanti), Anno Personale. Ognuno rivela un aspetto diverso. Su MYSTICA puoi calcolarli tutti insieme gratuitamente.</p>
       </div>
     </div>
   
@@ -937,28 +937,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
     <a href="./about.html">Chi Siamo</a>
     <a href="./privacy.html">Privacy</a>
   </nav>
-  <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">La numerologia ha finalità di autoconoscenza e intrattenimento. Non sostituisce consulenze professionali mediche, legali o finanziarie.</p>
 </footer>
 
 <!-- ── PREMIUM MODAL ── -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca letture illimitate, interpretazioni complete e consulti avanzati.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <p style="margin-top:10px;font-family:Crimson Pro,serif;font-size:.78rem;color:rgba(184,178,209,.7);line-height:1.5;">Hai già acquistato? Accedi con lo stesso account usato per il pagamento: il Premium si sblocca da solo, su ogni dispositivo.</p>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
-
-
 <script>
 /* ══════════════════════════════════════════
    LANG OBJECT — IT · EN · ES
@@ -969,18 +955,13 @@ const LANG = {
     back: '← Torna alla Home',
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Ho calcolato il mio numero numerologico su MYSTICA 🔢 Scopri il tuo: https://mysticaoracoli.it/numerologia.html',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
     shareBtn: 'Condividi',
     shareAria: 'Condividi questa pagina',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'La numerologia ha finalità di autoconoscenza e intrattenimento. Non sostituisce consulenze professionali mediche, legali o finanziarie.',
     ctaExplore: '🔍 Scopri le Altre Categorie',
     pageTitle: '🔢 NUMEROLOGIA',
@@ -1084,8 +1065,6 @@ const LANG = {
     linkGK: '→ Gene Keys',
     linkCB: '→ Cabala e Gematria',
     // ── Premium upsell ──
-    premiumUpsellTitle: '✦ Vuoi Sapere di Più?',
-    premiumUpsellDesc: 'Sblocca il tuo profilo numerologico completo con MYSTICA Premium.',
     btnAnnoPersonale: '📅 Calcola il tuo Anno Personale',
     btnProfiloCompleto: '🔮 Profilo Numerologico Completo',
     btnCompatibilita: '💑 Compatibilità Numerologica',
@@ -1119,7 +1098,7 @@ const LANG = {
       { q: 'Cosa sono i Numeri Maestro?', a: 'I Numeri Maestro (11, 22, 33) sono vibrazioni elevate che non vengono ridotte. L\'11 porta intuizione estrema e sensibilità psichica. Il 22 ha la capacità di costruire opere che durano nel tempo. Il 33 è il Maestro Guaritore, con una vocazione al servizio compassionevole. Portano grandi doni e grandi sfide.' },
       { q: 'Qual è la differenza tra Sentiero di Vita e Destino?', a: 'Il Numero del Sentiero di Vita (dalla data di nascita) rappresenta la lezione karmica principale e il percorso generale della vita. Il Numero del Destino (dal nome) rivela i talenti naturali e come ti esprimi nel mondo. Insieme formano un ritratto numerologico completo.' },
       { q: 'La numerologia pitagorica è diversa da quella caldea?', a: 'Sì. La pitagorica assegna i numeri 1-9 in sequenza ciclica alle lettere ed è la più usata in Occidente. La caldea, più antica (Babilonia 4000 a.C.), usa un sistema diverso e considera il 9 un numero talmente sacro da non assegnarlo direttamente alle lettere. MYSTICA usa il sistema pitagorico.' },
-      { q: 'Posso avere più numeri importanti?', a: 'Sì. Il profilo numerologico completo include: Sentiero di Vita, Numero del Destino, Numero dell\'Anima (solo vocali del nome), Numero della Personalità (solo consonanti), Anno Personale. Ognuno rivela un aspetto diverso. Con il Premium MYSTICA puoi calcolarli tutti insieme.' },
+      { q: 'Posso avere più numeri importanti?', a: 'Sì. Il profilo numerologico completo include: Sentiero di Vita, Numero del Destino, Numero dell\'Anima (solo vocali del nome), Numero della Personalità (solo consonanti), Anno Personale. Ognuno rivela un aspetto diverso. Su MYSTICA puoi calcolarli tutti insieme gratuitamente.' },
       { q: 'Il numero cambia se cambio nome?', a: 'Il Numero del Sentiero di Vita (dalla data di nascita) non cambia mai. Il Numero del Destino può cambiare se cambi il tuo nome legale. Molti numerologi considerano valido anche il nome adottato nella vita quotidiana accanto al nome di nascita, come un\'energia aggiuntiva.' }
     ],
     seo: {
@@ -1146,18 +1125,13 @@ const LANG = {
     back: '← Back to Home',
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'I calculated my numerology number on MYSTICA 🔢 Discover yours: https://mysticaoracoli.it/numerologia.html',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
     shareBtn: 'Share',
     shareAria: 'Share this page',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Numerology is for self-knowledge and entertainment purposes only. It does not replace professional medical, legal or financial advice.',
     ctaExplore: '🔍 Explore Other Categories',
     pageTitle: '🔢 NUMEROLOGY',
@@ -1252,8 +1226,6 @@ const LANG = {
     linkHD: '→ Human Design',
     linkGK: '→ Gene Keys',
     linkCB: '→ Kabbalah and Gematria',
-    premiumUpsellTitle: '✦ Want to Know More?',
-    premiumUpsellDesc: 'Unlock your complete numerological profile with MYSTICA Premium.',
     btnAnnoPersonale: '📅 Calculate your Personal Year',
     btnProfiloCompleto: '🔮 Complete Numerological Profile',
     btnCompatibilita: '💑 Numerological Compatibility',
@@ -1285,7 +1257,7 @@ const LANG = {
       { q: 'What are Master Numbers?', a: 'Master Numbers (11, 22, 33) are elevated vibrations that are not reduced. 11 brings extreme intuition. 22 has the ability to build lasting works. 33 is the Master Healer with a vocation for compassionate service.' },
       { q: 'What is the difference between Life Path and Destiny?', a: 'The Life Path Number (from birth date) represents the main karmic lesson. The Destiny Number (from name) reveals natural talents and how you express yourself in the world.' },
       { q: 'Is Pythagorean numerology different from Chaldean?', a: 'Yes. Pythagorean assigns numbers 1-9 in cyclic sequence and is most used in the West. Chaldean is older (Babylon 4000 BC) and considers 9 too sacred to assign directly to letters. MYSTICA uses the Pythagorean system.' },
-      { q: 'Can I have multiple important numbers?', a: 'Yes. A complete numerological profile includes: Life Path, Destiny, Soul Number (vowels only), Personality Number (consonants only), Personal Year. Each reveals a different aspect. With MYSTICA Premium you can calculate them all together.' },
+      { q: 'Can I have multiple important numbers?', a: 'Yes. A complete numerological profile includes: Life Path, Destiny, Soul Number (vowels only), Personality Number (consonants only), Personal Year. Each reveals a different aspect. On MYSTICA you can freely calculate them all together.' },
       { q: 'Does the number change if I change my name?', a: 'The Life Path Number never changes. The Destiny Number can change if you legally change your name.' }
     ],
     seo: {
@@ -1312,18 +1284,13 @@ const LANG = {
     back: '← Volver al Inicio',
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Calculé mi número numerológico en MYSTICA 🔢 Descubre el tuyo: https://mysticaoracoli.it/numerologia.html',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
     shareBtn: 'Compartir',
     shareAria: 'Comparte esta página',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'La numerología es solo para autoconocimiento y entretenimiento. No reemplaza el asesoramiento profesional médico, legal o financiero.',
     ctaExplore: '🔍 Explorar Otras Categorías',
     pageTitle: '🔢 NUMEROLOGÍA',
@@ -1418,8 +1385,6 @@ const LANG = {
     linkHD: '→ Human Design',
     linkGK: '→ Gene Keys',
     linkCB: '→ Cábala y Guematría',
-    premiumUpsellTitle: '✦ ¿Quieres Saber Más?',
-    premiumUpsellDesc: 'Desbloquea tu perfil numerológico completo con MYSTICA Premium.',
     btnAnnoPersonale: '📅 Calcular tu Año Personal',
     btnProfiloCompleto: '🔮 Perfil Numerológico Completo',
     btnCompatibilita: '💑 Compatibilidad Numerológica',
@@ -1451,7 +1416,7 @@ const LANG = {
       { q: '¿Qué son los Números Maestros?', a: 'Los Números Maestros (11, 22, 33) son vibraciones elevadas que no se reducen. El 11 trae intuición extrema. El 22 tiene capacidad de construir obras duraderas. El 33 es el Maestro Sanador con vocación de servicio compasivo.' },
       { q: '¿Cuál es la diferencia entre Camino de Vida y Destino?', a: 'El Número del Camino de Vida (de la fecha de nacimiento) representa la lección kármica principal. El Número del Destino (del nombre) revela los talentos naturales y cómo te expresas en el mundo.' },
       { q: '¿La numerología pitagórica es diferente a la caldea?', a: 'Sí. La pitagórica asigna números 1-9 en secuencia cíclica y es la más usada en Occidente. La caldea es más antigua y considera el 9 demasiado sagrado para asignarlo a letras. MYSTICA usa el sistema pitagórico.' },
-      { q: '¿Puedo tener múltiples números importantes?', a: 'Sí. Un perfil numerológico completo incluye: Camino de Vida, Destino, Número del Alma, Número de Personalidad, Año Personal. Con MYSTICA Premium puedes calcularlos todos juntos.' },
+      { q: '¿Puedo tener múltiples números importantes?', a: 'Sí. Un perfil numerológico completo incluye: Camino de Vida, Destino, Número del Alma, Número de Personalidad, Año Personal. En MYSTICA puedes gratuitamente calcularlos todos juntos.' },
       { q: '¿Cambia el número si cambio de nombre?', a: 'El Número del Camino de Vida nunca cambia. El Número del Destino puede cambiar si cambias legalmente tu nombre.' }
     ],
     seo: {
@@ -1838,17 +1803,7 @@ function closePremiumModal() {
 document.addEventListener('mystica-premium-changed', (e) => {
   if (e.detail && e.detail.premium) closePremiumModal();
 });
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
+
 
 // Premium features
 function calcolaAnnoPersonale() {
@@ -2026,15 +1981,7 @@ function _showNumResult(numero, tipo, stepsHtml) {
       <div class="num-block"><h4>${L.labelMissione}</h4><p>${data.missione}</p></div>
       <div class="num-block"><h4>${L.labelCompatibile}</h4><p>${data.compatibile}</p></div>
 
-      <div class="premium-upsell">
-        <h4>${L.premiumUpsellTitle}</h4>
-        <p>${L.premiumUpsellDesc}</p>
-        <div class="premium-btns">
-          <button class="btn-premium-feature" onclick="calcolaAnnoPersonale()">${L.btnAnnoPersonale}</button>
-          <button class="btn-premium-feature" onclick="calcolaProfiloCompleto()">${L.btnProfiloCompleto}</button>
-          <button class="btn-premium-feature" onclick="calcolaCompatibilitaNumerologica()">${L.btnCompatibilita}</button>
-        </div>
-      </div>
+      
 
       <button class="btn-sec" onclick="resetNumerologia()">${L.btnNuovoCalcolo}</button>
     </div>
@@ -2084,5 +2031,9 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

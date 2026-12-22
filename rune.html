@@ -96,7 +96,7 @@ signalGooglefcPresent();
       "name": "L'oracolo runico è gratuito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sì, l'estrazione singola e la diffusione Passato-Presente-Futuro sono gratuite. Le funzioni Premium includono l'archivio illimitato e le letture tematiche avanzate."
+        "text": "Sì, l'estrazione singola e la diffusione Passato-Presente-Futuro sono gratuite. Le funzioni avanzate includono l'archivio illimitato e le letture tematiche avanzate."
       }
     }
   ]
@@ -921,7 +921,7 @@ html.theme-day .page-footer { border-top-color: var(--border); }
 
     <div class="faq-item" onclick="toggleFaq(this)">
       <div class="faq-q" aria-expanded="false"><span id="faq5q">L'oracolo runico è gratuito?</span><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-a" id="faq5a">Sì, l'estrazione singola e la diffusione Passato-Presente-Futuro sono completamente gratuite. Le funzioni Premium (4,99€ una tantum) includono l'archivio illimitato delle letture, le letture tematiche avanzate (Amore, Lavoro, Salute) e l'accesso completo a tutti i 25+ oracoli di MYSTICA.</div>
+      <div class="faq-a" id="faq5a">Sì, l'estrazione singola e la diffusione Passato-Presente-Futuro sono completamente gratuite. Le funzioni avanzate includono l'archivio illimitato delle letture, le letture tematiche avanzate (Amore, Lavoro, Salute) e l'accesso completo a tutti i 25+ oracoli di MYSTICA.</div>
     </div>
 
     <div class="faq-item" onclick="toggleFaq(this)">
@@ -932,7 +932,7 @@ html.theme-day .page-footer { border-top-color: var(--border); }
 
   <!-- FOOTER -->
   <footer class="page-footer">
-    <div>© 2024–2025 MYSTICA Oracoli · <a href="./index.html">Home</a> · <a href="./index.html#privacy">Privacy</a> · <a href="./index.html#termini">Termini</a></div>
+    <div>© 2025–2026 MYSTICA Oracoli · <a href="./index.html">Home</a> · <a href="./index.html#privacy">Privacy</a> · <a href="./index.html#termini">Termini</a></div>
     <div style="margin-top:6px;font-size:11px;opacity:0.7">A scopo di intrattenimento e auto-consapevolezza. Non sostituisce consigli professionali.</div>
   </footer>
 
@@ -947,21 +947,12 @@ html.theme-day .page-footer { border-top-color: var(--border); }
 </div>
 
 <!-- ===== PREMIUM MODAL ===== -->
-<div class="premium-modal" id="premiumModal" role="dialog" aria-modal="true" aria-label="Sblocca Premium">
-  <div class="premium-modal-content">
-    <h2>✦ Funzione Premium</h2>
-    <p>Sblocca letture illimitate, archivio completo e consulti avanzati (Amore, Lavoro, Salute).</p>
-    <p class="price">Solo <strong>4,99€</strong> una tantum</p>
-    <button class="btn-premium" onclick="openStripeCheckout()">✦ Sblocca MYSTICA Premium</button>
-    <button class="btn-free" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <!-- TOAST -->
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ===== MULTILINGUA ===== */
 const LANG = {
@@ -994,7 +985,7 @@ const LANG = {
       { q:'Come funziona l\'estrazione runica?', a:'Concentrati sulla tua domanda, tocca il sacchetto o clicca il pulsante. Puoi scegliere estrazione singola (una runa per un messaggio diretto) o la diffusione Passato-Presente-Futuro con tre rune. Ogni runa è accompagnata dal significato diritta e — se invertibile — rovesciata.' },
       { q:'Cos\'è una runa rovesciata?', a:'Alcune rune cambiano significato se estratte capovolte. Si chiama "runa rovesciata" o merkstave (segno scuro). Non è sempre negativo — spesso indica energie bloccate, resistenza interna o lezioni da integrare. 9 rune del sistema Elder Futhark non sono invertibili.' },
       { q:'Quante rune esistono in questo oracolo?', a:'MYSTICA include tutte le 25 rune dell\'Elder Futhark: le 24 rune standard più la runa bianca Wyrd (vuoto), la runa del mistero supremo che indica un momento di pura potenzialità.' },
-      { q:'L\'oracolo runico è gratuito?', a:'Sì, l\'estrazione singola e la diffusione Passato-Presente-Futuro sono completamente gratuite. Le funzioni Premium (4,99€ una tantum) includono l\'archivio illimitato e le letture tematiche avanzate.' },
+      { q:'L\'oracolo runico è gratuito?', a:'Sì, l\'estrazione singola e la diffusione Passato-Presente-Futuro sono completamente gratuite. Le funzioni avanzate includono l\'archivio illimitato e le letture tematiche avanzate.' },
       { q:'Come si pronunciano i nomi delle rune?', a:'I nomi sono di origine proto-germanica e norrena. Fehu si pronuncia "fé-u", Uruz "u-ruz", Thurisaz "tu-ri-saz". La pronuncia esatta varia tra le tradizioni, ma la connessione intuitiva col simbolo è più importante della filologia perfetta.' }
     ],
     artTitle: 'Le Rune Elder Futhark: L\'Alfabeto Sacro del Nord',
@@ -1008,8 +999,6 @@ const LANG = {
     ctaExplore: '🔍 Scopri le Altre Categorie',
     premTitle: '✦ Funzione Premium',
     premDesc: 'Sblocca letture illimitate, archivio completo e consulti avanzati.',
-    premPrice: 'Solo 4,99€ una tantum',
-    premBtn: '✦ Sblocca MYSTICA Premium',
     premFree: 'Continua Gratis',
     toastCopied: '✓ Link copiato!',
     toastSaved: '✓ Lettura salvata',
@@ -1026,7 +1015,7 @@ const LANG = {
         { q:'Come si usa l\'oracolo runico online?', a:'Concentrati sulla tua domanda, tocca il sacchetto o clicca il pulsante. Puoi scegliere estrazione singola (una runa) o diffusione Passato-Presente-Futuro (tre rune).' },
         { q:'Cos\'è una runa rovesciata?', a:'Alcune rune cambiano significato se estratte capovolte. Si chiama runa rovesciata o merkstave. Non è sempre negativo — spesso indica energie bloccate o lezioni da imparare.' },
         { q:'Quante rune esistono nel sistema Elder Futhark?', a:'L\'Elder Futhark conta 24 rune più la runa bianca Wyrd (vuoto), per un totale di 25 simboli. MYSTICA include tutte e 25.' },
-        { q:'L\'oracolo runico è gratuito?', a:'Sì, l\'estrazione singola e la diffusione Passato-Presente-Futuro sono gratuite. Le funzioni Premium includono l\'archivio illimitato e le letture tematiche avanzate.' }
+        { q:'L\'oracolo runico è gratuito?', a:'Sì, l\'estrazione singola e la diffusione Passato-Presente-Futuro sono gratuite. Le funzioni avanzate includono l\'archivio illimitato e le letture tematiche avanzate.' }
       ]
     }
   },
@@ -1059,7 +1048,7 @@ const LANG = {
       { q:'How does the runic draw work?', a:'Focus on your question, tap the bag or click the button. You can choose a single rune (one rune for a direct message) or the Past-Present-Future spread with three runes.' },
       { q:'What is a reversed rune?', a:'Some runes change meaning when drawn upside down. This is called a "reversed rune" or merkstave (dark stave). It\'s not always negative — it often indicates blocked energies or internal resistance to integrate.' },
       { q:'How many runes are in this oracle?', a:'MYSTICA includes all 25 Elder Futhark runes: the 24 standard runes plus the blank white rune Wyrd (void), the rune of supreme mystery.' },
-      { q:'Is the runic oracle free?', a:'Yes, single draw and Past-Present-Future spread are completely free. Premium features (€4.99 one-time) include unlimited archive and advanced themed readings.' },
+      { q:'Is the runic oracle free?', a:'Yes, single draw and Past-Present-Future spread are completely free.
       { q:'How do rune names sound?', a:'Rune names are of Proto-Germanic and Old Norse origin. Fehu is pronounced "feh-oo", Uruz "oo-rooz". The intuitive connection with the symbol matters more than perfect philology.' }
     ],
     artTitle: 'Elder Futhark Runes: The Sacred Alphabet of the North',
@@ -1073,8 +1062,6 @@ const LANG = {
     ctaExplore: '🔍 Explore Other Categories',
     premTitle: '✦ Premium Feature',
     premDesc: 'Unlock unlimited readings, complete archive and advanced consultations.',
-    premPrice: 'Only €4.99 one-time',
-    premBtn: '✦ Unlock MYSTICA Premium',
     premFree: 'Continue Free',
     toastCopied: '✓ Link copied!',
     toastSaved: '✓ Reading saved',
@@ -1091,7 +1078,7 @@ const LANG = {
         { q:'How do I use the runic oracle online?', a:'Focus on your question, tap the bag or click the button. You can choose a single rune draw or the Past-Present-Future spread with three runes.' },
         { q:'What is a reversed rune?', a:'Some runes change meaning when drawn upside down. This is called a reversed rune or merkstave. It\'s not always negative — it often indicates blocked energies or lessons to integrate.' },
         { q:'How many runes are in the Elder Futhark system?', a:'The Elder Futhark has 24 runes plus the blank white rune Wyrd (void), for a total of 25 symbols. MYSTICA includes all 25.' },
-        { q:'Is the runic oracle free?', a:'Yes, the single draw and Past-Present-Future spread are free. Premium features include unlimited archive and advanced themed readings.' }
+        { q:'Is the runic oracle free?', a:'Yes, the single draw and Past-Present-Future spread are free. Advanced features include unlimited archive and advanced themed readings.' }
       ]
     }
   },
@@ -1124,7 +1111,7 @@ const LANG = {
       { q:'¿Cómo funciona la extracción rúnica?', a:'Concéntrate en tu pregunta, toca la bolsa o haz clic en el botón. Puedes elegir extracción individual (una runa) o la difusión Pasado-Presente-Futuro con tres runas.' },
       { q:'¿Qué es una runa invertida?', a:'Algunas runas cambian de significado cuando se extraen al revés. Se llama "runa invertida" o merkstave (signo oscuro). No siempre es negativo — a menudo indica energías bloqueadas o resistencia interna.' },
       { q:'¿Cuántas runas hay en este oráculo?', a:'MYSTICA incluye las 25 runas del Elder Futhark: las 24 runas estándar más la runa blanca Wyrd (vacío), la runa del misterio supremo.' },
-      { q:'¿Es gratuito el oráculo rúnico?', a:'Sí, la extracción individual y la difusión Pasado-Presente-Futuro son completamente gratuitas. Las funciones Premium (4,99€ único) incluyen el archivo ilimitado y lecturas temáticas avanzadas.' },
+      { q:'¿Es gratuito el oráculo rúnico?', a:'Sí, la extracción individual y la difusión Pasado-Presente-Futuro son completamente gratuitas.
       { q:'¿Cómo se pronuncian los nombres de las runas?', a:'Los nombres son de origen protogermánico y nórdico antiguo. Fehu se pronuncia "fé-u", Uruz "u-ruz". La conexión intuitiva con el símbolo es más importante que la filología perfecta.' }
     ],
     artTitle: 'Las Runas Elder Futhark: El Alfabeto Sagrado del Norte',
@@ -1138,8 +1125,6 @@ const LANG = {
     ctaExplore: '🔍 Explorar Otras Categorías',
     premTitle: '✦ Función Premium',
     premDesc: 'Desbloquea lecturas ilimitadas, archivo completo y consultas avanzadas.',
-    premPrice: 'Solo 4,99€ pago único',
-    premBtn: '✦ Desbloquear MYSTICA Premium',
     premFree: 'Continuar Gratis',
     toastCopied: '✓ ¡Enlace copiado!',
     toastSaved: '✓ Lectura guardada',
@@ -1156,7 +1141,7 @@ const LANG = {
         { q:'¿Cómo se usa el oráculo rúnico online?', a:'Concéntrate en tu pregunta, toca la bolsa o haz clic en el botón. Puedes elegir extracción individual (una runa) o la difusión Pasado-Presente-Futuro con tres runas.' },
         { q:'¿Qué es una runa invertida?', a:'Algunas runas cambian de significado cuando se extraen al revés. Se llama runa invertida o merkstave. No siempre es negativo — a menudo indica energías bloqueadas o lecciones a integrar.' },
         { q:'¿Cuántas runas hay en el sistema Elder Futhark?', a:'El Elder Futhark tiene 24 runas más la runa blanca Wyrd (vacío), para un total de 25 símbolos. MYSTICA incluye las 25.' },
-        { q:'¿Es gratuito el oráculo rúnico?', a:'Sí, la extracción individual y la difusión Pasado-Presente-Futuro son gratuitas. Las funciones Premium incluyen el archivo ilimitado y lecturas temáticas avanzadas.' }
+        { q:'¿Es gratuito el oráculo rúnico?', a:'Sí, la extracción individual y la difusión Pasado-Presente-Futuro son gratuitas. Las funciones avanzadas incluyen el archivo ilimitado y lecturas temáticas avanzadas.' }
       ]
     }
   }
@@ -1329,17 +1314,7 @@ function updateMusicBtn() {
 }
 
 /* ===== PREMIUM ===== */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
+
 function requirePremium() {
   if (window.MysticaPremium ? window.MysticaPremium.isPremium() : false) return true;
   document.getElementById('premiumModal').classList.add('show');
@@ -1750,5 +1725,9 @@ function toggleFaq(item) {
 applyTheme(isDayMode);
 applyLang();
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

@@ -1,7 +1,7 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
   ║         MYSTICA ORACOLI — mysticaoracoli.it                  ║
-  ║  © 2025-2026 Mago Petro / PetroCorporation                   ║
+  ║  © 2025–2026 Mago Petro / PetroCorporation                   ║
   ║  Tutti i diritti riservati. All rights reserved.             ║
   ║  Vietata la riproduzione, copia o distribuzione              ║
   ║  anche parziale senza autorizzazione scritta.                ║
@@ -719,24 +719,14 @@ html.theme-day .star-box{background:var(--card)}
 
 <footer class="page-footer" role="contentinfo">
   <nav class="footer-links" aria-label="Link utili" id="footerLinks"><a href="https://mysticaoracoli.it/">Home</a><a href="https://mysticaoracoli.it/about.html">Chi Siamo</a><a href="https://mysticaoracoli.it/contatti.html">Contatti</a><a href="https://mysticaoracoli.it/privacy.html">Privacy Policy</a><a href="https://mysticaoracoli.it/termini.html">Termini di Servizio</a></nav>
-  <p id="footer-copy">© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">I contenuti di questa pagina hanno finalità informative, storiche e di intrattenimento. Non sostituiscono consulenza professionale medica, legale o finanziaria.</p>
 </footer>
 
 <!-- ═══ PREMIUM MODAL ═══ -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca l'enciclopedia completa MYSTICA: tutte le guide avanzate, gli approfondimenti esclusivi e i consulti personalizzati.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn" onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════════════
    MYSTICA — Zi Wei Dou Shu — LANG OBJECT (IT / EN / ES)
@@ -747,16 +737,11 @@ const LANG = {
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca l\'enciclopedia completa MYSTICA: tutte le guide avanzate, gli approfondimenti esclusivi e i consulti personalizzati.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Ho scoperto Zi Wei Dou Shu, l\'astrologia imperiale cinese delle stelle, su MYSTICA Oracoli!',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'I contenuti di questa pagina hanno finalità informative, storiche e di intrattenimento. Non sostituiscono consulenza professionale medica, legale o finanziaria.',
     seo: {
       title: 'Zi Wei Dou Shu: Astrologia Imperiale Cinese | Guida Completa',
@@ -930,16 +915,11 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock the full MYSTICA encyclopedia: every advanced guide, exclusive deep dive and personalized consultation.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'I just discovered Zi Wei Dou Shu, imperial Chinese star astrology, on MYSTICA Oracoli!',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'This page is provided for informational, historical and entertainment purposes only. It does not replace professional medical, legal or financial advice.',
     seo: {
       title: 'Zi Wei Dou Shu: Imperial Chinese Astrology | Complete Guide | MYSTICA',
@@ -1113,16 +1093,11 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea la enciclopedia completa de MYSTICA: todas las guías avanzadas, contenidos exclusivos y consultas personalizadas.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: '¡Descubrí Zi Wei Dou Shu, la astrología imperial china de las estrellas, en MYSTICA Oracoli!',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Los contenidos de esta página tienen fines informativos, históricos y de entretenimiento. No sustituyen el asesoramiento médico, legal o financiero profesional.',
     seo: {
       title: 'Zi Wei Dou Shu: Astrología Imperial China | Guía Completa | MYSTICA',
@@ -1591,20 +1566,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
 /* ══════════════════════════════════════════════════════════
    Premium Gate
    ══════════════════════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 function requirePremium(actionType) {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1686,5 +1649,9 @@ document.addEventListener('DOMContentLoaded', () => {
     b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

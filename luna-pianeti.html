@@ -876,10 +876,7 @@ html.theme-day .page-header { background: rgba(245,242,237,0.97); }
   </section>
 
   <!-- ── Banner Premium ── -->
-  <div class="banner-premium" id="bannerPremium">
-    <p id="banner-text">Sblocca rituali lunari avanzati, analisi planetarie complete e previsioni mensili personalizzate.</p>
-    <button class="btn-banner-premium" onclick="openStripeCheckout()" aria-label="Sblocca Premium">✦ <span id="banner-btn-text">Sblocca MYSTICA Premium</span> · 4,99€</button>
-  </div>
+  
 
   <!-- ── Footer ── -->
   <footer class="page-footer">
@@ -889,7 +886,7 @@ html.theme-day .page-header { background: rgba(245,242,237,0.97); }
       <a href="./about.html">Chi Siamo</a>
       <a href="./privacy.html">Privacy</a>
     </div>
-    <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+    <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
     <p id="footer-disclaimer" class="footer-disclaimer">Le analisi astrologiche e lunari sono a scopo divinatorio e di intrattenimento. Non sostituiscono consulenze professionali.</p>
   </footer>
 
@@ -899,21 +896,9 @@ html.theme-day .page-header { background: rgba(245,242,237,0.97); }
 <div class="toast" id="toast"></div>
 
 <!-- Premium Modal -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-modal="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca rituali lunari completi, analisi planetarie avanzate e previsioni mensili personalizzate.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ════════════════════════════════════════
    LANG OBJECT — IT / EN / ES
@@ -923,20 +908,14 @@ const LANG = {
     back: "← Torna alla Home",
     music: { on: "🎵 Musica ON", off: "🔇 Musica OFF" },
     theme: { day: "☀️ Giorno", night: "🌙 Notte" },
-    premiumTitle: "✦ Funzione Premium",
-    premiumText: "Sblocca rituali lunari completi, analisi planetarie avanzate e previsioni mensili personalizzate.",
-    premiumPrice: "Solo 4,99€ una tantum",
-    premiumBtn: "Sblocca MYSTICA Premium",
-    premiumSkip: "Continua Gratis",
     shareTitle: "MYSTICA Oracoli — Luna & Pianeti",
     shareText: "Scopri la fase lunare di oggi e i transiti planetari in tempo reale su MYSTICA Oracoli!",
     shareCopy: "🔗 Copia Link",
     shareCopied: "✓ Copiato!",
     shareLabel: "Condividi",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Le analisi astrologiche e lunari sono a scopo divinatorio e di intrattenimento. Non sostituiscono consulenze professionali.",
     ctaExplore: "🔍 Scopri le Altre Categorie",
-    bannerText: "Sblocca rituali lunari avanzati, analisi planetarie complete e previsioni mensili personalizzate.",
     bannerBtn: "Sblocca MYSTICA Premium",
     faqHeading: "FAQ — Luna & Pianeti",
     heroTitle: "Luna & Pianeti",
@@ -1004,20 +983,14 @@ const LANG = {
     back: "← Back to Home",
     music: { on: "🎵 Music ON", off: "🔇 Music OFF" },
     theme: { day: "☀️ Day", night: "🌙 Night" },
-    premiumTitle: "✦ Premium Feature",
-    premiumText: "Unlock complete lunar rituals, advanced planetary analyses and personalised monthly forecasts.",
-    premiumPrice: "Only €4.99 one-time",
-    premiumBtn: "Unlock MYSTICA Premium",
-    premiumSkip: "Continue Free",
     shareTitle: "MYSTICA Oracles — Moon & Planets",
     shareText: "Discover today's moon phase and real-time planetary transits on MYSTICA Oracles!",
     shareCopy: "🔗 Copy Link",
     shareCopied: "✓ Copied!",
     shareLabel: "Share",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Astrological and lunar analyses are for divination and entertainment purposes only. They do not replace professional advice.",
     ctaExplore: "🔍 Explore Other Categories",
-    bannerText: "Unlock advanced lunar rituals, complete planetary analyses and personalised monthly forecasts.",
     bannerBtn: "Unlock MYSTICA Premium",
     faqHeading: "FAQ — Moon & Planets",
     heroTitle: "Moon & Planets",
@@ -1085,20 +1058,14 @@ const LANG = {
     back: "← Volver al Inicio",
     music: { on: "🎵 Música ON", off: "🔇 Música OFF" },
     theme: { day: "☀️ Día", night: "🌙 Noche" },
-    premiumTitle: "✦ Función Premium",
-    premiumText: "Desbloquea rituales lunares completos, análisis planetarios avanzados y pronósticos mensuales personalizados.",
-    premiumPrice: "Solo 4,99€ pago único",
-    premiumBtn: "Desbloquear MYSTICA Premium",
-    premiumSkip: "Continuar Gratis",
     shareTitle: "MYSTICA Oráculos — Luna y Planetas",
     shareText: "¡Descubre la fase lunar de hoy y los tránsitos planetarios en tiempo real en MYSTICA Oráculos!",
     shareCopy: "🔗 Copiar Enlace",
     shareCopied: "✓ ¡Copiado!",
     shareLabel: "Compartir",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Los análisis astrológicos y lunares son solo para entretenimiento y adivinación. No sustituyen el asesoramiento profesional.",
     ctaExplore: "🔍 Explorar Otras Categorías",
-    bannerText: "Desbloquea rituales lunares avanzados, análisis planetarios completos y pronósticos mensuales personalizados.",
     bannerBtn: "Desbloquear MYSTICA Premium",
     faqHeading: "FAQ — Luna y Planetas",
     heroTitle: "Luna y Planetas",
@@ -1334,18 +1301,8 @@ document.getElementById('themeToggle').addEventListener('click', () => { isDayMo
 /* ════════════════════════════════════════
    PREMIUM GATE
    ════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 function requirePremium() {
   if (isPremium()) return true;
   document.getElementById('premiumModal').classList.add('show');
@@ -1857,5 +1814,9 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

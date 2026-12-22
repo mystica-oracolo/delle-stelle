@@ -482,7 +482,7 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
 
     <!-- RESET / PREMIUM -->
     <button class="btn-reset" id="btnReset" onclick="resetProfilo()">↩ Modifica Profilo</button>
-    <button class="btn-premium-cta" id="btnPremiumCta" onclick="if(!pageRequiresPremium('interpretazione_estesa'))return;">🔓 Interpretazione Estesa del Profilo</button>
+    <button class="btn-premium-cta" id="btnPremiumCta" onclick="if(!pageRequiresPremium('interpretazione_estesa'))return;">✦ Interpretazione Estesa del Profilo</button>
 
   </div>
 
@@ -583,27 +583,15 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
     <a href="./about.html" id="footer-link-about">Chi Siamo</a>
     <a href="./privacy.html" id="footer-link-privacy">Privacy</a>
   </div>
-  <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita interiore. Non sostituiscono consulenze mediche, legali, finanziarie o psicologiche professionali.</p>
 </footer>
 
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca l'interpretazione estesa del profilo mistico, lo storico illimitato delle letture e i consulti avanzati.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <div class="toast" id="toast"></div>
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════════════════
    MYSTICA — profilo-mistico.html
@@ -617,16 +605,11 @@ const LANG = {
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca l\'interpretazione estesa del profilo mistico, lo storico illimitato delle letture e i consulti avanzati.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Ho appena scoperto il mio Profilo Mistico su MYSTICA: segno zodiacale, numero del destino e animale cinese in un\'unica mappa cosmica. Scopri anche il tuo!',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita interiore. Non sostituiscono consulenze mediche, legali, finanziarie o psicologiche professionali.',
     footerHome: 'Home', footerContact: 'Contatti', footerAbout: 'Chi Siamo', footerPrivacy: 'Privacy',
     seo: {
@@ -674,7 +657,6 @@ const LANG = {
     genderUnspec: '— Non specificato —', genderF: 'Femminile', genderM: 'Maschile', genderO: 'Altro',
     btnGenerate: '🌟 Genera il Mio Profilo Mistico',
     btnReset: '↩ Modifica Profilo',
-    btnPremiumCta: '🔓 Interpretazione Estesa del Profilo',
     btnShareMain: '📤 Condividi il Tuo Profilo',
     cosmicMsgSrc: '✦ Messaggio dell\'Universo ✦',
     destinySectionTitle: '🔢 Numero del Destino',
@@ -776,16 +758,11 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock the extended interpretation of your mystic profile, unlimited reading history and advanced consultations.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'I just discovered my Mystic Profile on MYSTICA: zodiac sign, destiny number and Chinese animal in one cosmic map. Find out yours too!',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'The content on this page is intended for entertainment, personal reflection and inner growth. It does not replace professional medical, legal, financial or psychological advice.',
     footerHome: 'Home', footerContact: 'Contact', footerAbout: 'About Us', footerPrivacy: 'Privacy',
     seo: {
@@ -833,7 +810,6 @@ const LANG = {
     genderUnspec: '— Not specified —', genderF: 'Female', genderM: 'Male', genderO: 'Other',
     btnGenerate: '🌟 Generate My Mystic Profile',
     btnReset: '↩ Edit Profile',
-    btnPremiumCta: '🔓 Extended Profile Interpretation',
     btnShareMain: '📤 Share Your Profile',
     cosmicMsgSrc: '✦ Message from the Universe ✦',
     destinySectionTitle: '🔢 Destiny Number',
@@ -935,16 +911,11 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea la interpretación extendida de tu perfil místico, el historial ilimitado de lecturas y las consultas avanzadas.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Acabo de descubrir mi Perfil Místico en MYSTICA: signo zodiacal, número del destino y animal chino en un único mapa cósmico. ¡Descubre también el tuyo!',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'El contenido de esta página tiene fines de entretenimiento, reflexión personal y crecimiento interior. No sustituye asesoramiento médico, legal, financiero o psicológico profesional.',
     footerHome: 'Inicio', footerContact: 'Contacto', footerAbout: 'Sobre Nosotros', footerPrivacy: 'Privacidad',
     seo: {
@@ -992,7 +963,6 @@ const LANG = {
     genderUnspec: '— No especificado —', genderF: 'Femenino', genderM: 'Masculino', genderO: 'Otro',
     btnGenerate: '🌟 Generar Mi Perfil Místico',
     btnReset: '↩ Editar Perfil',
-    btnPremiumCta: '🔓 Interpretación Extendida del Perfil',
     btnShareMain: '📤 Comparte Tu Perfil',
     cosmicMsgSrc: '✦ Mensaje del Universo ✦',
     destinySectionTitle: '🔢 Número del Destino',
@@ -1320,22 +1290,7 @@ function closePremiumModal() {
 document.addEventListener('mystica-premium-changed', (e) => {
   if (e.detail.premium) closePremiumModal();
 });
-async function openStripeCheckout() {
-  // Aspetta che Firebase Auth finisca di ripristinare la sessione: senza questa
-  // attesa, un clic rapido su "Sblocca Premium" poteva risultare in "non loggato"
-  // anche con una sessione valida, aprendo la registrazione e rischiando di
-  // creare un secondo account (UID diverso) da quello con cui si paga davvero.
-  if (window.MysticaAuth) { try { await window.MysticaAuth.ready(); } catch (e) {} }
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
+
 
 /* ── Sezione 8.6: Share ── */
 const PAGE_URL = 'https://mysticaoracoli.it/profilo-mistico.html';
@@ -1669,5 +1624,9 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

@@ -97,7 +97,7 @@ signalGooglefcPresent();
       "name": "Come approfondire la compatibilità oltre il segno solare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Con MYSTICA Premium puoi analizzare ascendente, sinastria e pianeti personali come Luna, Venere e Marte."
+        "text": "Su MYSTICA puoi gratuitamente analizzare ascendente, sinastria e pianeti personali come Luna, Venere e Marte."
       }
     }
   ]
@@ -769,10 +769,7 @@ select:focus { outline: none; border-color: var(--gold); }
   <div class="signs-info" id="signsInfo"></div>
 
   <!-- BANNER PREMIUM (visibile solo se non premium) -->
-  <div class="banner-premium" id="bannerPremium" style="display:none">
-    <p id="banner-text">Sblocca letture di compatibilità complete con ascendente, sinastria e previsioni mensili.</p>
-    <button class="btn-banner-premium" onclick="openStripeCheckout()" aria-label="Sblocca Premium">✦ <span id="banner-btn-text">Sblocca MYSTICA Premium</span> · 4,99€</button>
-  </div>
+  
 
   <!-- ARTICOLO EDITORIALE -->
   <article class="article-section">
@@ -843,7 +840,7 @@ select:focus { outline: none; border-color: var(--gold); }
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer" id="faq-ans-4" hidden="">
-        <p>Per un'analisi completa, MYSTICA Premium offre la compatibilità con ascendente, la sinastria (confronto dei temi natali completi) e l'analisi dei pianeti personali — Luna, Venere, Marte — che influenzano profondamente dinamiche emotive e di attrazione. Il segno solare è solo l'inizio: la vera compatibilità emerge dalla sovrapposizione di tutti i livelli del tema natale.</p>
+        <p>Per un'analisi completa, MYSTICA offre gratuitamente la compatibilità con ascendente, la sinastria (confronto dei temi natali completi) e l'analisi dei pianeti personali — Luna, Venere, Marte — che influenzano profondamente dinamiche emotive e di attrazione. Il segno solare è solo l'inizio: la vera compatibilità emerge dalla sovrapposizione di tutti i livelli del tema natale.</p>
       </div>
     </div>
   </div>
@@ -857,7 +854,7 @@ select:focus { outline: none; border-color: var(--gold); }
       <a href="./about.html">Chi Siamo</a>
       <a href="./privacy.html">Privacy</a>
     </div>
-    <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+    <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
     <p id="footer-disclaimer" class="footer-disclaimer">Le analisi astrologiche sono a scopo divinatorio e di intrattenimento. Non sostituiscono consulenze professionali.</p>
   </footer>
 
@@ -867,21 +864,9 @@ select:focus { outline: none; border-color: var(--gold); }
 <div class="toast" id="toast"></div>
 
 <!-- Premium Modal -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-modal="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca interpretazioni complete con sinastria, ascendente e compatibilità mensile.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ════════════════════════════════════════
    LANG OBJECT — IT / EN / ES
@@ -891,24 +876,18 @@ const LANG = {
     back: "← Torna alla Home",
     music: { on: "🎵 Musica ON", off: "🔇 Musica OFF" },
     theme: { day: "☀️ Giorno", night: "🌙 Notte" },
-    premiumTitle: "✦ Funzione Premium",
-    premiumText: "Sblocca interpretazioni complete con sinastria, ascendente e compatibilità mensile.",
-    premiumPrice: "Solo 4,99€ una tantum",
-    premiumBtn: "Sblocca MYSTICA Premium",
-    premiumSkip: "Continua Gratis",
     shareTitle: "MYSTICA Oracoli — Compatibilità Zodiacale",
     shareText: "Ho calcolato la mia compatibilità zodiacale su MYSTICA Oracoli! Scopri anche tu l'affinità cosmica con il tuo partner.",
     shareCopy: "🔗 Copia Link",
     shareCopied: "✓ Copiato!",
     shareLabel: "Condividi",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Le analisi astrologiche sono a scopo divinatorio e di intrattenimento. Non sostituiscono consulenze professionali.",
     ctaExplore: "🔍 Scopri le Altre Categorie",
     selTitle: "Calcola l'Affinità Cosmica",
     selDesc: "Seleziona due segni zodiacali per scoprire il loro grado di compatibilità secondo le stelle",
     btnCalc: "✨ Calcola Compatibilità",
     tableTitle: "📊 Tavola Sinoptica Completa",
-    bannerText: "Sblocca letture di compatibilità complete con ascendente, sinastria e previsioni mensili.",
     bannerBtn: "Sblocca MYSTICA Premium",
     faqHeading: "FAQ — Compatibilità Zodiacale",
     artImgAlt: "Compatibilità zodiacale — MYSTICA Oracoli",
@@ -926,7 +905,7 @@ const LANG = {
       { q: "Quale coppia è più compatibile nello zodiaco?", a: "Non esiste una coppia universalmente 'più compatibile', ma alcune combinazioni tradizionalmente mostrano alta affinità: Ariete e Sagittario (entrambi Fuoco, energia e avventura), Toro e Vergine (entrambi Terra, stabilità e concretezza), Gemelli e Acquario (entrambi Aria, intelletto e libertà), Cancro e Scorpione (entrambi Acqua, emozione e profondità). Tuttavia la compatibilità vera va oltre il solo segno solare." },
       { q: "Un punteggio basso significa che la coppia non funzionerà?", a: "Assolutamente no. Il punteggio indica la naturale fluidità energetica tra due segni, non il destino della coppia. Molte coppie con affinità astrologica 'bassa' costruiscono relazioni solide e durature grazie alla comunicazione, alla maturità emotiva e alla volontà reciproca di crescere insieme. L'astrologia è uno strumento di consapevolezza, non un verdetto." },
       { q: "La compatibilità zodiacale vale solo per l'amore?", a: "No, l'analisi dell'affinità tra segni si applica a qualsiasi tipo di relazione: amicizie, partnership lavorative, rapporti familiari. Conoscere le dinamiche energetiche tra due segni aiuta a navigare meglio ogni tipo di interazione, capire le differenze di approccio e trovare terreno comune anche nelle relazioni non romantiche." },
-      { q: "Come posso approfondire la mia compatibilità oltre il segno solare?", a: "Per un'analisi completa, MYSTICA Premium offre la compatibilità con ascendente, la sinastria (confronto dei temi natali completi) e l'analisi dei pianeti personali — Luna, Venere, Marte — che influenzano profondamente dinamiche emotive e di attrazione. Il segno solare è solo l'inizio: la vera compatibilità emerge dalla sovrapposizione di tutti i livelli del tema natale." }
+      { q: "Come posso approfondire la mia compatibilità oltre il segno solare?", a: "Per un'analisi completa, MYSTICA offre gratuitamente la compatibilità con ascendente, la sinastria (confronto dei temi natali completi) e l'analisi dei pianeti personali — Luna, Venere, Marte — che influenzano profondamente dinamiche emotive e di attrazione. Il segno solare è solo l'inizio: la vera compatibilità emerge dalla sovrapposizione di tutti i livelli del tema natale." }
     ],
     seo: {
       title: "Compatibilità Zodiacale — Affinità Cosmica tra Segni",
@@ -941,7 +920,7 @@ const LANG = {
         { q: "Un punteggio basso di compatibilità significa che la coppia non funzionerà?", a: "No. Il punteggio indica la fluidità energetica naturale, non il destino della coppia. La comunicazione e la maturità emotiva contano più delle stelle." },
         { q: "La compatibilità zodiacale vale solo per le coppie?", a: "No, si applica a qualsiasi relazione: amicizie, rapporti lavorativi e familiari." },
         { q: "Quale coppia è più compatibile nello zodiaco?", a: "Tradizionalmente: Ariete-Sagittario, Toro-Vergine, Gemelli-Acquario, Cancro-Scorpione. Ma la vera compatibilità va oltre il segno solare." },
-        { q: "Come approfondire la compatibilità oltre il segno solare?", a: "Con MYSTICA Premium puoi analizzare ascendente, sinastria e pianeti personali come Luna, Venere e Marte." }
+        { q: "Come approfondire la compatibilità oltre il segno solare?", a: "Su MYSTICA puoi gratuitamente analizzare ascendente, sinastria e pianeti personali come Luna, Venere e Marte." }
       ]
     }
   },
@@ -950,24 +929,18 @@ const LANG = {
     back: "← Back to Home",
     music: { on: "🎵 Music ON", off: "🔇 Music OFF" },
     theme: { day: "☀️ Day", night: "🌙 Night" },
-    premiumTitle: "✦ Premium Feature",
-    premiumText: "Unlock full compatibility readings with rising sign, synastry and monthly forecasts.",
-    premiumPrice: "Only €4.99 one-time",
-    premiumBtn: "Unlock MYSTICA Premium",
-    premiumSkip: "Continue Free",
     shareTitle: "MYSTICA Oracles — Zodiac Compatibility",
     shareText: "I just calculated my zodiac compatibility on MYSTICA Oracles! Discover your cosmic affinity with your partner.",
     shareCopy: "🔗 Copy Link",
     shareCopied: "✓ Copied!",
     shareLabel: "Share",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Astrological analyses are for divination and entertainment purposes only. They do not replace professional advice.",
     ctaExplore: "🔍 Explore Other Categories",
     selTitle: "Calculate Your Cosmic Affinity",
     selDesc: "Select two zodiac signs to discover their compatibility level according to the stars",
     btnCalc: "✨ Calculate Compatibility",
     tableTitle: "📊 Complete Synoptic Table",
-    bannerText: "Unlock full compatibility readings with rising sign, synastry and monthly forecasts.",
     bannerBtn: "Unlock MYSTICA Premium",
     faqHeading: "FAQ — Zodiac Compatibility",
     artImgAlt: "Zodiac compatibility — MYSTICA Oracles",
@@ -985,7 +958,7 @@ const LANG = {
       { q: "Which couple is most compatible in the zodiac?", a: "There is no universally 'most compatible' couple, but some combinations traditionally show high affinity: Aries and Sagittarius, Taurus and Virgo, Gemini and Aquarius, Cancer and Scorpio. However, true compatibility goes beyond the sun sign alone." },
       { q: "Does a low score mean the couple won't work?", a: "Absolutely not. The score indicates natural energetic fluidity between two signs, not the couple's destiny. Many couples with 'low' astrological affinity build solid, lasting relationships through communication and emotional maturity." },
       { q: "Does zodiac compatibility apply only to romantic relationships?", a: "No, affinity analysis between signs applies to any relationship: friendships, work partnerships, family bonds. Knowing the energetic dynamics between two signs helps navigate any interaction more effectively." },
-      { q: "How can I explore compatibility beyond the sun sign?", a: "For a complete analysis, MYSTICA Premium offers compatibility with rising sign, synastry (full natal chart comparison) and analysis of personal planets — Moon, Venus, Mars — which profoundly influence emotional and attraction dynamics." }
+      { q: "How can I explore compatibility beyond the sun sign?", a: "For a complete analysis, MYSTICA freely offers compatibility with rising sign, synastry (full natal chart comparison) and analysis of personal planets — Moon, Venus, Mars — which profoundly influence emotional and attraction dynamics." }
     ],
     seo: {
       title: "Zodiac Compatibility — Cosmic Affinity Between Signs | MYSTICA Oracles",
@@ -1000,7 +973,7 @@ const LANG = {
         { q: "Does a low compatibility score mean the couple won't work?", a: "No. The score indicates natural energetic fluidity, not the couple's destiny. Communication and emotional maturity matter more than the stars." },
         { q: "Does zodiac compatibility apply only to couples?", a: "No, it applies to any relationship: friendships, work partnerships and family bonds." },
         { q: "Which couple is most compatible in the zodiac?", a: "Traditionally: Aries-Sagittarius, Taurus-Virgo, Gemini-Aquarius, Cancer-Scorpio. But true compatibility goes beyond the sun sign." },
-        { q: "How can I explore compatibility beyond the sun sign?", a: "With MYSTICA Premium you can analyse rising sign, synastry and personal planets such as Moon, Venus and Mars." }
+        { q: "How can I explore compatibility beyond the sun sign?", a: "On MYSTICA you can freely analyse rising sign, synastry and personal planets such as Moon, Venus and Mars." }
       ]
     }
   },
@@ -1009,24 +982,18 @@ const LANG = {
     back: "← Volver al Inicio",
     music: { on: "🎵 Música ON", off: "🔇 Música OFF" },
     theme: { day: "☀️ Día", night: "🌙 Noche" },
-    premiumTitle: "✦ Función Premium",
-    premiumText: "Desbloquea lecturas de compatibilidad completas con ascendente, sinastría y pronósticos mensuales.",
-    premiumPrice: "Solo 4,99€ pago único",
-    premiumBtn: "Desbloquear MYSTICA Premium",
-    premiumSkip: "Continuar Gratis",
     shareTitle: "MYSTICA Oráculos — Compatibilidad Zodiacal",
     shareText: "¡Calculé mi compatibilidad zodiacal en MYSTICA Oráculos! Descubre también tú la afinidad cósmica con tu pareja.",
     shareCopy: "🔗 Copiar Enlace",
     shareCopied: "✓ ¡Copiado!",
     shareLabel: "Compartir",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "Los análisis astrológicos son solo para entretenimiento y adivinación. No sustituyen el asesoramiento profesional.",
     ctaExplore: "🔍 Explorar Otras Categorías",
     selTitle: "Calcula tu Afinidad Cósmica",
     selDesc: "Selecciona dos signos zodiacales para descubrir su grado de compatibilidad según las estrellas",
     btnCalc: "✨ Calcular Compatibilidad",
     tableTitle: "📊 Tabla Sinóptica Completa",
-    bannerText: "Desbloquea lecturas de compatibilidad completas con ascendente, sinastría y pronósticos mensuales.",
     bannerBtn: "Desbloquear MYSTICA Premium",
     faqHeading: "FAQ — Compatibilidad Zodiacal",
     artImgAlt: "Compatibilidad zodiacal — MYSTICA Oráculos",
@@ -1044,7 +1011,7 @@ const LANG = {
       { q: "¿Qué pareja es más compatible en el zodiaco?", a: "Algunas combinaciones con alta afinidad tradicional: Aries y Sagitario, Tauro y Virgo, Géminis y Acuario, Cáncer y Escorpio. Pero la verdadera compatibilidad va más allá del signo solar." },
       { q: "¿Una puntuación baja significa que la pareja no funcionará?", a: "En absoluto. La puntuación indica la fluidez energética natural, no el destino de la pareja. Muchas parejas con baja afinidad astrológica construyen relaciones sólidas gracias a la comunicación y la madurez emocional." },
       { q: "¿La compatibilidad zodiacal solo aplica al amor?", a: "No, se aplica a cualquier tipo de relación: amistades, asociaciones laborales, vínculos familiares. Conocer las dinámicas entre dos signos ayuda a navegar mejor cualquier tipo de interacción." },
-      { q: "¿Cómo puedo explorar la compatibilidad más allá del signo solar?", a: "Con MYSTICA Premium puedes analizar ascendente, sinastría y planetas personales como Luna, Venus y Marte, que influyen profundamente en las dinámicas emocionales y de atracción." }
+      { q: "¿Cómo puedo explorar la compatibilidad más allá del signo solar?", a: "En MYSTICA puedes gratuitamente analizar ascendente, sinastría y planetas personales como Luna, Venus y Marte, que influyen profundamente en las dinámicas emocionales y de atracción." }
     ],
     seo: {
       title: "Compatibilidad Zodiacal — Afinidad Cósmica entre Signos | MYSTICA Oráculos",
@@ -1059,7 +1026,7 @@ const LANG = {
         { q: "¿Una puntuación baja significa que la pareja no funcionará?", a: "No. La puntuación indica la fluidez energética natural, no el destino de la pareja." },
         { q: "¿La compatibilidad zodiacal solo aplica a las parejas?", a: "No, se aplica a cualquier relación: amistades, relaciones laborales y familiares." },
         { q: "¿Qué pareja es más compatible en el zodiaco?", a: "Tradicionalmente: Aries-Sagitario, Tauro-Virgo, Géminis-Acuario, Cáncer-Escorpio." },
-        { q: "¿Cómo explorar la compatibilidad más allá del signo solar?", a: "Con MYSTICA Premium puedes analizar el ascendente, la sinastría y los planetas personales como Luna, Venus y Marte." }
+        { q: "¿Cómo explorar la compatibilidad más allá del signo solar?", a: "En MYSTICA puedes gratuitamente analizar el ascendente, la sinastría y los planetas personales como Luna, Venus y Marte." }
       ]
     }
   }
@@ -1230,20 +1197,8 @@ document.getElementById('themeToggle')
 /* ════════════════════════════════════════
    PREMIUM GATE
    ════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 
 function requirePremium() {
   if (isPremium()) return true;
@@ -1612,5 +1567,9 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

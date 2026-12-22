@@ -1720,26 +1720,14 @@ signalGooglefcPresent();
     <a href="./about.html">Chi Siamo</a>
     <a href="./privacy.html">Privacy</a>
   </nav>
-  <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">I rituali presentati hanno finalità spirituali e meditative. Non sostituiscono in alcun modo cure mediche o psicologiche. MYSTICA Oracoli non si assume responsabilità per usi impropri delle informazioni contenute.</p>
 </footer>
 
 <!-- Premium Modal -->
-<div class="premium-modal" id="premiumModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="premium-title">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca rituali avanzati, letture illimitate e consulti personalizzati sulla Magia Bianca.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ── LANG Object ── */
 const LANG = {
@@ -1755,18 +1743,13 @@ const LANG = {
     // ── CTA ──
     ctaExplore: '🔍 Scopri le Altre Categorie',
     // ── Premium ──
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca rituali avanzati, letture illimitate e consulti personalizzati sulla Magia Bianca.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     // ── Share ──
     shareTitle: 'MYSTICA Oracoli — Magia Bianca',
     shareText: 'Ho scoperto 40 rituali di Magia Bianca per purificazione e protezione su MYSTICA Oracoli. Prova anche tu!',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
     // ── Footer ──
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'I rituali presentati hanno finalità spirituali e meditative. Non sostituiscono in alcun modo cure mediche o psicologiche. MYSTICA Oracoli non si assume responsabilità per usi impropri delle informazioni contenute.',
     // ── Link interni articolo ──
     link1: '🔴 Magia Rossa',
@@ -1834,16 +1817,11 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock advanced rituals, unlimited readings and personalised White Magic consultations.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles — White Magic',
     shareText: 'I discovered 40 White Magic rituals for purification and protection on MYSTICA Oracles. Try it!',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'The rituals presented have spiritual and meditative purposes only. They do not replace any medical or psychological treatment. MYSTICA Oracles assumes no responsibility for misuse of the information contained herein.',
     link1: '🔴 Red Magic',
     link2: '🖤 Black Magic',
@@ -1907,16 +1885,11 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea rituales avanzados, lecturas ilimitadas y consultas personalizadas de Magia Blanca.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos — Magia Blanca',
     shareText: 'Descubrí 40 rituales de Magia Blanca para purificación y protección en MYSTICA Oráculos. ¡Pruébalo!',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Los rituales presentados tienen finalidades espirituales y meditativas. No sustituyen ningún tratamiento médico o psicológico. MYSTICA Oráculos no asume responsabilidad por el uso indebido de la información contenida.',
     link1: '🔴 Magia Roja',
     link2: '🖤 Magia Negra',
@@ -2371,20 +2344,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
 });
 
 /* ── Premium Gate ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 
 function requirePremium() {
   if (isPremium()) return true;
@@ -2461,5 +2422,9 @@ document.addEventListener('DOMContentLoaded', () => {
   applyLang();            // 2. Lingua (chiama updateSEO come prima cosa)
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

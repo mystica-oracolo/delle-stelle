@@ -96,7 +96,7 @@ signalGooglefcPresent();
       "mainEntity": [
         { "@type": "Question", "name": "Come funziona la ricerca su MYSTICA Oracoli?", "acceptedAnswer": { "@type": "Answer", "text": "La ricerca confronta il termine digitato con titolo, descrizione e parole chiave di ogni pagina del sito, direttamente nel browser: nessun dato viene inviato a server esterni. Basta digitare almeno una parola per vedere i risultati ordinati per pertinenza." } },
         { "@type": "Question", "name": "Quali discipline esoteriche posso trovare su MYSTICA?", "acceptedAnswer": { "@type": "Answer", "text": "Il sito raccoglie oltre 60 strumenti e guide: tarocchi, oroscopo occidentale e vedico, rune runiche, I Ching, numerologia, cabala, alchimia, geomanzia, angeli custodi, magia bianca rossa e nera, human design, gene keys, BaZi cinese e molte altre tradizioni divinatorie." } },
-        { "@type": "Question", "name": "La ricerca su MYSTICA è gratuita?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, la ricerca e la consultazione base di ogni oracolo sono completamente gratuite. Solo alcune funzioni avanzate, come letture estese o oroscopi mensili dettagliati, richiedono lo sblocco Premium a 4,99€ una tantum." } },
+        { "@type": "Question", "name": "La ricerca su MYSTICA è gratuita?", "acceptedAnswer": { "@type": "Answer", "text": "Sì, la ricerca e la consultazione base di ogni oracolo sono completamente gratuite.
         { "@type": "Question", "name": "Come scelgo lo strumento divinatorio più adatto a me?", "acceptedAnswer": { "@type": "Answer", "text": "Dipende dalla domanda che hai in mente: i tarocchi sono ideali per questioni pratiche e relazionali, l'I Ching per decisioni e cicli di cambiamento, le rune per introspezione e guida spirituale, la numerologia per comprendere tratti di personalità e cicli di vita." } },
         { "@type": "Question", "name": "Perché non trovo risultati per il termine che ho cercato?", "acceptedAnswer": { "@type": "Answer", "text": "Il motore cerca corrispondenze esatte o parziali su titoli e parole chiave: prova un sinonimo o un termine più generico (ad esempio 'carte' invece di 'tarocchi'), oppure consulta l'enciclopedia esoterica per un indice completo degli argomenti trattati." } }
       ]
@@ -424,21 +424,9 @@ html.theme-day .result-card{background:linear-gradient(145deg,#f5f2ed,#ede8df)}
   <p id="footer-disclaimer" class="footer-disclaimer">MYSTICA Oracoli è uno strumento di intrattenimento e crescita personale, non sostituisce consulenze professionali mediche, legali o psicologiche.</p>
 </footer>
 
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title"></h2>
-    <p id="premium-text"></p>
-    <p class="premium-price" id="premium-price"></p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="window.location.href='https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01'"></button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()"></button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
-
 <script>
 /* ══════════════════════════════════════════════════════════════
    MYSTICA ORACOLI — cerca.html — v1.0
@@ -546,11 +534,6 @@ const LANG = {
     shareText: 'Ho trovato subito quello che cercavo su MYSTICA: tarocchi, oroscopo, rune e oltre 60 strumenti esoterici in un unico posto.',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati su tutti gli oracoli di MYSTICA.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     artTitle: 'Come Orientarsi tra Oracoli, Tarocchi e Discipline Esoteriche: Guida alla Ricerca su MYSTICA',
     artH2: 'Le Origini delle Arti Divinatorie Che Puoi Esplorare Qui',
     artH3: 'Miti da Sfatare e Come Usare al Meglio il Motore di Ricerca',
@@ -563,7 +546,7 @@ const LANG = {
     faq: [
       { q: 'Come funziona la ricerca su MYSTICA Oracoli?', a: 'La ricerca confronta il termine digitato con titolo, descrizione e parole chiave di ogni pagina del sito, direttamente nel tuo browser: nessun dato viene inviato a server esterni. Basta digitare almeno una parola per vedere i risultati ordinati per pertinenza, con i termini corrispondenti evidenziati in ogni scheda.' },
       { q: 'Quali discipline esoteriche posso trovare su MYSTICA?', a: 'Il sito raccoglie oltre 60 strumenti e guide: tarocchi, oroscopo occidentale e vedico, rune, I Ching, numerologia, cabala, alchimia, geomanzia, angeli custodi, magia bianca rossa e nera, human design, gene keys, BaZi cinese e molte altre tradizioni divinatorie da tutto il mondo.' },
-      { q: 'La ricerca su MYSTICA è gratuita?', a: 'Sì, la ricerca e la consultazione base di ogni oracolo sono completamente gratuite e senza limiti di utilizzo. Solo alcune funzioni avanzate, come letture estese multi-carta o oroscopi mensili dettagliati, richiedono lo sblocco Premium a 4,99€ una tantum, valido su tutti i dispositivi.' },
+      { q: 'La ricerca su MYSTICA è gratuita?', a: 'Sì, la ricerca e la consultazione base di ogni oracolo sono completamente gratuite e senza limiti di utilizzo.
       { q: 'Come scelgo lo strumento divinatorio più adatto a me?', a: 'Dipende dalla domanda che hai in mente: i tarocchi sono ideali per questioni pratiche e relazionali, l\'I Ching per decisioni e cicli di cambiamento, le rune per introspezione e guida spirituale, la numerologia per comprendere tratti di personalità e cicli di vita. Prova a cercare per parola chiave o esplora l\'enciclopedia per un confronto completo.' },
       { q: 'Perché non trovo risultati per il termine che ho cercato?', a: 'Il motore cerca corrispondenze esatte o parziali su titoli e parole chiave: prova un sinonimo o un termine più generico, ad esempio "carte" invece di "tarocchi" o "segno zodiacale" invece di "oroscopo", oppure consulta l\'enciclopedia esoterica per un indice completo degli argomenti trattati.' }
     ]
@@ -601,11 +584,6 @@ const LANG = {
     shareText: 'I just found exactly what I was looking for on MYSTICA: tarot, horoscope, runes and over 60 esoteric tools in one place.',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations across every MYSTICA oracle.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     artTitle: 'Finding Your Way Through Tarot, Oracles and Esoteric Traditions: A Search Guide to MYSTICA',
     artH2: 'Where These Divination Systems Actually Come From',
     artH3: 'Common Myths and How to Get the Most Out of This Search',
@@ -618,7 +596,7 @@ const LANG = {
     faq: [
       { q: 'How does search on MYSTICA Oracles work?', a: 'The search matches your query against each page\'s title, description and keywords, entirely inside your browser: no data is sent to any external server. Type at least one word to see results ranked by relevance, with matching terms highlighted on each card.' },
       { q: 'What esoteric disciplines can I find on MYSTICA?', a: 'The site brings together more than 60 tools and guides: Western and Vedic astrology, tarot, runes, the I Ching, numerology, Kabbalah, alchemy, geomancy, guardian angels, white, red and black magic, Human Design, Gene Keys, Chinese BaZi and many other divination traditions from around the world.' },
-      { q: 'Is search on MYSTICA free?', a: 'Yes, search and the basic reading for every oracle are completely free with no usage limits. Only a few advanced features, such as extended multi-card spreads or detailed monthly horoscopes, require the one-time €4.99 Premium unlock, valid across all your devices.' },
+      { q: 'Is search on MYSTICA free?', a: 'Yes, search and the basic reading for every oracle are completely free with no usage limits.
       { q: 'How do I choose the right divination tool for me?', a: 'It depends on the question in mind: tarot suits practical and relationship questions, the I Ching suits decisions and cycles of change, runes suit introspection and spiritual guidance, numerology suits understanding personality traits and life cycles. Try a keyword search or browse the encyclopedia for a fuller comparison.' },
       { q: "Why can't I find results for the term I searched?", a: 'The engine looks for exact or partial matches in titles and keywords: try a synonym or a broader term, for example "cards" instead of "tarot" or "star sign" instead of "horoscope", or check the esoteric encyclopedia for a full index of topics covered.' }
     ]
@@ -656,11 +634,6 @@ const LANG = {
     shareText: 'Acabo de encontrar justo lo que buscaba en MYSTICA: tarot, horóscopo, runas y más de 60 herramientas esotéricas en un solo lugar.',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas en todos los oráculos de MYSTICA.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     artTitle: 'Cómo Orientarte entre Tarot, Oráculos y Tradiciones Esotéricas: Guía de Búsqueda en MYSTICA',
     artH2: 'El Origen Real de Estos Sistemas Divinatorios',
     artH3: 'Mitos que Desmentir y Cómo Aprovechar Mejor Este Buscador',
@@ -673,7 +646,7 @@ const LANG = {
     faq: [
       { q: '¿Cómo funciona la búsqueda en MYSTICA Oráculos?', a: 'La búsqueda compara el término escrito con el título, la descripción y las palabras clave de cada página del sitio, directamente en tu navegador: ningún dato se envía a servidores externos. Basta escribir una palabra para ver resultados ordenados por relevancia, con los términos coincidentes resaltados en cada ficha.' },
       { q: '¿Qué disciplinas esotéricas puedo encontrar en MYSTICA?', a: 'El sitio reúne más de 60 herramientas y guías: astrología occidental y védica, tarot, runas, I Ching, numerología, Cábala, alquimia, geomancia, ángeles custodios, magia blanca, roja y negra, Human Design, Gene Keys, BaZi chino y muchas otras tradiciones divinatorias del mundo.' },
-      { q: '¿La búsqueda en MYSTICA es gratuita?', a: 'Sí, la búsqueda y la lectura básica de cada oráculo son totalmente gratuitas y sin límite de uso. Solo algunas funciones avanzadas, como tiradas extendidas o el horóscopo mensual detallado, requieren el desbloqueo Premium de 4,99€ pago único, válido en todos tus dispositivos.' },
+      { q: '¿La búsqueda en MYSTICA es gratuita?', a: 'Sí, la búsqueda y la lectura básica de cada oráculo son totalmente gratuitas y sin límite de uso.
       { q: '¿Cómo elijo la herramienta divinatoria más adecuada para mí?', a: 'Depende de la pregunta que tengas en mente: el tarot es ideal para cuestiones prácticas y relacionales, el I Ching para decisiones y ciclos de cambio, las runas para la introspección y la guía espiritual, la numerología para comprender rasgos de personalidad y ciclos vitales. Prueba una búsqueda por palabra clave o explora la enciclopedia para comparar.' },
       { q: '¿Por qué no encuentro resultados para el término que busqué?', a: 'El motor busca coincidencias exactas o parciales en títulos y palabras clave: prueba un sinónimo o un término más general, por ejemplo "cartas" en lugar de "tarot" o "signo" en lugar de "horóscopo", o consulta la enciclopedia esotérica para un índice completo de los temas tratados.' }
     ]
@@ -862,9 +835,7 @@ function applyTheme(isDay) {
 document.getElementById('themeToggle')?.addEventListener('click', () => { isDayMode = !isDayMode; applyTheme(isDayMode); });
 
 /* ── Premium Gate (standard) ── */
-function isPremium() {
-  return typeof window.isPremium === 'function' ? window.isPremium() : localStorage.getItem('myst_premium') === '1';
-}
+function isPremium(){return true;}
 function closePremiumModal() {
   document.getElementById('premiumModal')?.classList.remove('show');
   document.getElementById('premiumModal')?.setAttribute('aria-hidden', 'true');
@@ -1050,5 +1021,9 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

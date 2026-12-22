@@ -971,7 +971,7 @@ signalGooglefcPresent();
 
   <!-- ── FOOTER ── -->
   <footer class="page-footer">
-    <p class="footer-text" id="footer-copyright">© 2026 MYSTICA Oracoli · Mago Petro</p>
+    <p class="footer-text" id="footer-copyright">© 2025–2026 MYSTICA Oracoli · Mago Petro</p>
     <div class="footer-links">
       <a href="./index.html" class="footer-link" id="footer-home">Home</a>
       <a href="./contatti.html" class="footer-link" id="footer-contatti">Contatti</a>
@@ -980,20 +980,9 @@ signalGooglefcPresent();
   </footer>
 
   <!-- ── PREMIUM MODAL ── -->
-  <div class="premium-modal" id="premium-modal" aria-hidden="true">
-    <div class="premium-modal-content">
-      <div class="premium-modal-icon">✨</div>
-      <h3 class="premium-modal-title" id="prem-title">Contenuto Premium</h3>
-      <p class="premium-modal-text" id="prem-text">Questa funzione avanzata è disponibile solo per i nostri utenti premium. Sblocca accesso completo a tutti gli oracoli e alle meditazioni guidate.</p>
-      <div class="premium-modal-btns">
-        <a href="#" onclick="openStripeCheckout();return false;" class="btn" id="prem-btn">Attiva Premium — 4,99€</a>
-        <button class="btn btn-sec" onclick="closePremiumModal()" id="prem-close">Continua Gratis</button>
-      </div>
-    </div>
-  </div>
+  
 
   <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
     /* ── Utility Functions ── */
     const $ = id => document.getElementById(id);
@@ -1057,9 +1046,8 @@ signalGooglefcPresent();
         },
         premTitle: 'Contenuto Premium',
         premText: 'Questa funzione avanzata è disponibile solo per i nostri utenti premium. Sblocca accesso completo a tutti gli oracoli e alle meditazioni guidate.',
-        premBtn: 'Attiva Premium — 4,99€',
         premClose: 'Continua Gratis',
-        footerCopyright: '© 2026 MYSTICA Oracoli · Mago Petro',
+        footerCopyright: '© 2025–2026 MYSTICA Oracoli · Mago Petro',
         footerHome: 'Home',
         footerContatti: 'Contatti',
         footerAbout: 'Chi Siamo',
@@ -1135,9 +1123,8 @@ signalGooglefcPresent();
         },
         premTitle: 'Premium Content',
         premText: 'This advanced feature is available only for our premium users. Unlock full access to all oracles and guided meditations.',
-        premBtn: 'Activate Premium — €4.99',
         premClose: 'Continue Free',
-        footerCopyright: '© 2026 MYSTICA Oracles · Mago Petro',
+        footerCopyright: '© 2025–2026 MYSTICA Oracles · Mago Petro',
         footerHome: 'Home',
         footerContatti: 'Contact',
         footerAbout: 'About',
@@ -1213,9 +1200,8 @@ signalGooglefcPresent();
         },
         premTitle: 'Contenido Premium',
         premText: 'Esta función avanzada está disponible solo para nuestros usuarios premium. Desbloquea acceso completo a todos los oráculos y meditaciones guiadas.',
-        premBtn: 'Activar Premium — 4,99€',
         premClose: 'Continuar Gratis',
-        footerCopyright: '© 2026 MYSTICA Oráculos · Mago Petro',
+        footerCopyright: '© 2025–2026 MYSTICA Oráculos · Mago Petro',
         footerHome: 'Inicio',
         footerContatti: 'Contacto',
         footerAbout: 'Acerca de',
@@ -1467,20 +1453,8 @@ signalGooglefcPresent();
     }
 
     /* ── Premium Check ── */
-    function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-      return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-    }
+    
+function isPremium(){return true;}
 
     function requirePremium(callback) {
       if (isPremium()) {
@@ -1828,5 +1802,9 @@ function isPremium() {
 
     document.addEventListener('DOMContentLoaded', init);
   </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

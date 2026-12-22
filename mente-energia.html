@@ -1,7 +1,7 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
   ║         MYSTICA ORACOLI — mysticaoracoli.it                  ║
-  ║  © 2025-2026 Mago Petro / PetroCorporation                   ║
+  ║  © 2025–2026 Mago Petro / PetroCorporation                   ║
   ║  Tutti i diritti riservati. All rights reserved.             ║
   ║  Sviluppato da: Dott. Petrolese Giovanni                     ║
   ╚══════════════════════════════════════════════════════════════╝
@@ -75,7 +75,7 @@ signalGooglefcPresent();
       "name": "Cos'è la meditazione mindfulness e come si pratica?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La meditazione mindfulness consiste nel portare l'attenzione al momento presente senza giudicare. La pratica fondamentale è seguire il respiro: si osserva l'aria che entra ed esce, e quando la mente vaga si riporta gentilmente l'attenzione al respiro. Anche 10 minuti al giorno producono benefici documentati su stress, ansia e qualità del sonno."
+        "text": "La meditazione mindfulness consiste nel portare l'attenzione al momento presente senza giudicare. La pratica fondamentale è seguire il respiro: si osserva l'aria che entra ed esce, e quando la mente vaga si riporta gentilmente l'attenzione al respiro. Anche 10 minuti al giorno possono aiutare a rilassarsi e a staccare la mente."
       }
     },
     {
@@ -83,7 +83,7 @@ signalGooglefcPresent();
       "name": "Quali sono i benefici del Pranayama e della respirazione consapevole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Il Pranayama — l'arte yogi di controllare il respiro — agisce direttamente sul sistema nervoso autonomo. La respirazione 4-7-8 attiva il parasimpatico riducendo cortisolo e ansia. La Coerenza Cardiaca (5-5) migliora la variabilità della frequenza cardiaca. Il Kapalabhati aumenta l'energia e purifica i canali energetici (nadis). Studi scientifici confermano riduzioni significative di ansia e pressione arteriosa."
+        "text": "Il Pranayama — l'arte yogi di controllare il respiro — agisce direttamente sul sistema nervoso autonomo. La respirazione 4-7-8 attiva il parasimpatico riducendo cortisolo e ansia. La Coerenza Cardiaca (5-5) migliora la variabilità della frequenza cardiaca. Il Kapalabhati aumenta l'energia e purifica i canali energetici (nadis). Molte persone la trovano utile per rilassarsi e concentrarsi."
       }
     },
     {
@@ -91,7 +91,7 @@ signalGooglefcPresent();
       "name": "Come funziona l'EFT Tapping e su cosa è efficace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L'EFT (Emotional Freedom Technique) combina acupressione su 9 punti dei meridiani con verbalizzazione del problema emotivo. Agisce come \"segnale di sicurezza\" all'amigdala, interrompendo la risposta di paura o stress. È documentata da studi clinici per ansia, PTSD, fobie, dolore cronico, blocchi creativi e dipendenze. Una sessione completa dura 10-20 minuti."
+        "text": "L'EFT (Emotional Freedom Technique) combina acupressione su 9 punti dei meridiani con verbalizzazione del problema emotivo. Agisce come \"segnale di sicurezza\" all'amigdala, interrompendo la risposta di paura o stress. Alcune persone la utilizzano come pratica di benessere e rilassamento; non è una terapia e non sostituisce cure mediche o psicologiche. Una sessione completa dura 10-20 minuti."
       }
     },
     {
@@ -556,7 +556,7 @@ textarea::placeholder{color:var(--muted)}
         Scendi lentamente: fronte, occhi, guance, mandibola (spesso tesa senza saperlo), collo, spalle. Ogni parte del corpo che tocchi con l'attenzione, liberala.<br><br>
         Continua: petto, cuore, plesso solare, addome. Senti il respiro che muove il diaframma. Poi le anche, le cosce, le ginocchia, i polpacci, i piedi. Osserva le dita dei piedi — senti qualcosa?<br><br>
         Infine, percepisci il corpo nella sua interezza come un campo di sensazioni. Rimani qui per alcuni minuti. Poi riporta attenzione al respiro e apri lentamente gli occhi.
-        <div class="script-note">💡 Praticato regolarmente migliora la propriocezione e riduce il dolore cronico. È la tecnica base dei programmi MBSR (Mindfulness-Based Stress Reduction).</div>
+        <div class="script-note">💡 Praticato regolarmente può favorire rilassamento e consapevolezza del corpo. È la tecnica base dei programmi MBSR (Mindfulness-Based Stress Reduction).</div>
       </div>
     </div>
 
@@ -1169,26 +1169,14 @@ textarea::placeholder{color:var(--muted)}
     <a href="./about.html">Chi Siamo</a>
     <a href="./privacy.html">Privacy</a>
   </div>
-  <p class="footer-copy" id="footer-copy">© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p class="footer-copy" id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p class="footer-disclaimer" id="footer-disclaimer">Le tecniche di meditazione, respirazione e tapping descritte hanno scopo informativo e di benessere personale. Non sostituiscono diagnosi medica o psicologica.</p>
 </footer>
 
 <!-- ── Premium Modal ── -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-modal="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca meditazioni avanzate, diari illimitati e interpretazioni complete per la tua crescita spirituale.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ── LANG Object ── */
 const LANG = {
@@ -1197,16 +1185,11 @@ const LANG = {
     music: { on: '🎵 ON', off: '🔇 OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca meditazioni avanzate, diari illimitati e interpretazioni complete per la tua crescita spirituale.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli — Mente & Energia',
     shareText: 'Scopri meditazione guidata, Pranayama, EFT, ipnosi e sincronicità su MYSTICA Oracoli 🧠✨',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Le tecniche di meditazione, respirazione e tapping descritte hanno scopo informativo e di benessere personale. Non sostituiscono diagnosi medica o psicologica.',
     heroDesc: 'Tecniche antiche e moderne per espandere la coscienza, liberare blocchi energetici e riconoscere i messaggi dell\'universo.',
     seo: {
@@ -1218,9 +1201,9 @@ const LANG = {
       ogLocale: 'it_IT',
       htmlLang: 'it',
       faqLD: [
-        { q: 'Cos\'è la meditazione mindfulness e come si pratica?', a: 'La meditazione mindfulness consiste nel portare l\'attenzione al momento presente senza giudicare. La pratica fondamentale è seguire il respiro: si osserva l\'aria che entra ed esce, e quando la mente vaga si riporta gentilmente l\'attenzione al respiro. Anche 10 minuti al giorno producono benefici documentati su stress, ansia e qualità del sonno.' },
-        { q: 'Quali sono i benefici del Pranayama e della respirazione consapevole?', a: 'Il Pranayama — l\'arte yogi di controllare il respiro — agisce direttamente sul sistema nervoso autonomo. La respirazione 4-7-8 attiva il parasimpatico riducendo cortisolo e ansia. La Coerenza Cardiaca (5-5) migliora la variabilità della frequenza cardiaca. Il Kapalabhati aumenta l\'energia e purifica i canali energetici (nadis). Studi scientifici confermano riduzioni significative di ansia e pressione arteriosa.' },
-        { q: 'Come funziona l\'EFT Tapping e su cosa è efficace?', a: 'L\'EFT (Emotional Freedom Technique) combina acupressione su 9 punti dei meridiani con verbalizzazione del problema emotivo. Agisce come "segnale di sicurezza" all\'amigdala, interrompendo la risposta di paura o stress. È documentata da studi clinici per ansia, PTSD, fobie, dolore cronico, blocchi creativi e dipendenze. Una sessione completa dura 10-20 minuti.' },
+        { q: 'Cos\'è la meditazione mindfulness e come si pratica?', a: 'La meditazione mindfulness consiste nel portare l\'attenzione al momento presente senza giudicare. La pratica fondamentale è seguire il respiro: si osserva l\'aria che entra ed esce, e quando la mente vaga si riporta gentilmente l\'attenzione al respiro. Anche 10 minuti al giorno possono aiutare a rilassarsi e a staccare la mente.' },
+        { q: 'Quali sono i benefici del Pranayama e della respirazione consapevole?', a: 'Il Pranayama — l\'arte yogi di controllare il respiro — agisce direttamente sul sistema nervoso autonomo. La respirazione 4-7-8 attiva il parasimpatico riducendo cortisolo e ansia. La Coerenza Cardiaca (5-5) migliora la variabilità della frequenza cardiaca. Il Kapalabhati aumenta l\'energia e purifica i canali energetici (nadis). Molte persone la trovano utile per rilassarsi e concentrarsi.' },
+        { q: 'Come funziona l\'EFT Tapping e su cosa è efficace?', a: 'L\'EFT (Emotional Freedom Technique) combina acupressione su 9 punti dei meridiani con verbalizzazione del problema emotivo. Agisce come "segnale di sicurezza" all\'amigdala, interrompendo la risposta di paura o stress. Alcune persone la utilizzano come pratica di benessere e rilassamento; non è una terapia e non sostituisce cure mediche o psicologiche. Una sessione completa dura 10-20 minuti.' },
         { q: 'Cos\'è la regressione a vite passate e è sicura?', a: 'La regressione ipnotica usa uno stato di trance leggera per accedere a memorie subconsce — che siano di questa vita o di esistenze precedenti secondo la visione spirituale. Pionieri come Brian Weiss (Yale) e Dolores Cannon hanno documentato migliaia di casi. È sicura se praticata con intenzione e in uno spazio emotivo stabile. Chi ha traumi attivi è consigliato lavorare prima con uno psicoterapeuta.' },
         { q: 'Cosa sono le sincronicità secondo Jung e come interpretarle?', a: 'Carl Gustav Jung coniò il termine "sincronicità" nel 1952 per descrivere coincidenze significative prive di causalità apparente — un pensiero che si manifesta fisicamente, il numero 11:11 visto ripetutamente, l\'animale che appare in sogno e nella vita reale. Jung le considerava messaggi dell\'inconscio collettivo. Interpretarle richiede di notare il contesto emotivo: cosa stavi pensando nel momento della coincidenza?' }
       ]
@@ -1248,16 +1231,11 @@ const LANG = {
     music: { on: '🎵 ON', off: '🔇 OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock advanced meditations, unlimited journals and complete interpretations for your spiritual growth.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles — Mind & Energy',
     shareText: 'Explore guided meditation, Pranayama, EFT, hypnosis and synchronicities on MYSTICA Oracles 🧠✨',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Meditation, breathing and tapping techniques described here are for informational and personal wellbeing purposes only. They do not replace medical or psychological diagnosis.',
     heroDesc: 'Ancient and modern techniques to expand consciousness, release energy blocks and recognise the messages of the universe.',
     seo: {
@@ -1299,16 +1277,11 @@ const LANG = {
     music: { on: '🎵 ON', off: '🔇 OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea meditaciones avanzadas, diarios ilimitados e interpretaciones completas para tu crecimiento espiritual.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos — Mente & Energía',
     shareText: 'Descubre meditación guiada, Pranayama, EFT, hipnosis y sincronicidades en MYSTICA Oráculos 🧠✨',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
-    footerCopy: '© 2025-2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'Las técnicas de meditación, respiración y tapping descritas tienen fines informativos y de bienestar personal. No reemplazan el diagnóstico médico o psicológico.',
     heroDesc: 'Técnicas antiguas y modernas para expandir la conciencia, liberar bloqueos energéticos y reconocer los mensajes del universo.',
     seo: {
@@ -1470,18 +1443,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
 });
 
 /* ── Premium Gate ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 function requirePremium() {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1862,5 +1825,10 @@ document.addEventListener('DOMContentLoaded', () => {
   applyLang();
 });
 </script>
+<p style="max-width:800px;margin:24px auto;padding:12px 16px;font-size:.85rem;opacity:.8;text-align:center">⚠️ Le pratiche descritte in questa pagina sono proposte di benessere e intrattenimento: non sostituiscono diagnosi, terapie o consigli di medici e psicologi. In caso di ansia, depressione o dolore persistente rivolgiti a un professionista sanitario.</p>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

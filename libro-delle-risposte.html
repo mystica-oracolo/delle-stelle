@@ -829,23 +829,13 @@ signalGooglefcPresent();
 
   <!-- Footer -->
   <footer class="page-footer">
-    <p id="footer-text">© 2026 MYSTICA Oracoli · <a href="./about.html">Chi siamo</a> · <a href="./index.html">Home</a></p>
+    <p id="footer-text">© 2025–2026 MYSTICA Oracoli · <a href="./about.html">Chi siamo</a> · <a href="./index.html">Home</a></p>
   </footer>
 
   <!-- Premium Modal -->
-  <div class="premium-modal" id="premium-modal" aria-hidden="true">
-    <div class="modal-content">
-      <h2 id="modal-title">Premium Unlock</h2>
-      <p id="modal-desc">Sblocca funzioni esclusive e approfondimenti</p>
-      <div class="modal-buttons">
-        <a class="modal-btn modal-btn-premium" id="modal-stripe-btn" href="#" onclick="openStripeCheckout();return false;" target="_blank">Attiva Premium</a>
-        <button class="modal-btn modal-btn-close" id="modal-close-btn">Chiudi</button>
-      </div>
-    </div>
-  </div>
+  
 
   <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
   /* ── LANGUAGE & SEO DATA ── */
   const LANG = {
@@ -901,7 +891,7 @@ signalGooglefcPresent();
         }
       ],
       
-      footer_text: '© 2026 MYSTICA Oracoli · <a href="./about.html">Chi siamo</a> · <a href="./index.html">Home</a>',
+      footer_text: '© 2025–2026 MYSTICA Oracoli · <a href="./about.html">Chi siamo</a> · <a href="./index.html">Home</a>',
       
       seo: {
         title: 'Libro delle Risposte Online Gratis',
@@ -966,7 +956,7 @@ signalGooglefcPresent();
         }
       ],
       
-      footer_text: '© 2026 MYSTICA Oracoli · <a href="./about.html">About Us</a> · <a href="./index.html">Home</a>',
+      footer_text: '© 2025–2026 MYSTICA Oracoli · <a href="./about.html">About Us</a> · <a href="./index.html">Home</a>',
       
       seo: {
         title: 'Free Online Book of Answers | Oracle Tool - MYSTICA',
@@ -1031,7 +1021,7 @@ signalGooglefcPresent();
         }
       ],
       
-      footer_text: '© 2026 MYSTICA Oracoli · <a href="./about.html">Acerca de Nosotros</a> · <a href="./index.html">Inicio</a>',
+      footer_text: '© 2025–2026 MYSTICA Oracoli · <a href="./about.html">Acerca de Nosotros</a> · <a href="./index.html">Inicio</a>',
       
       seo: {
         title: 'Libro de las Respuestas en Línea Gratis | Oráculo Místico - MYSTICA',
@@ -1240,20 +1230,8 @@ signalGooglefcPresent();
   let currentLang = localStorage.getItem('myst_lang') || 'it';
   let currentTheme = localStorage.getItem('myst_theme') || 'night';
 
-  function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-    return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-  }
+  
+function isPremium(){return true;}
 
   function requirePremium(featureName) {
     if (!isPremium()) {
@@ -1340,7 +1318,6 @@ function isPremium() {
 
     document.getElementById('modal-title').textContent = 'Premium Unlock';
     document.getElementById('modal-desc').textContent = 'Sblocca funzioni esclusive e approfondimenti';
-    document.getElementById('modal-stripe-btn').textContent = 'Attiva Premium';
     document.getElementById('modal-close-btn').textContent = 'Chiudi';
   }
 
@@ -1534,5 +1511,9 @@ function isPremium() {
   document.addEventListener('DOMContentLoaded', init);
   </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

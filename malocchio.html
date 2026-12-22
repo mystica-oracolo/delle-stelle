@@ -1,7 +1,7 @@
 <!--
   ╔══════════════════════════════════════════════════════════════╗
   ║         MYSTICA ORACOLI — mysticaoracoli.it                  ║
-  ║  © 2025-2026 PetroCorporation — Dott. Petrolese Giovanni     ║
+  ║  © 2025–2026 PetroCorporation — Dott. Petrolese Giovanni     ║
   ║  Tutti i diritti riservati. All rights reserved.             ║
   ║  Vietata la riproduzione, copia o distribuzione              ║
   ║  anche parziale senza autorizzazione scritta.                ║
@@ -663,15 +663,7 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
       <div style="font-family:'Cinzel',serif;color:var(--gold);font-size:15px;letter-spacing:.5px" id="adGateLabel">✦ IL MALOCCHIO ✦</div>
       <p style="font-size:11px;color:var(--muted);margin-top:6px" id="adGateSubtitle">Un momento di attesa per supportare l'oracolo</p>
     </div>
-    <div class="ad-wrap" style="margin:0 0 14px;min-height:90px">
-      <div class="ad-label">Pubblicità</div>
-      <div id="adGateSlot">
-        <ins class="adsbygoogle" style="display:block;width:100%;min-height:90px"
-             data-ad-client="ca-pub-0522720046244970" data-ad-slot="auto"
-             data-ad-format="auto" data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-    </div>
+    
     <button class="btn-gate" id="adGateBtn" onclick="adGateProceed()" disabled style="opacity:.5" aria-label="Continua alla pagina">
       Continua in 5...
     </button>
@@ -679,20 +671,7 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
 </div>
 
 <!-- ── PREMIUM MODAL ── -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-labelledby="premium-title">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca rituali completi, protezioni avanzate e consulti illimitati sul Malocchio.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()"
-      aria-label="Acquista MYSTICA Premium">🧿 Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()"
-      aria-label="Continua gratis">Continua Gratis</button>
-  </div>
-</div>
+
 
 <div id="app">
 
@@ -740,13 +719,7 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
     </nav>
 
     <!-- AD SLOT 1 -->
-    <div class="ad-slot" aria-hidden="true">
-      <div class="ad-label">Pubblicità</div>
-      <ins class="adsbygoogle" style="display:block;width:100%;min-height:90px"
-           data-ad-client="ca-pub-0522720046244970" data-ad-slot="auto"
-           data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
+    
 
     <!-- ══════════════════════════════════════════════════════
          SEZIONE 1 — ORIGINI STORICHE
@@ -864,13 +837,7 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
     </div>
 
     <!-- AD SLOT 2 -->
-    <div class="ad-slot" aria-hidden="true">
-      <div class="ad-label">Pubblicità</div>
-      <ins class="adsbygoogle" style="display:block;width:100%;min-height:90px"
-           data-ad-client="ca-pub-0522720046244970" data-ad-slot="auto"
-           data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
+    
 
     <!-- ══════════════════════════════════════════════════════
          SEZIONE 3 — COME TOGLIERLO
@@ -1036,13 +1003,7 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
     </div>
 
     <!-- AD SLOT 3 -->
-    <div class="ad-slot" aria-hidden="true">
-      <div class="ad-label">Pubblicità</div>
-      <ins class="adsbygoogle" style="display:block;width:100%;min-height:90px"
-           data-ad-client="ca-pub-0522720046244970" data-ad-slot="auto"
-           data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
+    
 
     <!-- ══════════════════════════════════════════════════════
          SEZIONE 5 — TRADIZIONI NEL MONDO
@@ -1332,11 +1293,10 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
 </div><!-- /app -->
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════════════
    MYSTICA ORACOLI — malocchio.html
-   Template v2.3 — © 2025-2026 PetroCorporation
+   Template v2.3 — © 2025–2026 PetroCorporation
 ══════════════════════════════════════════════════════════ */
 
 /* ── LANG Object ── */
@@ -1346,11 +1306,6 @@ const LANG = {
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca rituali completi, protezioni avanzate e consulti illimitati sul Malocchio.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: '🧿 Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Tutto sul Malocchio: origini millenarie, come riconoscerlo, rituali per toglierlo e amuleti protettivi. Una guida completa su MYSTICA Oracoli!',
     shareIntro: 'Hai trovato utile questa guida sul Malocchio?',
@@ -1399,11 +1354,6 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock complete rituals, advanced protection guides and unlimited Evil Eye consultations.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: '🧿 Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles',
     shareText: 'Everything about the Evil Eye: ancient origins, how to detect it, removal rituals and protective amulets. A complete guide on MYSTICA Oracles!',
     shareIntro: 'Did you find this Evil Eye guide useful?',
@@ -1452,11 +1402,6 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea rituales completos, guías de protección avanzada y consultas ilimitadas sobre el Mal de Ojo.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: '🧿 Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Todo sobre el Mal de Ojo: orígenes milenarios, cómo reconocerlo, rituales para quitarlo y amuletos protectores. ¡Una guía completa en MYSTICA Oráculos!',
     shareIntro: '¿Te resultó útil esta guía sobre el Mal de Ojo?',
@@ -1668,20 +1613,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
 });
 
 /* ── Premium Gate ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() {
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 
 function requirePremium(actionType) {
   if (isPremium()) return true;
@@ -1805,5 +1738,9 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

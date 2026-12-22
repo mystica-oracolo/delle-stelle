@@ -67,7 +67,7 @@ signalGooglefcPresent();
           "name": "I Tarocchi online sono davvero gratuiti?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sì. La Lettura Semplice a 3 carte e la maggior parte delle stese tematiche (amore, lavoro, salute, sì/no, zingara, egiziana, angeli, coppia) sono completamente gratuite e senza registrazione. Solo le stese estese a 5 carte come la Croce della Vita, i Tarocchi Celtici e i Tarocchi di Marsiglia richiedono lo sblocco Premium una tantum."
+            "text": "Sì. La Lettura Semplice a 3 carte e la maggior parte delle stese tematiche (amore, lavoro, salute, sì/no, zingara, egiziana, angeli, coppia) sono completamente gratuite e senza registrazione. Solo le stese estese a 5 carte come la Croce della Vita, i Tarocchi Celtici e i Tarocchi di Marsiglia sono gratuite una tantum."
           }
         },
         {
@@ -617,7 +617,7 @@ signalGooglefcPresent();
         <span class="faq-icon" aria-hidden="true">+</span>
       </button>
       <div class="faq-answer" id="faq-ans-0" hidden="">
-        <p>Sì, la Lettura Semplice a 3 carte e la maggior parte delle stese tematiche sono gratuite e senza registrazione. Solo le stese estese a 5 carte (Croce della Vita, Tarocchi Celtici, Tarocchi di Marsiglia) richiedono lo sblocco Premium a 4,99€ una tantum. Puoi approfondire la struttura del mazzo nella nostra <a href="./guida-tarocchi.html">guida completa ai Tarocchi</a>.</p>
+        <p>Sì, la Lettura Semplice a 3 carte e la maggior parte delle stese tematiche sono gratuite e senza registrazione. Puoi approfondire la struttura del mazzo nella nostra <a href="./guida-tarocchi.html">guida completa ai Tarocchi</a>.</p>
       </div>
     </div>
   
@@ -703,7 +703,7 @@ signalGooglefcPresent();
       <a href="./about.html">Chi Siamo</a>
       <a href="./privacy.html">Privacy</a>
     </div>
-    <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+    <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
     <p id="footer-disclaimer" class="footer-disclaimer">I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita interiore: non sostituiscono consulenze mediche, legali, finanziarie o psicologiche professionali.</p>
   </footer>
 
@@ -726,20 +726,9 @@ signalGooglefcPresent();
 </div>
 
 <!-- ═══ PREMIUM MODAL ═══ -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Stesa Premium</h2>
-    <p id="premium-text">Questa stesa è una lettura estesa (5 carte). Sblocca tutte le stese avanzate, lo storico illimitato e le interpretazioni complete.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ═══════════════════════════════════════════════════
    LANG — Oggetto Multilingua Completo (IT / EN / ES)
@@ -767,11 +756,6 @@ it: {
   foPlaceholder: 'Nome (es. Maria)',
   foCancel: 'Annulla',
   foConfirm: 'Conferma',
-  premiumTitle: '✦ Stesa Premium',
-  premiumText: 'Questa stesa è una lettura estesa (5 carte). Sblocca tutte le stese avanzate, lo storico illimitato e le interpretazioni complete.',
-  premiumPrice: 'Solo 4,99€ una tantum',
-  premiumBtn: 'Sblocca MYSTICA Premium',
-  premiumSkip: 'Continua Gratis',
   shareTitle: 'MYSTICA Oracoli',
   shareText: '🃏 Ho appena fatto una lettura dei Tarocchi su MYSTICA! Scoprila anche tu.',
   shareCopy: '🔗 Copia Link',
@@ -779,7 +763,7 @@ it: {
   toastSaved: '📚 Lettura salvata ✨',
   toastSaveError: 'Errore nel salvataggio',
   toastCopied: '📋 Lettura copiata!',
-  footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+  footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
   footerDisclaimer: 'I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita interiore: non sostituiscono consulenze mediche, legali, finanziarie o psicologiche professionali.',
   seo: {
     title: 'Tarocchi Online Gratis — Lettura 78 Carte | MYSTICA Oracoli',
@@ -790,7 +774,7 @@ it: {
     ogLocale: 'it_IT',
     htmlLang: 'it',
     faqLD: [
-      { q: 'I Tarocchi online sono davvero gratuiti?', a: 'Sì. La Lettura Semplice a 3 carte e la maggior parte delle stese tematiche (amore, lavoro, salute, sì/no, zingara, egiziana, angeli, coppia) sono completamente gratuite e senza registrazione. Solo le stese estese a 5 carte come la Croce della Vita, i Tarocchi Celtici e i Tarocchi di Marsiglia richiedono lo sblocco Premium una tantum.' },
+      { q: 'I Tarocchi online sono davvero gratuiti?', a: 'Sì. La Lettura Semplice a 3 carte e la maggior parte delle stese tematiche (amore, lavoro, salute, sì/no, zingara, egiziana, angeli, coppia) sono completamente gratuite e senza registrazione. Solo le stese estese a 5 carte come la Croce della Vita, i Tarocchi Celtici e i Tarocchi di Marsiglia sono gratuite una tantum.' },
       { q: 'Qual è la differenza tra Arcani Maggiori e Minori?', a: 'I 22 Arcani Maggiori rappresentano grandi archetipi esistenziali e tappe karmiche del cammino di vita, come Il Matto o La Morte. I 56 Arcani Minori, divisi in Bastoni, Coppe, Spade e Pentacoli, descrivono situazioni quotidiane più concrete legate ad azione, emozioni, pensiero e materia.' },
       { q: 'Cosa significa una carta invertita?', a: 'Una carta che esce invertita (capovolta) non indica automaticamente un evento negativo, ma suggerisce un blocco, un ritardo, un\'energia ancora interiore o un aspetto d\'ombra da integrare prima che la qualità della carta si manifesti pienamente nella realtà.' },
       { q: 'Quale stesa scegliere tra le tante disponibili?', a: 'Per una domanda generale scegli la Lettura Semplice a 3 carte; per un sì o no rapido la Stesa Sì o No; per questioni di cuore i Tarocchi dell\'Amore o per la Coppia; per il lavoro o la salute le stese dedicate; per un\'analisi profonda la Croce della Vita o i Tarocchi Celtici.' },
@@ -808,7 +792,7 @@ it: {
   artP4: 'Tra gli errori più comuni di chi si avvicina ai Tarocchi per la prima volta c\'è la tendenza a leggere ogni carta in isolamento, ignorando il contesto della domanda e delle carte circostanti, oltre alla convinzione — un mito da sfatare — che alcune carte come la Morte o il Diavolo annuncino sempre eventi catastrofici: nella stragrande maggioranza delle tradizioni esoteriche queste carte indicano trasformazione necessaria e confronto con le proprie ombre, non disgrazia letterale. Un altro mito diffuso è l\'idea che i Tarocchi abbiano un\'origine egizia certa: gli storici concordano che si tratti di un\'invenzione settecentesca priva di riscontri archeologici, sebbene il fascino di quella narrazione abbia comunque ispirato varianti tematiche come i Tarocchi Egiziani ancora oggi diffusi.',
   artP5: 'A differenza delle Rune, sistema runico-divinatorio germanico legato a un alfabeto sacro e a un lancio casuale di pochi simboli, o dell\'I Ching cinese, basato su 64 esagrammi costruiti da linee yin e yang, i Tarocchi offrono un linguaggio visivo narrativo molto più ricco, capace di restituire scenari complessi attraverso l\'interazione di più carte in una stesa. Una curiosità poco nota è che il termine "Tarocchi" potrebbe derivare dal fiume Taro in Emilia, secondo alcune ipotesi etimologiche, mentre la scuola di Marsiglia e quella di Rider-Waite restano oggi le due principali correnti iconografiche da cui derivano quasi tutti i mazzi moderni, comprese le numerose varianti tematiche (zingara, angeliche, celtiche) diffuse nella cartomanzia contemporanea.',
   faq: [
-    { q: 'I Tarocchi online sono davvero gratuiti?', a: 'Sì, la Lettura Semplice a 3 carte e la maggior parte delle stese tematiche sono gratuite e senza registrazione. Solo le stese estese a 5 carte (Croce della Vita, Tarocchi Celtici, Tarocchi di Marsiglia) richiedono lo sblocco Premium a 4,99€ una tantum. Puoi approfondire la struttura del mazzo nella nostra <a href="./guida-tarocchi.html">guida completa ai Tarocchi</a>.' },
+    { q: 'I Tarocchi online sono davvero gratuiti?', a: 'Sì, la Lettura Semplice a 3 carte e la maggior parte delle stese tematiche sono gratuite e senza registrazione. Puoi approfondire la struttura del mazzo nella nostra <a href="./guida-tarocchi.html">guida completa ai Tarocchi</a>.' },
     { q: 'Qual è la differenza tra Arcani Maggiori e Minori?', a: 'I 22 Arcani Maggiori rappresentano grandi archetipi e tappe karmiche del cammino di vita. I 56 Arcani Minori, divisi in Bastoni, Coppe, Spade e Pentacoli, descrivono situazioni quotidiane legate ad azione, emozioni, pensiero e materia. Ogni seme ha una propria energia elementale distinta.' },
     { q: 'Cosa significa una carta che esce invertita?', a: 'Una carta invertita non indica automaticamente un evento negativo: suggerisce un blocco, un ritardo o un\'energia ancora interiore da integrare prima di manifestarsi pienamente. Va sempre letta in relazione alla domanda posta e alle carte vicine nella stesa.' },
     { q: 'Quale stesa dovrei scegliere tra le tante disponibili?', a: 'Per una domanda generale scegli la Lettura Semplice a 3 carte; per un sì o no rapido la Stesa Sì o No; per questioni di cuore i Tarocchi dell\'Amore o per la Coppia; per lavoro e salute le stese dedicate; per un\'analisi profonda la Croce della Vita o i Tarocchi Celtici.' },
@@ -841,11 +825,6 @@ en: {
   foPlaceholder: 'Name (e.g. Mary)',
   foCancel: 'Cancel',
   foConfirm: 'Confirm',
-  premiumTitle: '✦ Premium Spread',
-  premiumText: 'This is an extended 5-card reading. Unlock all advanced spreads, unlimited history and complete interpretations.',
-  premiumPrice: 'Only €4.99 one-time',
-  premiumBtn: 'Unlock MYSTICA Premium',
-  premiumSkip: 'Continue Free',
   shareTitle: 'MYSTICA Oracles',
   shareText: '🃏 I just did a Tarot reading on MYSTICA! Try it yourself.',
   shareCopy: '🔗 Copy Link',
@@ -853,7 +832,7 @@ en: {
   toastSaved: '📚 Reading saved ✨',
   toastSaveError: 'Error while saving',
   toastCopied: '📋 Reading copied!',
-  footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+  footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
   footerDisclaimer: 'The content on this page is for entertainment and personal reflection purposes and does not replace professional medical, legal, financial or psychological advice.',
   seo: {
     title: 'Free Online Tarot Reading — 78 Cards | MYSTICA Oracles',
@@ -885,7 +864,7 @@ en: {
   artP6: 'Anyone who reads cards regularly knows that the way you phrase your question matters almost as much as the card that comes up. A vague question like "what does the future hold" tends to produce an equally vague answer; it works far better to ask "what do I need to understand right now about this specific situation." It helps to keep a small journal of your draws, even just the daily card jotted in a notebook: reading it back a few weeks later reveals patterns that are easy to miss in the moment. Beginners also tend to underestimate the role of setting: shuffling calmly, without rushing, at a moment free from phone notifications or the noise of the day, noticeably changes the quality of a reading — not through magic, but because it helps you ask more honest questions of yourself.',
   artP7: 'Over time, many readers develop an almost familiar relationship with certain cards that keep reappearing at turning points in their lives. That is no coincidence: the same archetypal figures — the Hermit during periods of withdrawal, the Tower during sudden upheavals, the Star after a hard stretch — recur because they describe universal phases of human experience, not fixed, one-off events. This is why Tarot works best as an exercise in inner dialogue rather than an oracle to hand your decisions over to: the card raises the right question, but the answer stays a conversation between you and what you are actually living through.',
   faq: [
-    { q: 'Is the online Tarot reading really free?', a: 'Yes, the Simple 3-card Reading and most themed spreads are free with no registration. Only the extended 5-card spreads (Cross of Life, Celtic Tarot, Marseille Tarot) require a one-time €4.99 Premium unlock. You can learn more in our <a href="./guida-tarocchi.html">complete Tarot guide</a>.' },
+    { q: 'Is the online Tarot reading really free?', a: 'Yes, the Simple 3-card Reading and most themed spreads are free with no registration. You can learn more in our <a href="./guida-tarocchi.html">complete Tarot guide</a>.' },
     { q: 'What is the difference between Major and Minor Arcana?', a: 'The 22 Major Arcana represent major archetypes and karmic milestones of life. The 56 Minor Arcana, split into Wands, Cups, Swords and Pentacles, describe everyday situations tied to action, emotion, thought and material life, each suit with its own elemental energy.' },
     { q: 'What does a reversed card mean?', a: 'A reversed card does not automatically mean something negative: it suggests a block, a delay, or an inward energy that needs integration before fully manifesting. It should always be read in relation to the question and the neighbouring cards.' },
     { q: 'Which spread should I choose?', a: 'For a general question, choose the Simple 3-card Reading; for a quick yes or no, the Yes/No Spread; for matters of the heart, Love Tarot or Couple Tarot; for work and health, the dedicated spreads; for a deeper analysis, the Cross of Life or Celtic Tarot.' },
@@ -918,11 +897,6 @@ es: {
   foPlaceholder: 'Nombre (ej. María)',
   foCancel: 'Cancelar',
   foConfirm: 'Confirmar',
-  premiumTitle: '✦ Tirada Premium',
-  premiumText: 'Esta es una lectura extendida de 5 cartas. Desbloquea todas las tiradas avanzadas, el historial ilimitado y las interpretaciones completas.',
-  premiumPrice: 'Solo 4,99€ pago único',
-  premiumBtn: 'Desbloquear MYSTICA Premium',
-  premiumSkip: 'Continuar Gratis',
   shareTitle: 'MYSTICA Oráculos',
   shareText: '🃏 ¡Acabo de hacer una lectura de Tarot en MYSTICA! Pruébala tú también.',
   shareCopy: '🔗 Copiar Enlace',
@@ -930,7 +904,7 @@ es: {
   toastSaved: '📚 Lectura guardada ✨',
   toastSaveError: 'Error al guardar',
   toastCopied: '📋 ¡Lectura copiada!',
-  footerCopy: '© 2025 PetroCorporation · Dott. Petrolese Giovanni',
+  footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
   footerDisclaimer: 'El contenido de esta página tiene fines de entretenimiento y reflexión personal, y no sustituye el asesoramiento médico, legal, financiero o psicológico profesional.',
   seo: {
     title: 'Tarot Online Gratis — Lectura de 78 Cartas | MYSTICA Oráculos',
@@ -941,7 +915,7 @@ es: {
     ogLocale: 'es_ES',
     htmlLang: 'es',
     faqLD: [
-      { q: '¿El Tarot online es realmente gratuito?', a: 'Sí. La Tirada Simple de 3 cartas y la mayoría de las tiradas temáticas (amor, trabajo, salud, sí/no, gitana, egipcia, ángeles, pareja) son completamente gratuitas y sin registro. Solo las tiradas extendidas de 5 cartas, como la Cruz de la Vida, el Tarot Celta y el Tarot de Marsella, requieren el desbloqueo Premium de pago único.' },
+      { q: '¿El Tarot online es realmente gratuito?', a: 'Sí. La Tirada Simple de 3 cartas y la mayoría de las tiradas temáticas (amor, trabajo, salud, sí/no, gitana, egipcia, ángeles, pareja) son completamente gratuitas y sin registro. Solo las tiradas extendidas de 5 cartas, como la Cruz de la Vida, el Tarot Celta y el Tarot de Marsella, son gratuitas de pago único.' },
       { q: '¿Cuál es la diferencia entre Arcanos Mayores y Menores?', a: 'Los 22 Arcanos Mayores representan grandes arquetipos existenciales y etapas kármicas del camino de vida, como El Loco o La Muerte. Los 56 Arcanos Menores, divididos en Bastos, Copas, Espadas y Oros, describen situaciones cotidianas más concretas ligadas a la acción, las emociones, el pensamiento y la materia.' },
       { q: '¿Qué significa una carta invertida?', a: 'Una carta invertida no indica automáticamente un evento negativo: sugiere un bloqueo, un retraso o una energía aún interior que debe integrarse antes de manifestarse plenamente en la realidad.' },
       { q: '¿Qué tirada debería elegir entre las disponibles?', a: 'Para una pregunta general elige la Tirada Simple de 3 cartas; para un sí o no rápido, la Tirada Sí o No; para temas del corazón, el Tarot del Amor o de la Pareja; para trabajo y salud, las tiradas dedicadas; para un análisis profundo, la Cruz de la Vida o el Tarot Celta.' },
@@ -962,7 +936,7 @@ es: {
   artP6: 'Quien lee cartas con regularidad sabe que el momento de formular la pregunta cuenta casi tanto como la carta que sale. Una pregunta vaga como "qué me depara el futuro" produce casi siempre una respuesta igual de vaga: funciona mucho mejor preguntarse "qué necesito entender ahora sobre esta situación concreta". Vale la pena llevar un pequeño diario de las tiradas, aunque sea solo la carta del día anotada en un cuaderno: releerlo semanas después revela patrones que, en el momento, pasan fácilmente desapercibidos. Quien empieza también suele subestimar el papel del entorno: barajar con calma, sin prisa, en un momento libre de notificaciones del móvil o del ruido del día, cambia notablemente la calidad de la lectura, no por magia sino porque ayuda a formular preguntas más honestas con uno mismo.',
   artP7: 'Con el tiempo, muchos lectores desarrollan una relación casi familiar con ciertas cartas que reaparecen en los momentos de cambio de su vida. No es casualidad: las mismas figuras arquetípicas —el Ermitaño en los periodos de retiro, la Torre en los derrumbes repentinos, la Estrella tras un momento difícil— se repiten porque describen fases universales de la experiencia humana, no acontecimientos fijos e inmutables. Por eso el Tarot funciona mejor como ejercicio de diálogo interior que como oráculo al que delegar decisiones: la carta plantea la pregunta correcta, pero la respuesta sigue siendo una conversación entre tú y lo que realmente estás viviendo.',
   faq: [
-    { q: '¿El Tarot online es realmente gratuito?', a: 'Sí, la Tirada Simple de 3 cartas y la mayoría de las tiradas temáticas son gratuitas y sin registro. Solo las tiradas extendidas de 5 cartas (Cruz de la Vida, Tarot Celta, Tarot de Marsella) requieren el desbloqueo Premium de 4,99€ pago único. Puedes saber más en nuestra <a href="./guida-tarocchi.html">guía completa del Tarot</a>.' },
+    { q: '¿El Tarot online es realmente gratuito?', a: 'Sí, la Tirada Simple de 3 cartas y la mayoría de las tiradas temáticas son gratuitas y sin registro. Puedes saber más en nuestra <a href="./guida-tarocchi.html">guía completa del Tarot</a>.' },
     { q: '¿Cuál es la diferencia entre Arcanos Mayores y Menores?', a: 'Los 22 Arcanos Mayores representan grandes arquetipos y etapas kármicas de la vida. Los 56 Arcanos Menores, divididos en Bastos, Copas, Espadas y Oros, describen situaciones cotidianas ligadas a la acción, las emociones, el pensamiento y la materia, cada palo con su propia energía elemental.' },
     { q: '¿Qué significa una carta invertida?', a: 'Una carta invertida no significa automáticamente algo negativo: sugiere un bloqueo, un retraso o una energía interior que necesita integrarse antes de manifestarse plenamente. Siempre debe leerse en relación con la pregunta y las cartas vecinas.' },
     { q: '¿Qué tirada debería elegir?', a: 'Para una pregunta general elige la Tirada Simple de 3 cartas; para un sí o no rápido, la Tirada Sí o No; para temas del corazón, el Tarot del Amor o de la Pareja; para trabajo y salud, las tiradas dedicadas; para un análisis profundo, la Cruz de la Vida o el Tarot Celta.' },
@@ -1294,18 +1268,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => { isDayM
 /* ═══════════════════════════════════════════════════
    Premium Gate
    ═══════════════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 function requirePremium(actionType) {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1913,5 +1877,9 @@ document.addEventListener('DOMContentLoaded', () => {
   applyLang();
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

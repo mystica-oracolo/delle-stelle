@@ -763,24 +763,13 @@ html.theme-day .btn-gold,html.theme-day .cta-explore,html.theme-day .btn-premium
     <a href="./privacy.html">Privacy</a>
   </div>
   <p id="footer-tagline">🐾 MYSTICA Oracoli · Spiriti Guida &amp; Animali Totem</p>
-  <p id="footer-copy">© 2025 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita spirituale. Non sostituiscono consulenza medica, psicologica o professionale.</p>
 </footer>
 
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca l'interpretazione estesa del tuo animale totem, con l'aspetto ombra, il dono nascosto e un rituale di attivazione personalizzato.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ══════════════════════════════════════════════════════════
    MYSTICA Oracoli — Animale Totem — Script Completo
@@ -810,17 +799,12 @@ const LANG = {
     theme: { day: "☀️ Giorno", night: "🌙 Notte" },
     ctaExplore: "🔍 Scopri le Altre Categorie",
     shareLabel: "Condividi",
-    premiumTitle: "✦ Funzione Premium",
-    premiumText: "Sblocca l'interpretazione estesa del tuo animale totem, con l'aspetto ombra, il dono nascosto e un rituale di attivazione personalizzato.",
-    premiumPrice: "Solo 4,99€ una tantum",
-    premiumBtn: "Sblocca MYSTICA Premium",
-    premiumSkip: "Continua Gratis",
     shareTitle: "MYSTICA Oracoli",
     shareText: "Ho scoperto il mio Animale Totem su MYSTICA Oracoli — scopri anche tu il tuo spirito guida!",
     shareCopy: "🔗 Copia Link",
     shareCopied: "✓ Copiato!",
     footerTagline: "🐾 MYSTICA Oracoli · Spiriti Guida & Animali Totem",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "I contenuti di questa pagina hanno finalità di intrattenimento, riflessione personale e crescita spirituale. Non sostituiscono consulenza medica, psicologica o professionale.",
     seo: {
       title: "Animale Totem: Scopri il Tuo Spirito Guida | MYSTICA Oracoli",
@@ -998,17 +982,12 @@ const LANG = {
     theme: { day: "☀️ Day", night: "🌙 Night" },
     ctaExplore: "🔍 Explore Other Categories",
     shareLabel: "Share",
-    premiumTitle: "✦ Premium Feature",
-    premiumText: "Unlock the extended interpretation of your spirit animal, including its shadow aspect, hidden gift and a personalized activation ritual.",
-    premiumPrice: "Only €4.99 one-time",
-    premiumBtn: "Unlock MYSTICA Premium",
-    premiumSkip: "Continue Free",
     shareTitle: "MYSTICA Oracles",
     shareText: "I discovered my Spirit Animal on MYSTICA Oracles — find out yours too!",
     shareCopy: "🔗 Copy Link",
     shareCopied: "✓ Copied!",
     footerTagline: "🐾 MYSTICA Oracles · Spirit Guides & Totem Animals",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "The content on this page is intended for entertainment, personal reflection and spiritual growth. It does not replace medical, psychological or professional advice.",
     seo: {
       title: "Spirit Animal: Discover Your Totem Guide | MYSTICA Oracles",
@@ -1186,17 +1165,12 @@ const LANG = {
     theme: { day: "☀️ Día", night: "🌙 Noche" },
     ctaExplore: "🔍 Descubre Otras Categorías",
     shareLabel: "Compartir",
-    premiumTitle: "✦ Función Premium",
-    premiumText: "Desbloquea la interpretación extendida de tu animal espiritual, con el aspecto sombra, el don oculto y un ritual de activación personalizado.",
-    premiumPrice: "Solo 4,99€ pago único",
-    premiumBtn: "Desbloquear MYSTICA Premium",
-    premiumSkip: "Continuar Gratis",
     shareTitle: "MYSTICA Oráculos",
     shareText: "Descubrí mi Animal Totem en MYSTICA Oráculos — ¡descubre también el tuyo!",
     shareCopy: "🔗 Copiar Enlace",
     shareCopied: "✓ ¡Copiado!",
     footerTagline: "🐾 MYSTICA Oráculos · Espíritus Guía y Animales Totem",
-    footerCopy: "© 2025 PetroCorporation · Dott. Petrolese Giovanni",
+    footerCopy: "© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni",
     footerDisclaimer: "El contenido de esta página tiene fines de entretenimiento, reflexión personal y crecimiento espiritual. No sustituye el consejo médico, psicológico o profesional.",
     seo: {
       title: "Animal Totem: Descubre Tu Espíritu Guía | MYSTICA Oráculos",
@@ -1482,20 +1456,8 @@ function _showTotemResult(meta){
 }
 
 /* ── Premium Gate (Sezione 8.5 / 10) ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium(){
-  return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false);
-}
+
+function isPremium(){return true;}
 
 function requirePremium(actionType){
   if (isPremium()) return true;
@@ -1861,5 +1823,9 @@ document.addEventListener('DOMContentLoaded', () => {
     b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

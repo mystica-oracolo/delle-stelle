@@ -75,7 +75,7 @@ signalGooglefcPresent();
           "name": "Gli articoli del blog sono gratuiti?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sì, tutti gli articoli del Blog Esoterico di MYSTICA sono completamente gratuiti e disponibili senza registrazione. Puoi leggere le guide su Tarocchi, Astrologia e Rune, approfondire Cabala e Alchimia, e accedere all'Enciclopedia Esoterica senza alcun costo. Il piano Premium sblocca le funzioni interattive avanzate degli oracoli."
+            "text": "Sì, tutti gli articoli del Blog Esoterico di MYSTICA sono completamente gratuiti e disponibili senza registrazione. Puoi leggere le guide su Tarocchi, Astrologia e Rune, approfondire Cabala e Alchimia, e accedere all'Enciclopedia Esoterica senza alcun costo. Le funzioni interattive avanzate sono gratuite degli oracoli."
           }
         },
         {
@@ -99,7 +99,7 @@ signalGooglefcPresent();
           "name": "Posso usare gli oracoli interattivi di MYSTICA oltre al Blog?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Assolutamente. Il Blog Esoterico è la porta d'ingresso culturale alla piattaforma MYSTICA, che include anche oracoli interattivi: Tarocchi con stesa a tre carte, Oroscopo personale, lancio delle Rune, I Ching con esagramma, Numerologia e molto altro. Le funzioni base sono sempre gratuite, mentre il piano Premium da 4,99€ una tantum sblocca letture avanzate e illimitate."
+            "text": "Assolutamente. Il Blog Esoterico è la porta d'ingresso culturale alla piattaforma MYSTICA, che include anche oracoli interattivi: Tarocchi con stesa a tre carte, Oroscopo personale, lancio delle Rune, I Ching con esagramma, Numerologia e molto altro.
           }
         }
       ]
@@ -1183,22 +1183,10 @@ signalGooglefcPresent();
 </footer>
 
 <!-- Premium Modal -->
-<div class="premium-modal" id="premiumModal" aria-hidden="true" role="dialog" aria-labelledby="premium-title">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca letture illimitate, interpretazioni complete e consulti avanzati su Tarocchi, Astrologia, Rune e molto altro.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip"
-      onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <!-- ── JavaScript ── -->
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ── LANG Object ── */
 const LANG = {
@@ -1207,11 +1195,6 @@ const LANG = {
     music: { on: '🎵 Musica ON', off: '🔇 Musica OFF' },
     theme: { day: '☀️ Giorno', night: '🌙 Notte' },
     ctaExplore: '🔍 Scopri le Altre Categorie',
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati su Tarocchi, Astrologia, Rune e molto altro.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
     shareTitle: 'MYSTICA Oracoli – Blog Esoterico',
     shareText: 'Scopri approfondimenti su Tarocchi, Astrologia, Rune, Cabala, Wicca e molto altro sul Blog Esoterico di MYSTICA Oracoli. Saggezza antica, gratis in italiano.',
     shareCopy: '🔗 Copia Link',
@@ -1249,10 +1232,10 @@ const LANG = {
       htmlLang: 'it',
       faqLD: [
         { q: 'Cos\'è il Blog Esoterico di MYSTICA?', a: 'Il Blog Esoterico di MYSTICA è una raccolta di articoli approfonditi sulle principali discipline della saggezza antica: Tarocchi, Astrologia, Rune, I Ching, Numerologia, Cabala, Alchimia, Wicca, Chakra, interpretazione dei sogni e Magia cerimoniale. Ogni articolo è scritto con un approccio enciclopedico, coprendo storia, simbologia e utilizzo pratico.' },
-        { q: 'Gli articoli del blog sono gratuiti?', a: 'Sì, tutti gli articoli del Blog Esoterico di MYSTICA sono completamente gratuiti e disponibili senza registrazione. Puoi leggere le guide su Tarocchi, Astrologia e Rune, approfondire Cabala e Alchimia, e accedere all\'Enciclopedia Esoterica senza alcun costo. Il piano Premium sblocca le funzioni interattive avanzate degli oracoli.' },
+        { q: 'Gli articoli del blog sono gratuiti?', a: 'Sì, tutti gli articoli del Blog Esoterico di MYSTICA sono completamente gratuiti e disponibili senza registrazione. Puoi leggere le guide su Tarocchi, Astrologia e Rune, approfondire Cabala e Alchimia, e accedere all\'Enciclopedia Esoterica senza alcun costo. Le funzioni interattive avanzate sono gratuite degli oracoli.' },
         { q: 'Come funziona il filtro degli articoli?', a: 'Puoi usare i pulsanti di filtro nella parte superiore della pagina per visualizzare solo gli articoli di una categoria: Divinazione (Tarocchi, Rune, I Ching), Astrologia, Magia (Alchimia, Wicca, Magia cerimoniale), Spiritualità (Chakra, Totem, Sogni) o Guide pratiche. Seleziona "Tutti" per vedere l\'intera raccolta.' },
         { q: 'Qual è la differenza tra il Blog e l\'Enciclopedia Esoterica?', a: 'Il Blog raccoglie articoli narrativi e approfonditi su argomenti specifici, spesso con una prospettiva storica e culturale ampia. L\'Enciclopedia Esoterica di MYSTICA è invece una raccolta sistematica di voci tematiche — più simile a un dizionario ragionato dell\'esoterismo. Entrambe le risorse si completano a vicenda per offrire una copertura totale dell\'argomento.' },
-        { q: 'Posso usare gli oracoli interattivi di MYSTICA oltre al Blog?', a: 'Assolutamente. Il Blog Esoterico è la porta d\'ingresso culturale alla piattaforma MYSTICA, che include anche oracoli interattivi: Tarocchi con stesa a tre carte, Oroscopo personale, lancio delle Rune, I Ching con esagramma, Numerologia e molto altro. Le funzioni base sono sempre gratuite, mentre il piano Premium da 4,99€ una tantum sblocca letture avanzate e illimitate.' }
+        { q: 'Posso usare gli oracoli interattivi di MYSTICA oltre al Blog?', a: 'Assolutamente. Il Blog Esoterico è la porta d\'ingresso culturale alla piattaforma MYSTICA, che include anche oracoli interattivi: Tarocchi con stesa a tre carte, Oroscopo personale, lancio delle Rune, I Ching con esagramma, Numerologia e molto altro.
       ]
     },
     artTitle: 'L\'Esoterismo come Tradizione Viva: Origini, Strumenti e Percorsi di Conoscenza',
@@ -1278,11 +1261,6 @@ const LANG = {
     music: { on: '🎵 Music ON', off: '🔇 Music OFF' },
     theme: { day: '☀️ Day', night: '🌙 Night' },
     ctaExplore: '🔍 Explore Other Categories',
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations on Tarot, Astrology, Runes and more.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
     shareTitle: 'MYSTICA Oracles – Esoteric Blog',
     shareText: 'Discover in-depth articles on Tarot, Astrology, Runes, Kabbalah, Alchemy and more on the MYSTICA Esoteric Blog. Ancient wisdom, free in Italian and English.',
     shareCopy: '🔗 Copy Link',
@@ -1320,10 +1298,10 @@ const LANG = {
       htmlLang: 'en',
       faqLD: [
         { q: 'What is the MYSTICA Esoteric Blog?', a: 'The MYSTICA Esoteric Blog is a collection of in-depth articles on the main disciplines of ancient wisdom: Tarot, Astrology, Runes, I Ching, Numerology, Kabbalah, Alchemy, Wicca, Chakras, dream interpretation and ceremonial Magic. Each article is written with an encyclopedic approach, covering history, symbolism and practical use.' },
-        { q: 'Are the blog articles free?', a: 'Yes, all MYSTICA Esoteric Blog articles are completely free and available without registration. You can read guides on Tarot, Astrology and Runes, explore Kabbalah and Alchemy, and access the Esoteric Encyclopedia at no cost. The Premium plan unlocks advanced interactive features of the oracles.' },
+        { q: 'Are the blog articles free?', a: 'Yes, all MYSTICA Esoteric Blog articles are completely free and available without registration. You can read guides on Tarot, Astrology and Runes, explore Kabbalah and Alchemy, and access the Esoteric Encyclopedia at no cost. Advanced interactive features are free of the oracles.' },
         { q: 'How does the article filter work?', a: 'Use the filter buttons at the top of the page to display only articles in one category: Divination (Tarot, Runes, I Ching), Astrology, Magic (Alchemy, Wicca, ceremonial Magic), Spirituality (Chakras, Totems, Dreams) or Practical Guides. Select "All" to view the entire collection.' },
         { q: 'What is the difference between the Blog and the Esoteric Encyclopedia?', a: 'The Blog collects narrative and in-depth articles on specific topics, often with a broad historical and cultural perspective. The MYSTICA Esoteric Encyclopedia is instead a systematic collection of thematic entries — more like a reasoned dictionary of esotericism. Both resources complement each other to offer complete coverage of the subject.' },
-        { q: 'Can I use MYSTICA interactive oracles in addition to the Blog?', a: 'Absolutely. The Esoteric Blog is the cultural entry point to the MYSTICA platform, which also includes interactive oracles: Tarot with three-card spread, personal Horoscope, Rune casting, I Ching with hexagram, Numerology and much more. Basic functions are always free, while the €4.99 one-time Premium plan unlocks advanced and unlimited readings.' }
+        { q: 'Can I use MYSTICA interactive oracles in addition to the Blog?', a: 'Absolutely. The Esoteric Blog is the cultural entry point to the MYSTICA platform, which also includes interactive oracles: Tarot with three-card spread, personal Horoscope, Rune casting, I Ching with hexagram, Numerology and much more.
       ]
     },
     artTitle: 'Esotericism as a Living Tradition: Origins, Tools and Paths of Knowledge',
@@ -1349,11 +1327,6 @@ const LANG = {
     music: { on: '🎵 Música ON', off: '🔇 Música OFF' },
     theme: { day: '☀️ Día', night: '🌙 Noche' },
     ctaExplore: '🔍 Explorar Otras Categorías',
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas sobre Tarot, Astrología, Runas y más.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
     shareTitle: 'MYSTICA Oráculos – Blog Esotérico',
     shareText: 'Descubre artículos profundos sobre Tarot, Astrología, Runas, Cábala, Alquimia y más en el Blog Esotérico de MYSTICA Oráculos. Sabiduría antigua, gratis.',
     shareCopy: '🔗 Copiar Enlace',
@@ -1391,10 +1364,10 @@ const LANG = {
       htmlLang: 'es',
       faqLD: [
         { q: '¿Qué es el Blog Esotérico de MYSTICA?', a: 'El Blog Esotérico de MYSTICA es una colección de artículos profundos sobre las principales disciplinas de la sabiduría antigua: Tarot, Astrología, Runas, I Ching, Numerología, Cábala, Alquimia, Wicca, Chakras, interpretación de sueños y Magia ceremonial. Cada artículo está escrito con un enfoque enciclopédico, cubriendo historia, simbología y uso práctico.' },
-        { q: '¿Son gratuitos los artículos del blog?', a: 'Sí, todos los artículos del Blog Esotérico de MYSTICA son completamente gratuitos y están disponibles sin registro. Puedes leer guías sobre Tarot, Astrología y Runas, explorar la Cábala y la Alquimia, y acceder a la Enciclopedia Esotérica sin ningún costo. El plan Premium desbloquea las funciones interactivas avanzadas de los oráculos.' },
+        { q: '¿Son gratuitos los artículos del blog?', a: 'Sí, todos los artículos del Blog Esotérico de MYSTICA son completamente gratuitos y están disponibles sin registro. Puedes leer guías sobre Tarot, Astrología y Runas, explorar la Cábala y la Alquimia, y acceder a la Enciclopedia Esotérica sin ningún costo. Las funciones interactivas avanzadas son gratuitas de los oráculos.' },
         { q: '¿Cómo funciona el filtro de artículos?', a: 'Usa los botones de filtro en la parte superior de la página para ver solo artículos de una categoría: Adivinación (Tarot, Runas, I Ching), Astrología, Magia (Alquimia, Wicca, Magia ceremonial), Espiritualidad (Chakras, Tótems, Sueños) o Guías prácticas. Selecciona "Todos" para ver toda la colección.' },
         { q: '¿Cuál es la diferencia entre el Blog y la Enciclopedia Esotérica?', a: 'El Blog reúne artículos narrativos y profundos sobre temas específicos, a menudo con una perspectiva histórica y cultural amplia. La Enciclopedia Esotérica de MYSTICA es una colección sistemática de entradas temáticas, más similar a un diccionario razonado del esoterismo. Ambos recursos se complementan para ofrecer una cobertura total del tema.' },
-        { q: '¿Puedo usar los oráculos interactivos de MYSTICA además del Blog?', a: 'Absolutamente. El Blog Esotérico es la puerta de entrada cultural a la plataforma MYSTICA, que también incluye oráculos interactivos: Tarot con tirada de tres cartas, Horóscopo personal, lanzamiento de Runas, I Ching con hexagrama, Numerología y mucho más. Las funciones básicas son siempre gratuitas, mientras que el plan Premium de 4,99€ único desbloquea lecturas avanzadas e ilimitadas.' }
+        { q: '¿Puedo usar los oráculos interactivos de MYSTICA además del Blog?', a: 'Absolutamente. El Blog Esotérico es la puerta de entrada cultural a la plataforma MYSTICA, que también incluye oráculos interactivos: Tarot con tirada de tres cartas, Horóscopo personal, lanzamiento de Runas, I Ching con hexagrama, Numerología y mucho más.
       ]
     },
     artTitle: 'El Esoterismo como Tradición Viva: Orígenes, Herramientas y Caminos de Conocimiento',
@@ -1604,18 +1577,8 @@ document.getElementById('themeToggle')?.addEventListener('click', () => {
 });
 
 /* ── Premium ── */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 function requirePremium() {
   if (isPremium()) return true;
   document.getElementById('premiumModal')?.classList.add('show');
@@ -1704,5 +1667,9 @@ document.addEventListener('DOMContentLoaded', () => {
     b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>

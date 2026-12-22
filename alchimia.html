@@ -835,24 +835,13 @@ textarea::placeholder{color:var(--muted)}
     <a href="./about.html" id="footNavAbout">Chi Siamo</a>
     <a href="./privacy.html" id="footNavPrivacy">Privacy</a>
   </nav>
-  <p id="footer-copy">© 2026 PetroCorporation · Dott. Petrolese Giovanni</p>
+  <p id="footer-copy">© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni</p>
   <p id="footer-disclaimer" class="footer-disclaimer">MYSTICA Oracoli è una piattaforma dedicata a intrattenimento, crescita personale e approfondimento delle tradizioni esoteriche. I contenuti non sostituiscono consulenza medica, psicologica, legale o finanziaria professionale.</p>
 </footer>
 
-<div class="premium-modal" id="premiumModal" aria-hidden="true">
-  <div class="modal-overlay" onclick="closePremiumModal()"></div>
-  <div class="modal-content">
-    <h2 id="premium-title">✦ Funzione Premium</h2>
-    <p id="premium-text">Sblocca letture illimitate, interpretazioni complete e consulti avanzati su tutte le sezioni di MYSTICA Oracoli.</p>
-    <p class="premium-price" id="premium-price">Solo 4,99€ una tantum</p>
-    <button class="btn-premium-buy" id="premium-btn"
-      onclick="openStripeCheckout()">Sblocca MYSTICA Premium</button>
-    <button class="btn-premium-skip" id="premium-skip" onclick="closePremiumModal()">Continua Gratis</button>
-  </div>
-</div>
+
 
 <script src="./auth.js"></script>
-<script src="./premium.js"></script>
 <script>
 /* ── STARFIELD ── */
 (function(){
@@ -881,18 +870,12 @@ const LANG = {
     pageSub: "L'Arte della Trasmutazione",
     ctaExplore: '🔍 Scopri le Altre Categorie',
 
-    premiumTitle: '✦ Funzione Premium',
-    premiumText: 'Sblocca letture illimitate, interpretazioni complete e consulti avanzati su tutte le sezioni di MYSTICA Oracoli.',
-    premiumPrice: 'Solo 4,99€ una tantum',
-    premiumBtn: 'Sblocca MYSTICA Premium',
-    premiumSkip: 'Continua Gratis',
-
     shareTitle: 'MYSTICA Oracoli',
     shareText: 'Ho scoperto la mia fase alchemica su MYSTICA Oracoli: nigredo, albedo, citrinitas o rubedo? Scopri anche tu la tua Grande Opera interiore ⚗️',
     shareCopy: '🔗 Copia Link',
     shareCopied: '✓ Copiato!',
 
-    footerCopy: '© 2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'MYSTICA Oracoli è una piattaforma dedicata a intrattenimento, crescita personale e approfondimento delle tradizioni esoteriche. I contenuti non sostituiscono consulenza medica, psicologica, legale o finanziaria professionale.',
     footerNav: { home: 'Home', contact: 'Contatti', about: 'Chi Siamo', privacy: 'Privacy' },
 
@@ -1033,18 +1016,12 @@ const LANG = {
     pageSub: 'The Art of Transmutation',
     ctaExplore: '🔍 Explore Other Categories',
 
-    premiumTitle: '✦ Premium Feature',
-    premiumText: 'Unlock unlimited readings, complete interpretations and advanced consultations across all MYSTICA Oracles sections.',
-    premiumPrice: 'Only €4.99 one-time',
-    premiumBtn: 'Unlock MYSTICA Premium',
-    premiumSkip: 'Continue Free',
-
     shareTitle: 'MYSTICA Oracles',
     shareText: 'I just discovered my alchemical stage on MYSTICA Oracles: nigredo, albedo, citrinitas or rubedo? Find your own inner Great Work ⚗️',
     shareCopy: '🔗 Copy Link',
     shareCopied: '✓ Copied!',
 
-    footerCopy: '© 2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'MYSTICA Oracles is a platform dedicated to entertainment, personal growth and the exploration of esoteric traditions. Content does not replace professional medical, psychological, legal or financial advice.',
     footerNav: { home: 'Home', contact: 'Contact', about: 'About Us', privacy: 'Privacy' },
 
@@ -1185,18 +1162,12 @@ const LANG = {
     pageSub: 'El Arte de la Transmutación',
     ctaExplore: '🔍 Explorar Otras Categorías',
 
-    premiumTitle: '✦ Función Premium',
-    premiumText: 'Desbloquea lecturas ilimitadas, interpretaciones completas y consultas avanzadas en todas las secciones de MYSTICA Oráculos.',
-    premiumPrice: 'Solo 4,99€ pago único',
-    premiumBtn: 'Desbloquear MYSTICA Premium',
-    premiumSkip: 'Continuar Gratis',
-
     shareTitle: 'MYSTICA Oráculos',
     shareText: 'Descubrí mi fase alquímica en MYSTICA Oráculos: ¿nigredo, albedo, citrinitas o rubedo? Descubre tú también tu Gran Obra interior ⚗️',
     shareCopy: '🔗 Copiar Enlace',
     shareCopied: '✓ ¡Copiado!',
 
-    footerCopy: '© 2026 PetroCorporation · Dott. Petrolese Giovanni',
+    footerCopy: '© 2025–2026 PetroCorporation · Dott. Petrolese Giovanni',
     footerDisclaimer: 'MYSTICA Oráculos es una plataforma dedicada al entretenimiento, al crecimiento personal y a la exploración de las tradiciones esotéricas. Los contenidos no sustituyen el asesoramiento médico, psicológico, legal o financiero profesional.',
     footerNav: { home: 'Inicio', contact: 'Contacto', about: 'Sobre Nosotros', privacy: 'Privacidad' },
 
@@ -1583,18 +1554,8 @@ $('themeToggle')?.addEventListener('click', () => { isDayMode = !isDayMode; appl
 /* ══════════════════════════════════════════════
    PREMIUM GATE
 ══════════════════════════════════════════════ */
-function openStripeCheckout() {
-  if (!window.MysticaAuth || !window.MysticaAuth.isLoggedIn()) {
-    window.MysticaAuth?.openAuthModal('register');
-    return;
-  }
-  const user = window.MysticaAuth.currentUser();
-  const params = new URLSearchParams();
-  params.set('client_reference_id', user.uid);
-  if (user.email) params.set('prefilled_email', user.email);
-  window.location.href = 'https://buy.stripe.com/6oU4gr6dXfiz5Pc8kC4ow01?' + params.toString();
-}
-function isPremium() { return (window.MysticaPremium ? window.MysticaPremium.isPremium() : false); }
+
+function isPremium(){return true;}
 
 function requirePremium(actionType) {
   if (isPremium()) return true;
@@ -1786,5 +1747,9 @@ document.addEventListener('DOMContentLoaded', () => {
     b.classList.toggle('active', b.dataset.lang === currentLang));
 });
 </script>
+<nav aria-label="Navigazione MYSTICA" style="text-align:center;padding:20px 12px;font-size:.85rem;line-height:2">
+<a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
+<div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
+</nav>
 </body>
 </html>
