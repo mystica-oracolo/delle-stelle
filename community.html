@@ -38,18 +38,12 @@ signalGooglefcPresent();
 <link rel="canonical" href="https://mysticaoracoli.it/community.html">
 
 <!-- hreflang -->
-<link rel="alternate" hreflang="it" href="https://mysticaoracoli.it/community.html">
-<link rel="alternate" hreflang="en" href="https://mysticaoracoli.it/community.html">
-<link rel="alternate" hreflang="es" href="https://mysticaoracoli.it/community.html">
-<link rel="alternate" hreflang="x-default" href="https://mysticaoracoli.it/community.html">
 
 <meta property="og:type" content="website">
 <meta property="og:title" id="seo-og-title" content="Community & Recensioni — MYSTICA Oracoli">
 <meta property="og:description" id="seo-og-desc" content="Unisciti alla community di MYSTICA: commenti, esperienze mistiche e recensioni dell'app.">
 <meta property="og:url" content="https://mysticaoracoli.it/community.html">
 <meta property="og:image" content="https://raw.githubusercontent.com/mystica-oracolo/delle-stelle/main/images/icone/home/mystica-orizzontale.webp">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta property="og:locale" id="seo-og-locale" content="it_IT">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
@@ -634,13 +628,13 @@ img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!importan
 
     <!-- PULSANTE ADMIN SEGRETO -->
     <div style="text-align:center;margin:10px 0 20px">
-      <button onclick="apriAdmin()" style="background:none;border:none;color:transparent;font-size:8px;padding:10px">admin</button>
+      <button onclick="apriAdmin()" style="background:none;border:none;color:transparent;font-size:8px;padding:10px" aria-label="Area riservata">·</button>
     </div>
 
     <!-- ARTICOLO EDITORIALE -->
     <article class="article-section">
       <h2 id="art-title"></h2>
-      <img src="./images/icone/home/community-commenti.webp?v=407"
+      <img src="./images/icone/home/community-commenti.webp?v=409"
            id="art-hero"
            class="article-hero"
            alt="Community Commenti — MYSTICA"
@@ -1132,7 +1126,7 @@ async function _initFirebase() {
     console.error('Firebase init error:', e);
     _fbInitDone = false; // permetti retry
     document.getElementById('fb-loading').innerHTML =
-      '<div style="color:#e74c3c;font-size:13px;font-family:Cinzel,serif">⚠️ Errore connessione.<br><button onclick="_initFirebase()" style="margin-top:10px;background:rgba(212,175,55,0.1);border:1px solid var(--gold);color:var(--gold);padding:8px 18px;border-radius:10px;font-family:Cinzel,serif;font-size:11px;cursor:pointer">Riprova</button></div>';
+      '<div style="color:var(--muted);font-size:13px;font-family:Cinzel,serif">La community non è raggiungibile in questo momento. Riprova tra poco.<br><button onclick="_initFirebase()" style="margin-top:10px;background:rgba(212,175,55,0.1);border:1px solid var(--gold);color:var(--gold);padding:8px 18px;border-radius:10px;font-family:Cinzel,serif;font-size:11px;cursor:pointer">Riprova</button></div>';
   }
 }
 
@@ -1309,7 +1303,7 @@ function _costruisciHTMLCommento(c, isRisposta) {
 
 function _renderCommentiErrore() {
   const lista = document.getElementById('commenti-lista');
-  if (lista) lista.innerHTML = '<div class="card" style="text-align:center;color:var(--muted);font-size:13px">⚠️ Impossibile caricare i commenti. Controlla la connessione.</div>';
+  if (lista) lista.innerHTML = '<div class="card" style="text-align:center;color:var(--muted);font-size:13px">I commenti non sono raggiungibili in questo momento. Riprova tra poco.</div>';
 }
 
 /* ===== LIKE ===== */
@@ -1668,6 +1662,6 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
 <div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
 </nav>
-<script src="./i18n-extra.js?v=407" defer></script>
+<script src="./i18n-extra.js?v=409" defer></script>
 </body>
 </html>

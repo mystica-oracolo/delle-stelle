@@ -2,7 +2,7 @@
 // MYSTICA ORACOLI — Service Worker
 // Versione cache: incrementa questo valore ad ogni deploy
 // ============================================================
-const CACHE_NAME = 'mystica-v408';
+const CACHE_NAME = 'mystica-v409';
 
 // File da mettere in cache per il funzionamento offline
 const URLS_TO_CACHE = [
@@ -75,6 +75,14 @@ const URLS_TO_CACHE = [
   // ── Archivio & Community ──
   './archivio.html',
   './blog.html',
+  './blog-come-leggere-tarocchi-principianti.html',
+  './blog-fasi-lunari-rituali.html',
+  './blog-significato-rune.html',
+  './blog-numerologia-numero-percorso-vita.html',
+  './blog-malocchio-tradizioni.html',
+  './blog-come-leggere-oroscopo.html',
+  './blog-sogni-smorfia-significato.html',
+  './blog-pietre-magiche-guida.html',
   './community.html',
   // ── Info ──
   './about.html',
