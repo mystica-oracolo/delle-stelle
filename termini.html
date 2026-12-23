@@ -345,6 +345,21 @@ signalGooglefcPresent();
 }
 </script>
 <style>html.theme-day{--bg:#f5f2ed;--card:#ede8df;--purple:#6b5b7f;--text:#2a1748;--muted:#6b5b7f;--gold:#a67c1a;--gold-dim:#b8860b;--border:rgba(166,124,26,.4)}html.theme-day body{background:#f5f2ed!important;color:#2a1748!important}.myst-theme-bar{position:fixed;top:10px;right:10px;z-index:9999}.myst-theme-bar button{background:rgba(42,23,72,.85);color:#d4af37;border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}html.theme-day .myst-theme-bar button{background:#ede8df;color:#2a1748}</style>
+
+<style data-fix="cards407">
+/* Fix 2026-12-23: niente teste tagliate, niente immagini stirate, titoli visibili */
+img{max-width:100%}
+.article-section img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.card-img,.card-img-mid,.figura-img{aspect-ratio:4/3;height:auto;object-fit:cover;object-position:center 22%}
+.block-img img{aspect-ratio:16/10;max-width:100%;object-fit:cover;object-position:center}
+.len-section-img img,.carto-section-img img,.gk-section-img img,.img-section img,.hd-hero-img img,.tipo-img img,.hero-top-img img,.story-img,.article-hero-img,.art-hero{width:100%;height:auto;aspect-ratio:16/10;max-height:none;object-fit:cover;object-position:center 22%}
+img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!important;object-fit:cover;object-position:center 22%}
+.oracle-card-img,.oracle-mini img,.result-thumb,.animal-card img,.animal-btn img,.index-chip img,.stone-img,.planet-nav-img,.author-photo{object-position:center 20%}
+.img-placeholder img,.alc-card-img img,.myth-card-img img,.myth-img img,.hero-img-wrap img,.img-hero,.hero-bg img{object-position:center 20%}
+.poster-img{object-position:center 18%}
+.blog-card-img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.delfi-featured-img{width:110px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%}
+</style>
 </head>
 <body><div class="myst-theme-bar" data-mystica-theme-bar="1"><button type="button" id="themeToggle" aria-label="Cambia tema giorno o notte">☀️ Giorno</button></div><script>(function(){var d=localStorage.getItem('myst_theme')==='day';function a(){document.documentElement.classList.toggle('theme-day',d);document.body.classList.toggle('day-mode',d);document.body.classList.toggle('light-mode',d);var b=document.getElementById('themeToggle');if(b)b.textContent=d?'🌙 Notte':'☀️ Giorno';localStorage.setItem('myst_theme',d?'day':'night');}document.getElementById('themeToggle').addEventListener('click',function(){d=!d;a();});a();})();</script>
 

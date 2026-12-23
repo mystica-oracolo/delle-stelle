@@ -449,6 +449,21 @@ html.theme-day .faq-item { background: rgba(255,255,255,0.4); }
 .share-popup { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 10px; }
 .share-btn { flex: 1 1 40%; padding: 10px; border-radius: 10px; text-align: center; font-size: 12px; text-decoration: none; border: 1px solid var(--gold-dim); color: var(--text); background: rgba(212,175,55,0.06); }
 </style>
+
+<style data-fix="cards407">
+/* Fix 2026-12-23: niente teste tagliate, niente immagini stirate, titoli visibili */
+img{max-width:100%}
+.article-section img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.card-img,.card-img-mid,.figura-img{aspect-ratio:4/3;height:auto;object-fit:cover;object-position:center 22%}
+.block-img img{aspect-ratio:16/10;max-width:100%;object-fit:cover;object-position:center}
+.len-section-img img,.carto-section-img img,.gk-section-img img,.img-section img,.hd-hero-img img,.tipo-img img,.hero-top-img img,.story-img,.article-hero-img,.art-hero{width:100%;height:auto;aspect-ratio:16/10;max-height:none;object-fit:cover;object-position:center 22%}
+img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!important;object-fit:cover;object-position:center 22%}
+.oracle-card-img,.oracle-mini img,.result-thumb,.animal-card img,.animal-btn img,.index-chip img,.stone-img,.planet-nav-img,.author-photo{object-position:center 20%}
+.img-placeholder img,.alc-card-img img,.myth-card-img img,.myth-img img,.hero-img-wrap img,.img-hero,.hero-bg img{object-position:center 20%}
+.poster-img{object-position:center 18%}
+.blog-card-img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.delfi-featured-img{width:110px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%}
+</style>
 </head>
 <body>
 
@@ -625,7 +640,7 @@ html.theme-day .faq-item { background: rgba(255,255,255,0.4); }
     <!-- ARTICOLO EDITORIALE -->
     <article class="article-section">
       <h2 id="art-title"></h2>
-      <img src="./images/icone/home/community-commenti.webp?v=406"
+      <img src="./images/icone/home/community-commenti.webp?v=407"
            id="art-hero"
            class="article-hero"
            alt="Community Commenti — MYSTICA"
@@ -1152,13 +1167,10 @@ function switchTab(tab) {
   btnC.className = isCommunity ? 'tab-active' : 'tab-inactive';
   btnR.className = isCommunity ? 'tab-inactive' : 'tab-active';
 
-  if (!window._fbReady) {
-    // Firebase non ancora pronto: non fare nulla, l'init lo gesirà
-    return;
-  }
-
   document.getElementById('tab-community').style.display = isCommunity ? '' : 'none';
   document.getElementById('tab-recensioni').style.display = isCommunity ? 'none' : '';
+
+  if (!window._fbReady) return;
 
   if (isCommunity) {
     _initCommChars();
@@ -1656,5 +1668,6 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
 <div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
 </nav>
+<script src="./i18n-extra.js?v=407" defer></script>
 </body>
 </html>

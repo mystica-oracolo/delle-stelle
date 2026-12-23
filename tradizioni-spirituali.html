@@ -361,6 +361,30 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
 @media (min-width:1440px){#app{max-width:1320px}.nx-modal-panel{max-width:1320px}}
 </style>
 <meta name="google-adsense-account" content="ca-pub-0522720046244970">
+
+<style data-fix="cards407">
+/* Fix 2026-12-23: niente teste tagliate, niente immagini stirate, titoli visibili */
+img{max-width:100%}
+.article-section img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.card-img,.card-img-mid,.figura-img{aspect-ratio:4/3;height:auto;object-fit:cover;object-position:center 22%}
+.block-img img{aspect-ratio:16/10;max-width:100%;object-fit:cover;object-position:center}
+.len-section-img img,.carto-section-img img,.gk-section-img img,.img-section img,.hd-hero-img img,.tipo-img img,.hero-top-img img,.story-img,.article-hero-img,.art-hero{width:100%;height:auto;aspect-ratio:16/10;max-height:none;object-fit:cover;object-position:center 22%}
+img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!important;object-fit:cover;object-position:center 22%}
+.oracle-card-img,.oracle-mini img,.result-thumb,.animal-card img,.animal-btn img,.index-chip img,.stone-img,.planet-nav-img,.author-photo{object-position:center 20%}
+.img-placeholder img,.alc-card-img img,.myth-card-img img,.myth-img img,.hero-img-wrap img,.img-hero,.hero-bg img{object-position:center 20%}
+.poster-img{object-position:center 18%}
+.blog-card-img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.delfi-featured-img{width:110px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%}
+</style>
+
+<style data-fix="trad407">
+/* Schede categoria: locandina verticale, testa intera */
+.nx-poster{width:44%;max-width:190px}
+.nx-poster-media{aspect-ratio:9/16}
+.nx-poster-media img{object-position:center 18%}
+.nx-modal-hero{aspect-ratio:4/5;max-height:54vh}
+.nx-modal-hero img{object-position:center 18%}
+</style>
 </head>
 <body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span></div>
 
@@ -402,7 +426,7 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
       <div class="nx-row" id="tradList" role="list" aria-label="Tradizioni spirituali">
     <button class="nx-poster" style="--th:#3a2810" data-id="sciamanesimo" onclick="openTradModal('sciamanesimo')" role="listitem" aria-label="Sciamanesimo">
       <div class="nx-poster-media">
-        <img src="./images/locandine/sciamanesimo.webp?v=406" alt="Sciamanesimo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <img src="./images/locandine/sciamanesimo.webp?v=407" alt="Sciamanesimo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
         <div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">🪶</span></div>
       </div>
       <div class="nx-label">
@@ -413,7 +437,7 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
   
     <button class="nx-poster" style="--th:#3d1a30" data-id="buddismo-esoterico" onclick="openTradModal('buddismo-esoterico')" role="listitem" aria-label="Buddismo Esoterico &amp; Tantra">
       <div class="nx-poster-media">
-        <img src="./images/locandine/buddismo-esoterico.webp?v=406" alt="Buddismo Esoterico &amp; Tantra" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <img src="./images/locandine/buddismo-esoterico.webp?v=407" alt="Buddismo Esoterico &amp; Tantra" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
         <div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">☸️</span></div>
       </div>
       <div class="nx-label">
@@ -424,7 +448,7 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
   
     <button class="nx-poster" style="--th:#1a3038" data-id="sufismo" onclick="openTradModal('sufismo')" role="listitem" aria-label="Sufismo">
       <div class="nx-poster-media">
-        <img src="./images/locandine/sufismo.webp?v=406" alt="Sufismo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <img src="./images/locandine/sufismo.webp?v=407" alt="Sufismo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
         <div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">🌀</span></div>
       </div>
       <div class="nx-label">
@@ -435,7 +459,7 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
   
     <button class="nx-poster" style="--th:#1a3018" data-id="druidismo" onclick="openTradModal('druidismo')" role="listitem" aria-label="Druidismo">
       <div class="nx-poster-media">
-        <img src="./images/locandine/druidismo.webp?v=406" alt="Druidismo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <img src="./images/locandine/druidismo.webp?v=407" alt="Druidismo" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
         <div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">🌳</span></div>
       </div>
       <div class="nx-label">
@@ -457,7 +481,7 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
   
     <button class="nx-poster" style="--th:#2a1748" data-id="rosacroce" onclick="openTradModal('rosacroce')" role="listitem" aria-label="Rosacroce">
       <div class="nx-poster-media">
-        <img src="./images/locandine/rosacroce.webp?v=406" alt="Rosacroce" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <img src="./images/locandine/rosacroce.webp?v=407" alt="Rosacroce" loading="lazy" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
         <div class="nx-fallback" style="display:none"><span class="nx-fallback-icon">🌹</span></div>
       </div>
       <div class="nx-label">
@@ -562,12 +586,12 @@ main{flex:1;padding:16px 14px calc(40px + env(safe-area-inset-bottom,0px));posit
    Compila qui il percorso dell'immagine per ogni tradizione (stesso id in it/en/es).
    Finché il valore resta vuoto '' viene mostrato il riquadro colorato con icona al posto dell'immagine. */
 const POSTER_MAP = {
-  'sciamanesimo': './images/locandine/sciamanesimo.webp?v=406',
-  'buddismo-esoterico': './images/locandine/buddismo-esoterico.webp?v=406',
-  'sufismo': './images/locandine/sufismo.webp?v=406',
-  'druidismo': './images/locandine/druidismo.webp?v=406',
+  'sciamanesimo': './images/locandine/sciamanesimo.webp?v=407',
+  'buddismo-esoterico': './images/locandine/buddismo-esoterico.webp?v=407',
+  'sufismo': './images/locandine/sufismo.webp?v=407',
+  'druidismo': './images/locandine/druidismo.webp?v=407',
   'voodoo': './images/locandine/voodoo.webp',
-  'rosacroce': './images/locandine/rosacroce.webp?v=406'
+  'rosacroce': './images/locandine/rosacroce.webp?v=407'
 };
 
 const TRAD_DATA = {
@@ -599,11 +623,11 @@ tags:['Vajrayana','Mantra','Mandala','Mudra','Chakra','Padmasambhava','Tantra','
 
 {id:'sufismo',icon:'🌀',th:'#1a3038',eyebrow:'Mistica Islamica',title:'Sufismo',sub:"L'amore come via",
 blocks:[
-{img:'./images/icone/tradizioni/sufismo/origini-e-significato.webp',alt:'Origini e significato',h3:'📿 Origini e significato',p:["Il Sufismo (tasawwuf) è la dimensione mistica ed esoterica dell'Islam, nata nei primi secoli dell'Egira come reazione alla mondanizzazione del potere islamico, tra ascetismo e ricerca di un'esperienza diretta del divino oltre la sola osservanza formale della legge religiosa.","Il nome deriverebbe da suf, lana, riferito al ruvido mantello indossato dai primi asceti musulmani in segno di rinuncia ai beni materiali."]},
-{img:'./images/icone/tradizioni/sufismo/il-dhikr-il-ricordo-di-dio.webp',alt:'Il dhikr: il ricordo di Dio',h3:'🕌 Il dhikr: il ricordo di Dio',p:["Pratica centrale del Sufismo è il dhikr, la ripetizione rituale dei nomi di Dio o di formule sacre, recitata individualmente o in gruppo, spesso accompagnata da respirazione ritmica e movimento, fino a indurre stati di assorbimento contemplativo profondo."]},
-{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti.webp',alt:'I dervisci rotanti',h3:'🌪️ I dervisci rotanti',p:["L'immagine più nota del Sufismo in Occidente è quella dei dervisci rotanti dell'ordine Mevlevi, fondato in Turchia sull'eredità del poeta e mistico persiano Jalal ad-Din Rumi (1207-1273). La rotazione cerimoniale, il sema, è una meditazione in movimento: il braccio destro alzato verso il cielo riceve la grazia divina, quello sinistro abbassato verso terra la trasmette al mondo."]},
+{img:'./images/icone/tradizioni/sufismo/origini-storiche.webp',alt:'Origini e significato',h3:'📿 Origini e significato',p:["Il Sufismo (tasawwuf) è la dimensione mistica ed esoterica dell'Islam, nata nei primi secoli dell'Egira come reazione alla mondanizzazione del potere islamico, tra ascetismo e ricerca di un'esperienza diretta del divino oltre la sola osservanza formale della legge religiosa.","Il nome deriverebbe da suf, lana, riferito al ruvido mantello indossato dai primi asceti musulmani in segno di rinuncia ai beni materiali."]},
+{img:'./images/icone/tradizioni/sufismo/dhikr-il-ricordo-di-dio.webp',alt:'Il dhikr: il ricordo di Dio',h3:'🕌 Il dhikr: il ricordo di Dio',p:["Pratica centrale del Sufismo è il dhikr, la ripetizione rituale dei nomi di Dio o di formule sacre, recitata individualmente o in gruppo, spesso accompagnata da respirazione ritmica e movimento, fino a indurre stati di assorbimento contemplativo profondo."]},
+{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti-e-il-sema.webp',alt:'I dervisci rotanti',h3:'🌪️ I dervisci rotanti',p:["L'immagine più nota del Sufismo in Occidente è quella dei dervisci rotanti dell'ordine Mevlevi, fondato in Turchia sull'eredità del poeta e mistico persiano Jalal ad-Din Rumi (1207-1273). La rotazione cerimoniale, il sema, è una meditazione in movimento: il braccio destro alzato verso il cielo riceve la grazia divina, quello sinistro abbassato verso terra la trasmette al mondo."]},
 {img:'./images/icone/tradizioni/sufismo/rumi-e-la-poesia-mistica.webp',alt:'Rumi e la poesia mistica',h3:'✍️ Rumi e la poesia mistica',p:["Rumi resta il poeta mistico più letto al mondo, anche oggi: la sua opera maggiore, il Masnavi, sei volumi di poesia spirituale, viene chiamata da molti sufi \"il Corano in lingua persiana\" per la profondità con cui esplora l'amore come via di unione con il divino."]},
-{img:'./images/icone/tradizioni/sufismo/le-confraternite-tariqa.webp',alt:'Le confraternite (tariqa)',h3:'🤝 Le confraternite (tariqa)',p:["Il Sufismo si organizza storicamente in tariqa, confraternite guidate da un maestro spirituale (sheikh o pir) che trasmette un percorso iniziatico fatto di pratiche, insegnamenti e una catena di trasmissione (silsila) che risale idealmente fino al Profeta Muhammad."]}
+{img:'./images/icone/tradizioni/sufismo/le-grandi-confraternite-tariqa.webp',alt:'Le confraternite (tariqa)',h3:'🤝 Le confraternite (tariqa)',p:["Il Sufismo si organizza storicamente in tariqa, confraternite guidate da un maestro spirituale (sheikh o pir) che trasmette un percorso iniziatico fatto di pratiche, insegnamenti e una catena di trasmissione (silsila) che risale idealmente fino al Profeta Muhammad."]}
 ],
 tags:['Rumi','Dervisci Rotanti','Dhikr','Tariqa','Mevlevi','Sema','Mistica Islamica','Masnavi']},
 
@@ -674,11 +698,11 @@ tags:['Vajrayana','Mantra','Mandala','Mudra','Chakra','Padmasambhava','Tantra','
 
 {id:'sufismo',icon:'🌀',th:'#1a3038',eyebrow:'Islamic Mysticism',title:'Sufism',sub:'Love as the way',
 blocks:[
-{img:'./images/icone/tradizioni/sufismo/origini-e-significato.webp',alt:'Origins and meaning',h3:'📿 Origins and meaning',p:["Sufism (tasawwuf) is the mystical and esoteric dimension of Islam, born in the early centuries of the Hijra as a reaction to the worldliness of Islamic power, seeking a direct experience of the divine beyond formal observance. The name likely derives from suf, wool, referring to the coarse cloak worn by early Muslim ascetics."]},
-{img:'./images/icone/tradizioni/sufismo/il-dhikr-il-ricordo-di-dio.webp',alt:'Dhikr: the remembrance of God',h3:'🕌 Dhikr: the remembrance of God',p:["A central Sufi practice is dhikr, the ritual repetition of God's names or sacred formulas, recited alone or in groups, often with rhythmic breathing, inducing deep contemplative absorption."]},
-{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti.webp',alt:'The whirling dervishes',h3:'🌪️ The whirling dervishes',p:["The best-known image of Sufism in the West is the whirling dervishes of the Mevlevi order, founded on the legacy of Persian poet and mystic Rumi (1207-1273). The ceremonial turning, the sema, is a moving meditation: the right arm raised receives divine grace, the left lowered transmits it to the world."]},
+{img:'./images/icone/tradizioni/sufismo/origini-storiche.webp',alt:'Origins and meaning',h3:'📿 Origins and meaning',p:["Sufism (tasawwuf) is the mystical and esoteric dimension of Islam, born in the early centuries of the Hijra as a reaction to the worldliness of Islamic power, seeking a direct experience of the divine beyond formal observance. The name likely derives from suf, wool, referring to the coarse cloak worn by early Muslim ascetics."]},
+{img:'./images/icone/tradizioni/sufismo/dhikr-il-ricordo-di-dio.webp',alt:'Dhikr: the remembrance of God',h3:'🕌 Dhikr: the remembrance of God',p:["A central Sufi practice is dhikr, the ritual repetition of God's names or sacred formulas, recited alone or in groups, often with rhythmic breathing, inducing deep contemplative absorption."]},
+{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti-e-il-sema.webp',alt:'The whirling dervishes',h3:'🌪️ The whirling dervishes',p:["The best-known image of Sufism in the West is the whirling dervishes of the Mevlevi order, founded on the legacy of Persian poet and mystic Rumi (1207-1273). The ceremonial turning, the sema, is a moving meditation: the right arm raised receives divine grace, the left lowered transmits it to the world."]},
 {img:'./images/icone/tradizioni/sufismo/rumi-e-la-poesia-mistica.webp',alt:'Rumi and mystical poetry',h3:'✍️ Rumi and mystical poetry',p:["Rumi remains the most-read mystical poet in the world today. His major work, the Masnavi, six volumes of spiritual poetry, is called by many Sufis \"the Quran in Persian\" for its depth in exploring love as union with the divine."]},
-{img:'./images/icone/tradizioni/sufismo/le-confraternite-tariqa.webp',alt:'The brotherhoods (tariqa)',h3:'🤝 The brotherhoods (tariqa)',p:["Sufism is historically organized into tariqa, brotherhoods led by a spiritual master (sheikh or pir) who transmits an initiatory path through a chain of transmission (silsila) ideally tracing back to the Prophet Muhammad."]}
+{img:'./images/icone/tradizioni/sufismo/le-grandi-confraternite-tariqa.webp',alt:'The brotherhoods (tariqa)',h3:'🤝 The brotherhoods (tariqa)',p:["Sufism is historically organized into tariqa, brotherhoods led by a spiritual master (sheikh or pir) who transmits an initiatory path through a chain of transmission (silsila) ideally tracing back to the Prophet Muhammad."]}
 ],
 tags:['Rumi','Whirling Dervishes','Dhikr','Tariqa','Mevlevi','Sema','Islamic Mysticism','Masnavi']},
 
@@ -749,11 +773,11 @@ tags:['Vajrayana','Mantra','Mandala','Mudra','Chakra','Padmasambhava','Tantra','
 
 {id:'sufismo',icon:'🌀',th:'#1a3038',eyebrow:'Mística Islámica',title:'Sufismo',sub:'El amor como camino',
 blocks:[
-{img:'./images/icone/tradizioni/sufismo/origini-e-significato.webp',alt:'Orígenes y significado',h3:'📿 Orígenes y significado',p:["El sufismo (tasawwuf) es la dimensión mística y esotérica del Islam, surgida en los primeros siglos de la Hégira como reacción a la mundanización del poder islámico, buscando una experiencia directa de lo divino más allá de la observancia formal. El nombre derivaría de suf, lana, por el tosco manto de los primeros ascetas musulmanes."]},
-{img:'./images/icone/tradizioni/sufismo/il-dhikr-il-ricordo-di-dio.webp',alt:'El dhikr: el recuerdo de Dios',h3:'🕌 El dhikr: el recuerdo de Dios',p:["Una práctica central del sufismo es el dhikr, la repetición ritual de los nombres de Dios o fórmulas sagradas, recitada individualmente o en grupo, a menudo con respiración rítmica, hasta inducir estados de profunda absorción contemplativa."]},
-{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti.webp',alt:'Los derviches giróvagos',h3:'🌪️ Los derviches giróvagos',p:["La imagen más conocida del sufismo en Occidente es la de los derviches giróvagos de la orden Mevlevi, fundada sobre el legado del poeta y místico persa Rumi (1207-1273). El giro ceremonial, el sema, es una meditación en movimiento: el brazo derecho elevado recibe la gracia divina, el izquierdo la transmite al mundo."]},
+{img:'./images/icone/tradizioni/sufismo/origini-storiche.webp',alt:'Orígenes y significado',h3:'📿 Orígenes y significado',p:["El sufismo (tasawwuf) es la dimensión mística y esotérica del Islam, surgida en los primeros siglos de la Hégira como reacción a la mundanización del poder islámico, buscando una experiencia directa de lo divino más allá de la observancia formal. El nombre derivaría de suf, lana, por el tosco manto de los primeros ascetas musulmanes."]},
+{img:'./images/icone/tradizioni/sufismo/dhikr-il-ricordo-di-dio.webp',alt:'El dhikr: el recuerdo de Dios',h3:'🕌 El dhikr: el recuerdo de Dios',p:["Una práctica central del sufismo es el dhikr, la repetición ritual de los nombres de Dios o fórmulas sagradas, recitada individualmente o en grupo, a menudo con respiración rítmica, hasta inducir estados de profunda absorción contemplativa."]},
+{img:'./images/icone/tradizioni/sufismo/i-dervisci-rotanti-e-il-sema.webp',alt:'Los derviches giróvagos',h3:'🌪️ Los derviches giróvagos',p:["La imagen más conocida del sufismo en Occidente es la de los derviches giróvagos de la orden Mevlevi, fundada sobre el legado del poeta y místico persa Rumi (1207-1273). El giro ceremonial, el sema, es una meditación en movimiento: el brazo derecho elevado recibe la gracia divina, el izquierdo la transmite al mundo."]},
 {img:'./images/icone/tradizioni/sufismo/rumi-e-la-poesia-mistica.webp',alt:'Rumi y la poesía mística',h3:'✍️ Rumi y la poesía mística',p:["Rumi sigue siendo el poeta místico más leído del mundo. Su obra mayor, el Masnavi, seis volúmenes de poesía espiritual, es llamada por muchos sufíes \"el Corán en persa\" por su profundidad al explorar el amor como vía de unión con lo divino."]},
-{img:'./images/icone/tradizioni/sufismo/le-confraternite-tariqa.webp',alt:'Las cofradías (tariqa)',h3:'🤝 Las cofradías (tariqa)',p:["El sufismo se organiza históricamente en tariqa, cofradías guiadas por un maestro espiritual (sheikh o pir) que transmite un camino iniciático a través de una cadena de transmisión (silsila) que se remonta idealmente al Profeta Muhammad."]}
+{img:'./images/icone/tradizioni/sufismo/le-grandi-confraternite-tariqa.webp',alt:'Las cofradías (tariqa)',h3:'🤝 Las cofradías (tariqa)',p:["El sufismo se organiza históricamente en tariqa, cofradías guiadas por un maestro espiritual (sheikh o pir) que transmite un camino iniciático a través de una cadena de transmisión (silsila) que se remonta idealmente al Profeta Muhammad."]}
 ],
 tags:['Rumi','Derviches Giróvagos','Dhikr','Tariqa','Mevlevi','Sema','Mística Islámica','Masnavi']},
 
@@ -1219,5 +1243,6 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
 <div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
 </nav>
+<script src="./i18n-extra.js?v=407" defer></script>
 </body>
 </html>

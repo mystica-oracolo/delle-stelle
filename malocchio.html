@@ -649,6 +649,21 @@ button{touch-action:manipulation;-webkit-appearance:none;font-family:inherit}
 @media (min-width:681px){#app{max-width:1200px}.amulet-grid{grid-template-columns:repeat(4,1fr)}.esplora-grid{max-width:1100px}}
 @media (min-width:1440px){#app{max-width:1320px}}
 </style>
+
+<style data-fix="cards407">
+/* Fix 2026-12-23: niente teste tagliate, niente immagini stirate, titoli visibili */
+img{max-width:100%}
+.article-section img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.card-img,.card-img-mid,.figura-img{aspect-ratio:4/3;height:auto;object-fit:cover;object-position:center 22%}
+.block-img img{aspect-ratio:16/10;max-width:100%;object-fit:cover;object-position:center}
+.len-section-img img,.carto-section-img img,.gk-section-img img,.img-section img,.hd-hero-img img,.tipo-img img,.hero-top-img img,.story-img,.article-hero-img,.art-hero{width:100%;height:auto;aspect-ratio:16/10;max-height:none;object-fit:cover;object-position:center 22%}
+img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!important;object-fit:cover;object-position:center 22%}
+.oracle-card-img,.oracle-mini img,.result-thumb,.animal-card img,.animal-btn img,.index-chip img,.stone-img,.planet-nav-img,.author-photo{object-position:center 20%}
+.img-placeholder img,.alc-card-img img,.myth-card-img img,.myth-img img,.hero-img-wrap img,.img-hero,.hero-bg img{object-position:center 20%}
+.poster-img{object-position:center 18%}
+.blog-card-img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 22%}
+.delfi-featured-img{width:110px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%}
+</style>
 </head>
 <body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span></div>
 
@@ -1743,5 +1758,6 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
 <div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
 </nav>
+<script src="./i18n-extra.js?v=407" defer></script>
 </body>
 </html>
