@@ -65,39 +65,39 @@ signalGooglefcPresent();
       "name": "Come si consulta l'I Ching con le monete?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Si lanciano tre monete per sei volte. Ogni lancio produce una somma: 6 (Yin mutante), 7 (Yang stabile), 8 (Yin stabile), 9 (Yang mutante). Le sei linee, costruite dal basso verso l'alto, formano l'esagramma. Su MYSTICA il lancio è simulato digitalmente con lo stesso meccanismo probabilistico."
+        "text": "Tre monete, sei lanci. A ogni lancio sommi i valori (testa 3, croce 2): 6 e 8 danno linee Yin, 7 e 9 linee Yang, e le linee si disegnano dal basso verso l'alto. In questa pagina il lancio è digitale, ma il procedimento è identico."
       }
     },
     {
       "@type": "Question",
-      "name": "Quanti esagrammi ha l'I Ching?",
+      "name": "Che cosa sono le linee mutanti?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L'I Ching ha 64 esagrammi, ottenuti da tutte le possibili combinazioni di 6 linee Yin o Yang. Ogni esagramma è composto da due trigrammi sovrapposti scelti tra gli 8 trigrammi fondamentali (Ba Gua). Leibniz riconobbe nel sistema a 64 esagrammi la sua aritmetica binaria (2⁶ = 64)."
+        "text": "Sono le linee «vecchie», ottenute con un 6 o un 9: stanno per trasformarsi nel loro opposto. Cambiandole si ottiene un secondo esagramma, che descrive la direzione verso cui la situazione tende. Senza linee mutanti, la situazione è stabile e si legge solo il primo esagramma."
       }
     },
     {
       "@type": "Question",
-      "name": "Cosa sono le linee mutanti nell'I Ching?",
+      "name": "L'I Ching è difficile da interpretare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le linee mutanti (valori 6 o 9 nel lancio delle monete) sono linee in trasformazione: una linea Yin mutante diventa Yang e viceversa. Quando ci sono linee mutanti, si genera un esagramma secondario che mostra dove sta andando la situazione dopo la trasformazione attuale."
+        "text": "All'inizio i testi possono sembrare oscuri, perché parlano per immagini: «il drago nascosto», «attraversare la grande acqua». Il trucco è leggere prima il nome e il giudizio generale dell'esagramma, poi le linee mutanti, e chiedersi che cosa quell'immagine descrive della propria situazione concreta."
       }
     },
     {
       "@type": "Question",
-      "name": "L'I Ching è una religione?",
+      "name": "Quante volte al giorno si può consultare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. L'I Ching è un testo filosofico-divinatorio cinese che trascende le appartenenze religiose. È usato nella filosofia taoista, nel Confucianesimo, nella medicina tradizionale cinese, nel Feng Shui e nella psicologia analitica (Jung). Non richiede fede religiosa: funziona come strumento di riflessione e consapevolezza."
+        "text": "La tradizione consiglia una domanda alla volta e di non ripetere la stessa consultazione finché la situazione non cambia. In pratica: una consultazione meditata vale più di cinque lanci di fila fatti per ansia. Qui lo proponiamo per riflessione e intrattenimento, senza promesse di previsioni."
       }
     },
     {
       "@type": "Question",
-      "name": "Qual è la differenza tra I Ching e oroscopo?",
+      "name": "Che differenza c'è tra trigrammi ed esagrammi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L'I Ching risponde a una domanda specifica nel momento presente — non fornisce previsioni periodiche ma una risposta contestuale a una situazione concreta. L'oroscopo descrive energie generali legate al segno zodiacale e ai cicli planetari. L'I Ching è più adatto per decisioni specifiche; l'oroscopo per comprendere le tendenze generali del periodo."
+        "text": "Il trigramma ha tre linee e ce ne sono otto: Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago. L'esagramma ne sovrappone due, sei linee in tutto, e le combinazioni possibili sono sessantaquattro. Il trigramma inferiore e quello superiore descrivono rispettivamente la situazione interna e quella esterna."
       }
     }
   ]
@@ -383,8 +383,9 @@ html.theme-day .iching-trigram{background:#e8e3da}
 
 @media(min-width:500px){.iching-coin{width:90px;height:90px}}
 </style>
+<meta name="google-adsense-account" content="ca-pub-0522720046244970">
 </head>
-<body>
+<body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span><span id="bannerPremium"></span></div>
 <div class="cosmos" aria-hidden="true"></div>
 
 <!-- ── Header ── -->
@@ -420,8 +421,7 @@ html.theme-day .iching-trigram{background:#e8e3da}
     <div class="intro-box">
       <div class="intro-symbol">☯</div>
       <div class="intro-title">Il Libro dei Mutamenti</div>
-      <div class="intro-sub" id="intro-sub">Lancia tre monete sei volte per generare il tuo esagramma.
-Testa (🔴) = Yang (3), Croce (⚪) = Yin (2)</div>
+      <div class="intro-sub" id="intro-sub">Tre monete, sei lanci, un esagramma: testa vale Yang (3), croce vale Yin (2). La domanda, però, viene prima delle monete.</div>
     </div>
 
     <div class="card">
@@ -468,19 +468,19 @@ Testa (🔴) = Yang (3), Croce (⚪) = Yin (2)</div>
 
   <!-- ── Articolo editoriale ── -->
   <section class="article-section">
-    <h2 id="art-title">L'I Ching: Il Libro dei Mutamenti tra Storia, Filosofia e Divinazione</h2>
-    <img src="./images/i-ching.webp"
-         srcset="./images/i-ching.webp 1x"
+    <h2 id="art-title">I Ching: il libro che risponde con una situazione, non con un sì</h2>
+    <img src="./images/i-ching.webp?v=406"
+         srcset="./images/i-ching.webp?v=406 1x"
          alt="I Ching — Libro dei Mutamenti, oracolo cinese su MYSTICA"
          loading="lazy"
          style="width:100%;border-radius:14px;margin:16px 0">
-    <h3 id="art-h2">Dalle Origini Leggendarie ai Giorni Nostri</h3>
-    <p id="art-p1">L'I Ching (易經, Yì Jīng) — "Classico dei Mutamenti" — è uno dei testi più antichi e profondi dell'umanità. Le sue origini si perdono nella preistoria cinese: la leggenda attribuisce l'invenzione dei trigrammi all'imperatore Fu Xi (2800 a.C. circa), che avrebbe visto i simboli sul dorso di una tartaruga. Storicamente, l'I Ching raggiunge la sua forma attuale attraverso tre grandi autori: il Re Wen (che compose i 64 esagrammi durante la prigionia, 1099–1050 a.C.), il Duca di Zhou (che aggiunse le interpretazioni delle singole linee) e Confucio (551–479 a.C., che aggiunse i "Dieci Appendici" elevando il testo a classico filosofico).</p>
-    <p id="art-p2">Il genio matematico dell'I Ching colpì Gottfried Wilhelm Leibniz, che nel 1703 riconobbe nei 64 esagrammi la sua aritmetica binaria — il fondamento teorico del computer moderno. Carl Gustav Jung scrisse la prefazione all'edizione tedesca di Richard Wilhelm (1924), introducendo il concetto di sincronicità: i 64 esagrammi non prevedono il futuro in senso letterale, ma riflettono la struttura energetica del momento presente. Quando si lanciano le monete con intenzione autentica, la psiche inconscia co-crea il risultato in modo che esso rispecchi le forze realmente in gioco.</p>
-    <h3 id="art-h3">Come Funziona la Consultazione dell'I Ching</h3>
-    <p id="art-p3">La struttura dell'I Ching si fonda su due principi: Yin (⚋, linea spezzata — ricettivo, femminile, terra, oscurità) e Yang (⚊, linea intera — creativo, maschile, cielo, luce). Combinando 3 linee si ottengono gli 8 trigrammi fondamentali (Ba Gua): Cielo ☰, Terra ☷, Tuono ☳, Vento ☴, Acqua ☵, Fuoco ☲, Monte ☶, Lago ☱. Sovrapponendo due trigrammi si ottengono i 64 esagrammi. Ogni esagramma porta un nome, un'immagine poetica, un giudizio e l'interpretazione di ogni linea.</p>
-    <p id="art-p4">La consultazione tradizionale usava 50 steli di achillea (Achillea millefolium) in un rituale che richiedeva circa 30 minuti. Il metodo delle tre monete, introdotto probabilmente durante la dinastia Tang (618–907 d.C.), semplificò il processo mantenendo la stessa distribuzione probabilistica. Su MYSTICA il lancio digitale replica esattamente le probabilità del metodo delle monete: Yang stabile (7) e Yin stabile (8) hanno probabilità del 37,5% ciascuno, Yang mutante (9) e Yin mutante (6) del 12,5% ciascuno.</p>
-    <p id="art-p5">L'I Ching non risponde mai con semplici sì o no. Ogni risposta è un contesto, una prospettiva, una saggezza che illumina la situazione da un angolo inaspettato. La tradizione insegna di non consultarlo per domande banali — il testo stesso, nella sezione introduttiva, avverte chi lo usa con leggerezza. L'I Ching chiede rispetto: formulare la domanda con chiarezza e onestà, fare silenzio interiore prima del lancio, leggere la risposta senza proiettare ciò che si vuole sentire.</p>
+    <h3 id="art-h2">Un testo antico che ha attraversato i secoli</h3>
+    <p id="art-p1">L'I Ching, il «Classico dei Mutamenti», è uno dei libri più antichi ancora letti al mondo. La tradizione lo lega a figure leggendarie come Fu Xi, a cui si attribuiscono gli otto trigrammi, e al re Wen, che secondo il racconto avrebbe ordinato i sessantaquattro esagrammi mentre era prigioniero. Gli storici sono più prudenti: il nucleo del testo risale probabilmente alla Cina di circa tremila anni fa, e nei secoli si sono aggiunti commenti, tra cui quelli legati alla scuola di Confucio. Quello che è certo è l'uso: per generazioni è stato insieme manuale di divinazione, testo filosofico e strumento per pensare le decisioni difficili, quelle in cui ogni scelta ha un costo.</p>
+    <p id="art-p2">La sua fortuna in Occidente ha due nomi. Il primo è Leibniz, che nel 1703 vide nei sessantaquattro esagrammi — linee intere e linee spezzate — una forma di aritmetica binaria, lo stesso principio su cui, secoli dopo, avrebbero lavorato i computer. Il secondo è Carl Gustav Jung, che scrisse la prefazione alla traduzione di Richard Wilhelm e usò l'I Ching come esempio di sincronicità: la coincidenza significativa tra la domanda di chi consulta e il segno che esce. Non serve condividere le idee di Jung per apprezzare il punto pratico: questo libro non ti dice che cosa fare, ti descrive la forma della situazione in cui ti trovi, e lascia la decisione a te.</p>
+    <h3 id="art-h3">Come si consulta, monete alla mano</h3>
+    <p id="art-p3">La meccanica è semplice, ed è bene capirla prima di lanciare. Ogni linea dell'esagramma è Yang, intera, oppure Yin, spezzata. Tre linee formano un trigramma — Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago — e due trigrammi sovrapposti formano l'esagramma, sei linee in tutto. Con due possibilità per linea, le combinazioni sono sessantaquattro: ecco perché gli esagrammi sono sessantaquattro e non uno di più. Si costruiscono dal basso verso l'alto, come una casa: la prima linea che ottieni è la base, l'ultima è il tetto. Già questo insegna qualcosa: nella visione dell'I Ching, le situazioni crescono dal basso e si leggono nel loro divenire, non in un istante congelato.</p>
+    <p id="art-p4">Il metodo tradizionale usava cinquanta steli di achillea, contati e divisi con un rituale lento, anche mezz'ora per una consultazione. Il metodo delle tre monete è più recente e molto più pratico: si lanciano tre monete sei volte, si sommano i valori — testa 3, croce 2 — e ogni lancio dà una linea. Sei è Yin vecchio, sette Yang giovane, otto Yin giovane, nove Yang vecchio. Le linee «vecchie», il sei e il nove, sono le linee mutanti: stanno per trasformarsi nel loro opposto e generano un secondo esagramma, quello verso cui la situazione si sta muovendo. È il cuore del libro: non una fotografia, ma un prima e un dopo. Su MYSTICA il lancio è digitale, ma la logica è la stessa delle monete sul tavolo.</p>
+    <p id="art-p5">Come si legge la risposta? L'esagramma principale descrive la situazione presente, le linee mutanti indicano dove sta il movimento, l'esagramma risultante mostra la direzione. Un esempio: chiedi di un trasloco e ottieni l'esagramma 52, il Monte, che parla di fermarsi e raccogliersi, con una linea mutante che porta verso il 53, lo Sviluppo graduale. Il senso pratico potrebbe essere: non è il momento di forzare, ma la cosa si muove, un passo alla volta, come l'oca selvatica che avanza per tappe. Prendilo così, come un consiglio da meditare e un intrattenimento colto, non come una sentenza: l'I Ching premia chi si prende tempo, e punisce — con risposte incomprensibili — chi lo interroga dieci volte sulla stessa domanda sperando in un esito diverso.</p>
     <nav class="article-links">
       <a href="./guida-i-ching.html">→ Guida Completa: Come Consultare l'I Ching</a>
       <a href="./astrologia-vedica.html">→ Astrologia Vedica</a>
@@ -498,37 +498,37 @@ Testa (🔴) = Yang (3), Croce (⚪) = Yin (2)</div>
       <button class="faq-question" onclick="toggleFAQ(0)" aria-expanded="false">
         <span>Come si consulta l'I Ching con le monete?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-0" hidden=""><p>Concentrati sulla tua domanda, poi lancia tre monete per sei volte. Testa vale 3 (Yang), croce vale 2 (Yin). La somma di ogni lancio determina il tipo di linea: 6 = Yin mutante (⚋ →), 7 = Yang stabile (⚊), 8 = Yin stabile (⚋), 9 = Yang mutante (⚊ →). Le sei linee, costruite dal basso verso l'alto, formano il tuo esagramma.</p></div>
+      <div class="faq-answer" id="faq-ans-0" hidden=""><p>Tre monete, sei lanci. A ogni lancio sommi i valori (testa 3, croce 2): 6 e 8 danno linee Yin, 7 e 9 linee Yang, e le linee si disegnano dal basso verso l'alto. In questa pagina il lancio è digitale, ma il procedimento è identico.</p></div>
     </div>
     <div class="faq-item" id="faq-1">
       <button class="faq-question" onclick="toggleFAQ(1)" aria-expanded="false">
-        <span>Cosa sono le linee mutanti?</span><span class="faq-icon">+</span>
+        <span>Che cosa sono le linee mutanti?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-1" hidden=""><p>Le linee con valore 6 o 9 sono "in movimento": una linea Yin mutante (6) si trasforma in Yang, una Yang mutante (9) si trasforma in Yin. Quando ci sono linee mutanti, si genera un secondo esagramma che mostra l'evoluzione futura della situazione. Le linee mutanti sono il punto più importante della lettura: indicano dove sta avvenendo la trasformazione.</p></div>
+      <div class="faq-answer" id="faq-ans-1" hidden=""><p>Sono le linee «vecchie», ottenute con un 6 o un 9: stanno per trasformarsi nel loro opposto. Cambiandole si ottiene un secondo esagramma, che descrive la direzione verso cui la situazione tende. Senza linee mutanti, la situazione è stabile e si legge solo il primo esagramma.</p></div>
     </div>
     <div class="faq-item" id="faq-2">
       <button class="faq-question" onclick="toggleFAQ(2)" aria-expanded="false">
         <span>L'I Ching è difficile da interpretare?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-2" hidden=""><p>Il testo originale è molto poetico e metaforico. Su MYSTICA le interpretazioni sono adattate al linguaggio contemporaneo mantenendo la profondità dell'originale. La chiave è leggere con mente aperta, senza cercare conferme a decisioni già prese. L'I Ching parla attraverso immagini e paradossi — lascia che il significato emerga gradualmente.</p></div>
+      <div class="faq-answer" id="faq-ans-2" hidden=""><p>All'inizio i testi possono sembrare oscuri, perché parlano per immagini: «il drago nascosto», «attraversare la grande acqua». Il trucco è leggere prima il nome e il giudizio generale dell'esagramma, poi le linee mutanti, e chiedersi che cosa quell'immagine descrive della propria situazione concreta.</p></div>
     </div>
     <div class="faq-item" id="faq-3">
       <button class="faq-question" onclick="toggleFAQ(3)" aria-expanded="false">
-        <span>Quante volte al giorno si può consultare l'I Ching?</span><span class="faq-icon">+</span>
+        <span>Quante volte al giorno si può consultare?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-3" hidden=""><p>La tradizione suggerisce una sola consultazione per domanda specifica. Ripetere il lancio sulla stessa domanda è considerato irrispettoso verso il testo. Puoi fare più consultazioni al giorno se riguardano domande diverse e distinte. Molti praticanti fanno una consultazione mattutina come guida per la giornata.</p></div>
+      <div class="faq-answer" id="faq-ans-3" hidden=""><p>La tradizione consiglia una domanda alla volta e di non ripetere la stessa consultazione finché la situazione non cambia. In pratica: una consultazione meditata vale più di cinque lanci di fila fatti per ansia. Qui lo proponiamo per riflessione e intrattenimento, senza promesse di previsioni.</p></div>
     </div>
     <div class="faq-item" id="faq-4">
       <button class="faq-question" onclick="toggleFAQ(4)" aria-expanded="false">
-        <span>Qual è la differenza tra i 64 esagrammi e i trigrammi?</span><span class="faq-icon">+</span>
+        <span>Che differenza c'è tra trigrammi ed esagrammi?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-4" hidden=""><p>Gli 8 trigrammi (Ba Gua) sono le unità fondamentali: combinazioni di 3 linee Yin/Yang associate a elementi naturali (Cielo, Terra, Fuoco, Acqua, Tuono, Vento, Monte, Lago). I 64 esagrammi nascono da tutte le possibili sovrapposizioni di due trigrammi. Il trigramma inferiore rappresenta la situazione interna/passata, quello superiore la situazione esterna/futura.</p></div>
+      <div class="faq-answer" id="faq-ans-4" hidden=""><p>Il trigramma ha tre linee e ce ne sono otto: Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago. L'esagramma ne sovrappone due, sei linee in tutto, e le combinazioni possibili sono sessantaquattro. Il trigramma inferiore e quello superiore descrivono rispettivamente la situazione interna e quella esterna.</p></div>
     </div>
     <div class="faq-item" id="faq-5">
       <button class="faq-question" onclick="toggleFAQ(5)" aria-expanded="false">
-        <span>Cosa significa "Wu Wei" nell'I Ching?</span><span class="faq-icon">+</span>
+        <span>Che cosa significa «Wu Wei»?</span><span class="faq-icon">+</span>
       </button>
-      <div class="faq-answer" id="faq-ans-5" hidden=""><p>Wu Wei (無為) è il principio taoista del "non-agire" — non passività, ma azione spontanea in accordo con il flusso naturale delle cose. Molti esagrammi dell'I Ching insegnano quando agire e quando attendere, quando avanzare e quando ritirarsi. Il saggio non combatte il fiume — nuota nella direzione in cui già scorre.</p></div>
+      <div class="faq-answer" id="faq-ans-5" hidden=""><p>Letteralmente «non-agire»: non è pigrizia, è non forzare le cose contro la loro natura. Nell'I Ching torna spesso come consiglio pratico: quando la situazione è bloccata, a volte la mossa giusta è aspettare il momento opportuno invece di spingere più forte.</p></div>
     </div></div>
   </section>
 
@@ -580,21 +580,21 @@ const LANG = {
     footerDisclaimer:'L\'I Ching ha finalità di riflessione filosofica e intrattenimento. Non sostituisce consulenze professionali mediche, legali o finanziarie.',
     ctaExplore:'🔍 Scopri le Altre Categorie',
     pageTitle:'☯ I CHING',
-    introSub:'Lancia tre monete sei volte per generare il tuo esagramma.\nTesta (🔴) = Yang (3), Croce (⚪) = Yin (2)',
+    introSub:'Tre monete, sei lanci, un esagramma: testa vale Yang (3), croce vale Yin (2). La domanda, però, viene prima delle monete.',
     btnLancia:'🪙 Lancia le Monete',
     btnNuovo:'🔄 Nuova Consultazione',
     labelDomanda:'✦ La Tua Domanda',
     throwInfo:'🪙 Lanciando le monete…',
     mutantiInfo:'Il tuo esagramma contiene linee mutanti. Questo indica una situazione in rapido cambiamento.',
     btnLineeDettaglio:'🔍 Interpretazione dettagliata delle linee mutanti',
-    artTitle:'L\'I Ching: Il Libro dei Mutamenti tra Storia, Filosofia e Divinazione',
-    artH2:'Dalle Origini Leggendarie ai Giorni Nostri',
-    artH3:'Come Funziona la Consultazione dell\'I Ching',
-    artP1:'L\'I Ching (易經, Yì Jīng) — "Classico dei Mutamenti" — è uno dei testi più antichi e profondi dell\'umanità. Le sue origini si perdono nella preistoria cinese: la leggenda attribuisce l\'invenzione dei trigrammi all\'imperatore Fu Xi (2800 a.C. circa), che avrebbe visto i simboli sul dorso di una tartaruga. Storicamente, l\'I Ching raggiunge la sua forma attuale attraverso tre grandi autori: il Re Wen (che compose i 64 esagrammi durante la prigionia, 1099–1050 a.C.), il Duca di Zhou (che aggiunse le interpretazioni delle singole linee) e Confucio (551–479 a.C., che aggiunse i "Dieci Appendici" elevando il testo a classico filosofico).',
-    artP2:'Il genio matematico dell\'I Ching colpì Gottfried Wilhelm Leibniz, che nel 1703 riconobbe nei 64 esagrammi la sua aritmetica binaria — il fondamento teorico del computer moderno. Carl Gustav Jung scrisse la prefazione all\'edizione tedesca di Richard Wilhelm (1924), introducendo il concetto di sincronicità: i 64 esagrammi non prevedono il futuro in senso letterale, ma riflettono la struttura energetica del momento presente. Quando si lanciano le monete con intenzione autentica, la psiche inconscia co-crea il risultato in modo che esso rispecchi le forze realmente in gioco.',
-    artP3:'La struttura dell\'I Ching si fonda su due principi: Yin (⚋, linea spezzata — ricettivo, femminile, terra, oscurità) e Yang (⚊, linea intera — creativo, maschile, cielo, luce). Combinando 3 linee si ottengono gli 8 trigrammi fondamentali (Ba Gua): Cielo ☰, Terra ☷, Tuono ☳, Vento ☴, Acqua ☵, Fuoco ☲, Monte ☶, Lago ☱. Sovrapponendo due trigrammi si ottengono i 64 esagrammi. Ogni esagramma porta un nome, un\'immagine poetica, un giudizio e l\'interpretazione di ogni linea.',
-    artP4:'La consultazione tradizionale usava 50 steli di achillea (Achillea millefolium) in un rituale che richiedeva circa 30 minuti. Il metodo delle tre monete, introdotto probabilmente durante la dinastia Tang (618–907 d.C.), semplificò il processo mantenendo la stessa distribuzione probabilistica. Su MYSTICA il lancio digitale replica esattamente le probabilità del metodo delle monete: Yang stabile (7) e Yin stabile (8) hanno probabilità del 37,5% ciascuno, Yang mutante (9) e Yin mutante (6) del 12,5% ciascuno.',
-    artP5:'L\'I Ching non risponde mai con semplici sì o no. Ogni risposta è un contesto, una prospettiva, una saggezza che illumina la situazione da un angolo inaspettato. La tradizione insegna di non consultarlo per domande banali — il testo stesso, nella sezione introduttiva, avverte chi lo usa con leggerezza. L\'I Ching chiede rispetto: formulare la domanda con chiarezza e onestà, fare silenzio interiore prima del lancio, leggere la risposta senza proiettare ciò che si vuole sentire.',
+    artTitle:'I Ching: il libro che risponde con una situazione, non con un sì',
+    artH2:'Un testo antico che ha attraversato i secoli',
+    artH3:'Come si consulta, monete alla mano',
+    artP1:'L\'I Ching, il «Classico dei Mutamenti», è uno dei libri più antichi ancora letti al mondo. La tradizione lo lega a figure leggendarie come Fu Xi, a cui si attribuiscono gli otto trigrammi, e al re Wen, che secondo il racconto avrebbe ordinato i sessantaquattro esagrammi mentre era prigioniero. Gli storici sono più prudenti: il nucleo del testo risale probabilmente alla Cina di circa tremila anni fa, e nei secoli si sono aggiunti commenti, tra cui quelli legati alla scuola di Confucio. Quello che è certo è l\'uso: per generazioni è stato insieme manuale di divinazione, testo filosofico e strumento per pensare le decisioni difficili, quelle in cui ogni scelta ha un costo.',
+    artP2:'La sua fortuna in Occidente ha due nomi. Il primo è Leibniz, che nel 1703 vide nei sessantaquattro esagrammi — linee intere e linee spezzate — una forma di aritmetica binaria, lo stesso principio su cui, secoli dopo, avrebbero lavorato i computer. Il secondo è Carl Gustav Jung, che scrisse la prefazione alla traduzione di Richard Wilhelm e usò l\'I Ching come esempio di sincronicità: la coincidenza significativa tra la domanda di chi consulta e il segno che esce. Non serve condividere le idee di Jung per apprezzare il punto pratico: questo libro non ti dice che cosa fare, ti descrive la forma della situazione in cui ti trovi, e lascia la decisione a te.',
+    artP3:'La meccanica è semplice, ed è bene capirla prima di lanciare. Ogni linea dell\'esagramma è Yang, intera, oppure Yin, spezzata. Tre linee formano un trigramma — Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago — e due trigrammi sovrapposti formano l\'esagramma, sei linee in tutto. Con due possibilità per linea, le combinazioni sono sessantaquattro: ecco perché gli esagrammi sono sessantaquattro e non uno di più. Si costruiscono dal basso verso l\'alto, come una casa: la prima linea che ottieni è la base, l\'ultima è il tetto. Già questo insegna qualcosa: nella visione dell\'I Ching, le situazioni crescono dal basso e si leggono nel loro divenire, non in un istante congelato.',
+    artP4:'Il metodo tradizionale usava cinquanta steli di achillea, contati e divisi con un rituale lento, anche mezz\'ora per una consultazione. Il metodo delle tre monete è più recente e molto più pratico: si lanciano tre monete sei volte, si sommano i valori — testa 3, croce 2 — e ogni lancio dà una linea. Sei è Yin vecchio, sette Yang giovane, otto Yin giovane, nove Yang vecchio. Le linee «vecchie», il sei e il nove, sono le linee mutanti: stanno per trasformarsi nel loro opposto e generano un secondo esagramma, quello verso cui la situazione si sta muovendo. È il cuore del libro: non una fotografia, ma un prima e un dopo. Su MYSTICA il lancio è digitale, ma la logica è la stessa delle monete sul tavolo.',
+    artP5:'Come si legge la risposta? L\'esagramma principale descrive la situazione presente, le linee mutanti indicano dove sta il movimento, l\'esagramma risultante mostra la direzione. Un esempio: chiedi di un trasloco e ottieni l\'esagramma 52, il Monte, che parla di fermarsi e raccogliersi, con una linea mutante che porta verso il 53, lo Sviluppo graduale. Il senso pratico potrebbe essere: non è il momento di forzare, ma la cosa si muove, un passo alla volta, come l\'oca selvatica che avanza per tappe. Prendilo così, come un consiglio da meditare e un intrattenimento colto, non come una sentenza: l\'I Ching premia chi si prende tempo, e punisce — con risposte incomprensibili — chi lo interroga dieci volte sulla stessa domanda sperando in un esito diverso.',
     seo:{
       title:'I Ching Online Gratis — 64 Esagrammi del Libro dei Mutamenti',
       description:'Consulta l\'I Ching online con il metodo tradizionale delle tre monete. Tutti i 64 esagrammi del Libro dei Mutamenti con interpretazione completa, linee mutanti ed esagramma secondario in italiano.',
@@ -603,20 +603,20 @@ const LANG = {
       ogDesc:'Consulta i 64 esagrammi del Libro dei Mutamenti con le tre monete. Linee mutanti ed esagramma secondario.',
       ogLocale:'it_IT',htmlLang:'it',
       faqLD:[
-        {q:'Come si consulta l\'I Ching con le monete?',a:'Si lanciano tre monete per sei volte. Ogni lancio produce una somma: 6 (Yin mutante), 7 (Yang stabile), 8 (Yin stabile), 9 (Yang mutante). Le sei linee, costruite dal basso verso l\'alto, formano l\'esagramma. Su MYSTICA il lancio è simulato digitalmente con lo stesso meccanismo probabilistico.'},
-        {q:'Quanti esagrammi ha l\'I Ching?',a:'L\'I Ching ha 64 esagrammi, ottenuti da tutte le possibili combinazioni di 6 linee Yin o Yang. Ogni esagramma è composto da due trigrammi sovrapposti scelti tra gli 8 trigrammi fondamentali (Ba Gua). Leibniz riconobbe nel sistema a 64 esagrammi la sua aritmetica binaria (2⁶ = 64).'},
-        {q:'Cosa sono le linee mutanti nell\'I Ching?',a:'Le linee mutanti (valori 6 o 9 nel lancio delle monete) sono linee in trasformazione: una linea Yin mutante diventa Yang e viceversa. Quando ci sono linee mutanti, si genera un esagramma secondario che mostra dove sta andando la situazione dopo la trasformazione attuale.'},
-        {q:'L\'I Ching è una religione?',a:'No. L\'I Ching è un testo filosofico-divinatorio cinese che trascende le appartenenze religiose. È usato nella filosofia taoista, nel Confucianesimo, nella medicina tradizionale cinese, nel Feng Shui e nella psicologia analitica (Jung). Non richiede fede religiosa: funziona come strumento di riflessione e consapevolezza.'},
-        {q:'Qual è la differenza tra I Ching e oroscopo?',a:'L\'I Ching risponde a una domanda specifica nel momento presente — non fornisce previsioni periodiche ma una risposta contestuale a una situazione concreta. L\'oroscopo descrive energie generali legate al segno zodiacale e ai cicli planetari. L\'I Ching è più adatto per decisioni specifiche; l\'oroscopo per comprendere le tendenze generali del periodo.'}
+        {q:'Come si consulta l\'I Ching con le monete?',a:'Tre monete, sei lanci. A ogni lancio sommi i valori (testa 3, croce 2): 6 e 8 danno linee Yin, 7 e 9 linee Yang, e le linee si disegnano dal basso verso l\'alto. In questa pagina il lancio è digitale, ma il procedimento è identico.'},
+        {q:'Che cosa sono le linee mutanti?',a:'Sono le linee «vecchie», ottenute con un 6 o un 9: stanno per trasformarsi nel loro opposto. Cambiandole si ottiene un secondo esagramma, che descrive la direzione verso cui la situazione tende. Senza linee mutanti, la situazione è stabile e si legge solo il primo esagramma.'},
+        {q:'L\'I Ching è difficile da interpretare?',a:'All\'inizio i testi possono sembrare oscuri, perché parlano per immagini: «il drago nascosto», «attraversare la grande acqua». Il trucco è leggere prima il nome e il giudizio generale dell\'esagramma, poi le linee mutanti, e chiedersi che cosa quell\'immagine descrive della propria situazione concreta.'},
+        {q:'Quante volte al giorno si può consultare?',a:'La tradizione consiglia una domanda alla volta e di non ripetere la stessa consultazione finché la situazione non cambia. In pratica: una consultazione meditata vale più di cinque lanci di fila fatti per ansia. Qui lo proponiamo per riflessione e intrattenimento, senza promesse di previsioni.'},
+        {q:'Che differenza c\'è tra trigrammi ed esagrammi?',a:'Il trigramma ha tre linee e ce ne sono otto: Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago. L\'esagramma ne sovrappone due, sei linee in tutto, e le combinazioni possibili sono sessantaquattro. Il trigramma inferiore e quello superiore descrivono rispettivamente la situazione interna e quella esterna.'}
       ]
     },
     faq:[
-      {q:'Come si consulta l\'I Ching con le monete?',a:'Concentrati sulla tua domanda, poi lancia tre monete per sei volte. Testa vale 3 (Yang), croce vale 2 (Yin). La somma di ogni lancio determina il tipo di linea: 6 = Yin mutante (⚋ →), 7 = Yang stabile (⚊), 8 = Yin stabile (⚋), 9 = Yang mutante (⚊ →). Le sei linee, costruite dal basso verso l\'alto, formano il tuo esagramma.'},
-      {q:'Cosa sono le linee mutanti?',a:'Le linee con valore 6 o 9 sono "in movimento": una linea Yin mutante (6) si trasforma in Yang, una Yang mutante (9) si trasforma in Yin. Quando ci sono linee mutanti, si genera un secondo esagramma che mostra l\'evoluzione futura della situazione. Le linee mutanti sono il punto più importante della lettura: indicano dove sta avvenendo la trasformazione.'},
-      {q:'L\'I Ching è difficile da interpretare?',a:'Il testo originale è molto poetico e metaforico. Su MYSTICA le interpretazioni sono adattate al linguaggio contemporaneo mantenendo la profondità dell\'originale. La chiave è leggere con mente aperta, senza cercare conferme a decisioni già prese. L\'I Ching parla attraverso immagini e paradossi — lascia che il significato emerga gradualmente.'},
-      {q:'Quante volte al giorno si può consultare l\'I Ching?',a:'La tradizione suggerisce una sola consultazione per domanda specifica. Ripetere il lancio sulla stessa domanda è considerato irrispettoso verso il testo. Puoi fare più consultazioni al giorno se riguardano domande diverse e distinte. Molti praticanti fanno una consultazione mattutina come guida per la giornata.'},
-      {q:'Qual è la differenza tra i 64 esagrammi e i trigrammi?',a:'Gli 8 trigrammi (Ba Gua) sono le unità fondamentali: combinazioni di 3 linee Yin/Yang associate a elementi naturali (Cielo, Terra, Fuoco, Acqua, Tuono, Vento, Monte, Lago). I 64 esagrammi nascono da tutte le possibili sovrapposizioni di due trigrammi. Il trigramma inferiore rappresenta la situazione interna/passata, quello superiore la situazione esterna/futura.'},
-      {q:'Cosa significa "Wu Wei" nell\'I Ching?',a:'Wu Wei (無為) è il principio taoista del "non-agire" — non passività, ma azione spontanea in accordo con il flusso naturale delle cose. Molti esagrammi dell\'I Ching insegnano quando agire e quando attendere, quando avanzare e quando ritirarsi. Il saggio non combatte il fiume — nuota nella direzione in cui già scorre.'}
+      {q:'Come si consulta l\'I Ching con le monete?',a:'Tre monete, sei lanci. A ogni lancio sommi i valori (testa 3, croce 2): 6 e 8 danno linee Yin, 7 e 9 linee Yang, e le linee si disegnano dal basso verso l\'alto. In questa pagina il lancio è digitale, ma il procedimento è identico.'},
+      {q:'Che cosa sono le linee mutanti?',a:'Sono le linee «vecchie», ottenute con un 6 o un 9: stanno per trasformarsi nel loro opposto. Cambiandole si ottiene un secondo esagramma, che descrive la direzione verso cui la situazione tende. Senza linee mutanti, la situazione è stabile e si legge solo il primo esagramma.'},
+      {q:'L\'I Ching è difficile da interpretare?',a:'All\'inizio i testi possono sembrare oscuri, perché parlano per immagini: «il drago nascosto», «attraversare la grande acqua». Il trucco è leggere prima il nome e il giudizio generale dell\'esagramma, poi le linee mutanti, e chiedersi che cosa quell\'immagine descrive della propria situazione concreta.'},
+      {q:'Quante volte al giorno si può consultare?',a:'La tradizione consiglia una domanda alla volta e di non ripetere la stessa consultazione finché la situazione non cambia. In pratica: una consultazione meditata vale più di cinque lanci di fila fatti per ansia. Qui lo proponiamo per riflessione e intrattenimento, senza promesse di previsioni.'},
+      {q:'Che differenza c\'è tra trigrammi ed esagrammi?',a:'Il trigramma ha tre linee e ce ne sono otto: Cielo, Terra, Tuono, Acqua, Monte, Vento, Fuoco, Lago. L\'esagramma ne sovrappone due, sei linee in tutto, e le combinazioni possibili sono sessantaquattro. Il trigramma inferiore e quello superiore descrivono rispettivamente la situazione interna e quella esterna.'},
+      {q:'Che cosa significa «Wu Wei»?',a:'Letteralmente «non-agire»: non è pigrizia, è non forzare le cose contro la loro natura. Nell\'I Ching torna spesso come consiglio pratico: quando la situazione è bloccata, a volte la mossa giusta è aspettare il momento opportuno invece di spingere più forte.'}
     ]
   },
   en: {
@@ -631,21 +631,21 @@ const LANG = {
     footerDisclaimer:'The I Ching is for philosophical reflection and entertainment purposes only. It does not replace professional medical, legal or financial advice.',
     ctaExplore:'🔍 Explore Other Categories',
     pageTitle:'☯ I CHING',
-    introSub:'Toss three coins six times to generate your hexagram.\nHeads (🔴) = Yang (3), Tails (⚪) = Yin (2)',
+    introSub:'Three coins, six tosses, one hexagram: heads count as Yang (3), tails as Yin (2). The question, though, comes before the coins.',
     btnLancia:'🪙 Toss the Coins',
     btnNuovo:'🔄 New Consultation',
     labelDomanda:'✦ Your Question',
     throwInfo:'🪙 Tossing coins…',
     mutantiInfo:'Your hexagram contains changing lines. This indicates a rapidly changing situation.',
     btnLineeDettaglio:'🔍 Detailed interpretation of changing lines',
-    artTitle:'The I Ching: The Book of Changes Between History, Philosophy and Divination',
-    artH2:'From Legendary Origins to the Present Day',
-    artH3:'How I Ching Consultation Works',
-    artP1:'The I Ching (易經, Yì Jīng) — "Classic of Changes" — is one of humanity\'s oldest and most profound texts. Its origins are lost in Chinese prehistory: legend attributes the invention of trigrams to Emperor Fu Xi (around 2800 BC). Historically, the I Ching reaches its current form through three great authors: King Wen (who composed the 64 hexagrams during imprisonment), the Duke of Zhou (who added interpretations of individual lines) and Confucius (551–479 BC, who added the "Ten Wings" elevating the text to a philosophical classic).',
-    artP2:'The mathematical genius of the I Ching struck Gottfried Wilhelm Leibniz, who in 1703 recognized in the 64 hexagrams his binary arithmetic — the theoretical foundation of the modern computer. Carl Gustav Jung introduced the concept of synchronicity: the 64 hexagrams do not predict the future literally, but reflect the energetic structure of the present moment.',
-    artP3:'The I Ching\'s structure is based on two principles: Yin (⚋, broken line — receptive, feminine, earth, darkness) and Yang (⚊, whole line — creative, masculine, heaven, light). Combining 3 lines gives the 8 fundamental trigrams (Ba Gua). Superimposing two trigrams gives the 64 hexagrams.',
-    artP4:'The traditional consultation used 50 yarrow stalks in a ritual taking about 30 minutes. The three-coin method simplified the process while maintaining the same probabilistic distribution. On MYSTICA, the digital toss exactly replicates the coin method probabilities.',
-    artP5:'The I Ching never answers with simple yes or no. Every answer is a context, a perspective, a wisdom that illuminates the situation from an unexpected angle. Formulate the question clearly and honestly, create inner silence before the toss, read the answer without projecting what you want to hear.',
+    artTitle:'I Ching: the book that answers with a situation, not a yes',
+    artH2:'An ancient text that crossed the centuries',
+    artH3:'How to consult it, coins in hand',
+    artP1:'The I Ching, the “Classic of Changes”, is one of the oldest books still read in the world. Tradition links it to legendary figures such as Fu Xi, credited with the eight trigrams, and King Wen, who according to the story arranged the sixty-four hexagrams while imprisoned. Historians are more cautious: the core of the text probably dates to China some three thousand years ago, and commentaries were added over the centuries, including those linked to Confucius\'s school. What is certain is its use: for generations it has been at once a divination manual, a philosophical text and a tool for thinking through difficult decisions, the kind where every choice has a cost.',
+    artP2:'Its fortune in the West has two names. The first is Leibniz, who in 1703 saw in the sixty-four hexagrams — whole lines and broken lines — a form of binary arithmetic, the same principle computers would work on centuries later. The second is Carl Gustav Jung, who wrote the preface to Richard Wilhelm\'s translation and used the I Ching as an example of synchronicity: the meaningful coincidence between the question asked and the sign that comes up. You do not need to share Jung\'s ideas to appreciate the practical point: this book does not tell you what to do, it describes the shape of the situation you are in, and leaves the decision to you.',
+    artP3:'The mechanics are simple, and worth understanding before you toss. Each line of the hexagram is either Yang, whole, or Yin, broken. Three lines form a trigram — Heaven, Earth, Thunder, Water, Mountain, Wind, Fire, Lake — and two stacked trigrams form the hexagram, six lines in all. With two possibilities per line, the combinations are sixty-four: that is why there are sixty-four hexagrams and not one more. They are built from the bottom up, like a house: the first line you obtain is the foundation, the last is the roof. That alone teaches something: in the I Ching\'s view, situations grow from below and are read in their becoming, not in a frozen instant.',
+    artP4:'The traditional method used fifty yarrow stalks, counted and divided in a slow ritual, up to half an hour for one consultation. The three-coin method is more recent and far more practical: toss three coins six times, add up the values — heads 3, tails 2 — and each toss gives one line. Six is old Yin, seven young Yang, eight young Yin, nine old Yang. The “old” lines, six and nine, are the changing lines: they are about to turn into their opposite and generate a second hexagram, the one the situation is moving towards. That is the heart of the book: not a photograph, but a before and an after. On MYSTICA the toss is digital, but the logic is the same as coins on the table.',
+    artP5:'How do you read the answer? The main hexagram describes the present situation, the changing lines show where the movement is, the resulting hexagram shows the direction. An example: you ask about moving house and obtain hexagram 52, the Mountain, which speaks of stopping and gathering yourself, with a changing line leading towards 53, Gradual Progress. The practical sense might be: this is not the moment to force things, but the matter is moving, one step at a time, like the wild goose advancing in stages. Take it that way, as advice to meditate on and cultivated entertainment, not as a verdict: the I Ching rewards those who take their time, and punishes — with incomprehensible answers — those who ask it ten times about the same question hoping for a different outcome.',
     seo:{
       title:'Free I Ching Online — 64 Hexagrams of the Book of Changes | MYSTICA',
       description:'Consult the I Ching online with the traditional three-coin method. All 64 hexagrams of the Book of Changes with complete interpretation, changing lines and secondary hexagram in English.',
@@ -654,20 +654,20 @@ const LANG = {
       ogDesc:'Consult the 64 hexagrams of the Book of Changes with three coins. Changing lines and secondary hexagram.',
       ogLocale:'en_US',htmlLang:'en',
       faqLD:[
-        {q:'How do you consult the I Ching with coins?',a:'Toss three coins six times. Each toss produces a sum: 6 (changing Yin), 7 (stable Yang), 8 (stable Yin), 9 (changing Yang). The six lines, built from bottom to top, form the hexagram.'},
-        {q:'How many hexagrams does the I Ching have?',a:'The I Ching has 64 hexagrams, obtained from all possible combinations of 6 Yin or Yang lines. Each hexagram is composed of two superimposed trigrams. Leibniz recognized in the 64-hexagram system his binary arithmetic (2⁶ = 64).'},
-        {q:'What are changing lines in the I Ching?',a:'Changing lines (values 6 or 9 in the coin toss) are lines in transformation: a changing Yin line becomes Yang and vice versa. When there are changing lines, a secondary hexagram is generated showing where the situation is heading after the current transformation.'},
-        {q:'Is the I Ching a religion?',a:'No. The I Ching is a Chinese philosophical-divinatory text that transcends religious affiliations. It is used in Taoist philosophy, Confucianism, traditional Chinese medicine, Feng Shui and analytical psychology (Jung). It requires no religious faith.'},
-        {q:'What is the difference between I Ching and horoscope?',a:'The I Ching answers a specific question in the present moment. The horoscope describes general energies linked to the zodiac sign and planetary cycles. The I Ching is better suited for specific decisions; the horoscope for understanding general trends of a period.'}
+        {q:'How do you consult the I Ching with coins?',a:'Three coins, six tosses. At each toss you add the values (heads 3, tails 2): 6 and 8 give Yin lines, 7 and 9 give Yang lines, and the lines are drawn from the bottom up. On this page the toss is digital, but the procedure is identical.'},
+        {q:'What are changing lines?',a:'They are the “old” lines, obtained with a 6 or a 9: they are about to turn into their opposite. Changing them produces a second hexagram, which describes the direction the situation is tending towards. With no changing lines, the situation is stable and you read only the first hexagram.'},
+        {q:'Is the I Ching hard to interpret?',a:'At first the texts can seem obscure, because they speak in images: “the hidden dragon”, “crossing the great water”. The trick is to read the name and general judgment of the hexagram first, then the changing lines, and ask what that image describes in your concrete situation.'},
+        {q:'How many times a day can you consult it?',a:'Tradition advises one question at a time and not repeating the same consultation until the situation changes. In practice: one considered consultation is worth more than five tosses in a row done out of anxiety. Here we offer it for reflection and entertainment, with no promises of prediction.'},
+        {q:'What is the difference between trigrams and hexagrams?',a:'A trigram has three lines and there are eight of them: Heaven, Earth, Thunder, Water, Mountain, Wind, Fire, Lake. A hexagram stacks two of them, six lines in all, and the possible combinations are sixty-four. The lower and upper trigrams describe the inner and outer situation respectively.'}
       ]
     },
     faq:[
-      {q:'How do you consult the I Ching with coins?',a:'Focus on your question, then toss three coins six times. Heads = 3 (Yang), tails = 2 (Yin). The sum of each toss determines the line type: 6 = changing Yin, 7 = stable Yang, 8 = stable Yin, 9 = changing Yang. The six lines, built from bottom to top, form your hexagram.'},
-      {q:'What are changing lines?',a:'Lines with value 6 or 9 are "in motion": a changing Yin line (6) transforms into Yang, a changing Yang (9) transforms into Yin. When there are changing lines, a second hexagram is generated showing the future evolution of the situation.'},
-      {q:'Is the I Ching difficult to interpret?',a:'The original text is very poetic and metaphorical. On MYSTICA, interpretations are adapted to contemporary language while maintaining the depth of the original. The key is to read with an open mind, without seeking confirmation of decisions already made.'},
-      {q:'How many times a day can you consult the I Ching?',a:'Tradition suggests one consultation per specific question. Repeating the toss on the same question is considered disrespectful to the text. You can make multiple consultations per day if they concern different and distinct questions.'},
-      {q:'What is the difference between the 64 hexagrams and trigrams?',a:'The 8 trigrams (Ba Gua) are the fundamental units: combinations of 3 Yin/Yang lines associated with natural elements. The 64 hexagrams arise from all possible superimpositions of two trigrams. The lower trigram represents the internal/past situation, the upper the external/future situation.'},
-      {q:'What does "Wu Wei" mean in the I Ching?',a:'Wu Wei (無為) is the Taoist principle of "non-action" — not passivity, but spontaneous action in harmony with the natural flow. Many I Ching hexagrams teach when to act and when to wait. The sage does not fight the river — they swim in the direction it already flows.'}
+      {q:'How do you consult the I Ching with coins?',a:'Three coins, six tosses. At each toss you add the values (heads 3, tails 2): 6 and 8 give Yin lines, 7 and 9 give Yang lines, and the lines are drawn from the bottom up. On this page the toss is digital, but the procedure is identical.'},
+      {q:'What are changing lines?',a:'They are the “old” lines, obtained with a 6 or a 9: they are about to turn into their opposite. Changing them produces a second hexagram, which describes the direction the situation is tending towards. With no changing lines, the situation is stable and you read only the first hexagram.'},
+      {q:'Is the I Ching hard to interpret?',a:'At first the texts can seem obscure, because they speak in images: “the hidden dragon”, “crossing the great water”. The trick is to read the name and general judgment of the hexagram first, then the changing lines, and ask what that image describes in your concrete situation.'},
+      {q:'How many times a day can you consult it?',a:'Tradition advises one question at a time and not repeating the same consultation until the situation changes. In practice: one considered consultation is worth more than five tosses in a row done out of anxiety. Here we offer it for reflection and entertainment, with no promises of prediction.'},
+      {q:'What is the difference between trigrams and hexagrams?',a:'A trigram has three lines and there are eight of them: Heaven, Earth, Thunder, Water, Mountain, Wind, Fire, Lake. A hexagram stacks two of them, six lines in all, and the possible combinations are sixty-four. The lower and upper trigrams describe the inner and outer situation respectively.'},
+      {q:'What does “Wu Wei” mean?',a:'Literally “non-action”: it is not laziness, it is not forcing things against their nature. In the I Ching it returns often as practical advice: when a situation is blocked, sometimes the right move is waiting for the proper moment instead of pushing harder.'}
     ]
   },
   es: {
@@ -682,21 +682,21 @@ const LANG = {
     footerDisclaimer:'El I Ching es solo para reflexión filosófica y entretenimiento. No reemplaza el asesoramiento profesional médico, legal o financiero.',
     ctaExplore:'🔍 Explorar Otras Categorías',
     pageTitle:'☯ I CHING',
-    introSub:'Lanza tres monedas seis veces para generar tu hexagrama.\nCara (🔴) = Yang (3), Cruz (⚪) = Yin (2)',
+    introSub:'Tres monedas, seis lanzamientos, un hexagrama: cara vale Yang (3), cruz vale Yin (2). La pregunta, eso sí, va antes que las monedas.',
     btnLancia:'🪙 Lanzar las Monedas',
     btnNuovo:'🔄 Nueva Consulta',
     labelDomanda:'✦ Tu Pregunta',
     throwInfo:'🪙 Lanzando las monedas…',
     mutantiInfo:'Tu hexagrama contiene líneas mutantes. Esto indica una situación en rápido cambio.',
     btnLineeDettaglio:'🔍 Interpretación detallada de las líneas mutantes',
-    artTitle:'El I Ching: El Libro de los Cambios entre Historia, Filosofía y Adivinación',
-    artH2:'De los Orígenes Legendarios a la Actualidad',
-    artH3:'Cómo Funciona la Consulta del I Ching',
-    artP1:'El I Ching (易經, Yì Jīng) — "Clásico de los Cambios" — es uno de los textos más antiguos y profundos de la humanidad. La leyenda atribuye la invención de los trigramas al emperador Fu Xi (alrededor del 2800 a.C.). Históricamente, el I Ching alcanza su forma actual a través del Rey Wen, el Duque de Zhou y Confucio (551-479 a.C.), quien añadió las "Diez Alas" elevando el texto a clásico filosófico.',
-    artP2:'El genio matemático del I Ching impresionó a Gottfried Wilhelm Leibniz, quien en 1703 reconoció en los 64 hexagramas su aritmética binaria — el fundamento teórico del ordenador moderno. Carl Gustav Jung introdujo el concepto de sincronicidad para explicar por qué el lanzamiento de monedas produce respuestas significativas.',
-    artP3:'La estructura del I Ching se basa en dos principios: Yin (⚋, línea rota — receptivo, femenino) y Yang (⚊, línea entera — creativo, masculino). Combinando 3 líneas se obtienen los 8 trigramas fundamentales (Ba Gua). Superponiendo dos trigramas se obtienen los 64 hexagramas.',
-    artP4:'La consulta tradicional usaba 50 tallos de milenrama en un ritual de unos 30 minutos. El método de las tres monedas simplificó el proceso manteniendo la misma distribución probabilística. En MYSTICA el lanzamiento digital replica exactamente las probabilidades del método de monedas.',
-    artP5:'El I Ching nunca responde con simples sí o no. Cada respuesta es un contexto, una perspectiva. Formula la pregunta con claridad y honestidad, crea silencio interior antes del lanzamiento, lee la respuesta sin proyectar lo que quieres escuchar.',
+    artTitle:'I Ching: el libro que responde con una situación, no con un sí',
+    artH2:'Un texto antiguo que atravesó los siglos',
+    artH3:'Cómo se consulta, monedas en mano',
+    artP1:'El I Ching, el «Clásico de los Cambios», es uno de los libros más antiguos que aún se leen en el mundo. La tradición lo vincula a figuras legendarias como Fu Xi, a quien se atribuyen los ocho trigramas, y al rey Wen, que según el relato habría ordenado los sesenta y cuatro hexagramas mientras estaba prisionero. Los historiadores son más prudentes: el núcleo del texto data probablemente de la China de hace unos tres mil años, y con los siglos se añadieron comentarios, entre ellos los ligados a la escuela de Confucio. Lo que sí es cierto es su uso: durante generaciones ha sido a la vez manual de adivinación, texto filosófico y herramienta para pensar las decisiones difíciles, esas en las que cada elección tiene un coste.',
+    artP2:'Su fortuna en Occidente tiene dos nombres. El primero es Leibniz, que en 1703 vio en los sesenta y cuatro hexagramas —líneas enteras y líneas partidas— una forma de aritmética binaria, el mismo principio sobre el que, siglos después, trabajarían los ordenadores. El segundo es Carl Gustav Jung, que escribió el prólogo a la traducción de Richard Wilhelm y usó el I Ching como ejemplo de sincronicidad: la coincidencia significativa entre la pregunta de quien consulta y el signo que sale. No hace falta compartir las ideas de Jung para apreciar el punto práctico: este libro no te dice qué hacer, te describe la forma de la situación en la que estás y te deja la decisión a ti.',
+    artP3:'La mecánica es sencilla, y conviene entenderla antes de lanzar. Cada línea del hexagrama es Yang, entera, o Yin, partida. Tres líneas forman un trigrama —Cielo, Tierra, Trueno, Agua, Montaña, Viento, Fuego, Lago— y dos trigramas superpuestos forman el hexagrama, seis líneas en total. Con dos posibilidades por línea, las combinaciones son sesenta y cuatro: por eso los hexagramas son sesenta y cuatro y no uno más. Se construyen de abajo hacia arriba, como una casa: la primera línea que obtienes es la base, la última es el tejado. Solo esto ya enseña algo: en la visión del I Ching, las situaciones crecen desde abajo y se leen en su devenir, no en un instante congelado.',
+    artP4:'El método tradicional usaba cincuenta tallos de milenrama, contados y divididos con un ritual lento, hasta media hora por consulta. El método de las tres monedas es más reciente y mucho más práctico: se lanzan tres monedas seis veces, se suman los valores —cara 3, cruz 2— y cada lanzamiento da una línea. Seis es Yin viejo, siete Yang joven, ocho Yin joven, nueve Yang viejo. Las líneas «viejas», el seis y el nueve, son las líneas mutantes: están a punto de transformarse en su opuesto y generan un segundo hexagrama, aquel hacia el que se mueve la situación. Es el corazón del libro: no una fotografía, sino un antes y un después. En MYSTICA el lanzamiento es digital, pero la lógica es la misma que la de las monedas sobre la mesa.',
+    artP5:'¿Cómo se lee la respuesta? El hexagrama principal describe la situación presente, las líneas mutantes indican dónde está el movimiento y el hexagrama resultante muestra la dirección. Un ejemplo: preguntas por una mudanza y obtienes el hexagrama 52, la Montaña, que habla de detenerse y recogerse, con una línea mutante que lleva hacia el 53, el Desarrollo gradual. El sentido práctico podría ser: no es el momento de forzar, pero la cosa se mueve, paso a paso, como la oca salvaje que avanza por etapas. Tómalo así, como un consejo para meditar y un entretenimiento culto, no como una sentencia: el I Ching premia a quien se toma su tiempo y castiga —con respuestas incomprensibles— a quien lo interroga diez veces sobre la misma pregunta esperando un resultado distinto.',
     seo:{
       title:'I Ching Online Gratis — 64 Hexagramas del Libro de los Cambios | MYSTICA',
       description:'Consulta el I Ching online con el método tradicional de las tres monedas. Los 64 hexagramas del Libro de los Cambios con interpretación completa, líneas mutantes y hexagrama secundario en español.',
@@ -705,20 +705,20 @@ const LANG = {
       ogDesc:'Consulta los 64 hexagramas del Libro de los Cambios con las tres monedas. Líneas mutantes y hexagrama secundario.',
       ogLocale:'es_ES',htmlLang:'es',
       faqLD:[
-        {q:'¿Cómo se consulta el I Ching con monedas?',a:'Se lanzan tres monedas seis veces. Cada lanzamiento produce una suma: 6 (Yin mutante), 7 (Yang estable), 8 (Yin estable), 9 (Yang mutante). Las seis líneas, construidas de abajo hacia arriba, forman el hexagrama.'},
-        {q:'¿Cuántos hexagramas tiene el I Ching?',a:'El I Ching tiene 64 hexagramas, obtenidos de todas las combinaciones posibles de 6 líneas Yin o Yang. Leibniz reconoció en el sistema de 64 hexagramas su aritmética binaria (2⁶ = 64).'},
-        {q:'¿Qué son las líneas mutantes en el I Ching?',a:'Las líneas mutantes (valores 6 o 9) son líneas en transformación. Cuando hay líneas mutantes, se genera un hexagrama secundario que muestra hacia dónde va la situación después de la transformación actual.'},
-        {q:'¿Es el I Ching una religión?',a:'No. El I Ching es un texto filosófico-adivinatorio chino que trasciende las pertenencias religiosas. No requiere fe religiosa: funciona como herramienta de reflexión y conciencia.'},
-        {q:'¿Cuál es la diferencia entre I Ching y horóscopo?',a:'El I Ching responde a una pregunta específica en el momento presente. El horóscopo describe energías generales ligadas al signo zodiacal. El I Ching es más adecuado para decisiones específicas; el horóscopo para tendencias generales del período.'}
+        {q:'¿Cómo se consulta el I Ching con monedas?',a:'Tres monedas, seis lanzamientos. En cada lanzamiento sumas los valores (cara 3, cruz 2): 6 y 8 dan líneas Yin, 7 y 9 dan líneas Yang, y las líneas se dibujan de abajo hacia arriba. En esta página el lanzamiento es digital, pero el procedimiento es idéntico.'},
+        {q:'¿Qué son las líneas mutantes?',a:'Son las líneas «viejas», obtenidas con un 6 o un 9: están a punto de transformarse en su opuesto. Al cambiarlas se obtiene un segundo hexagrama, que describe la dirección hacia la que tiende la situación. Sin líneas mutantes, la situación es estable y se lee solo el primer hexagrama.'},
+        {q:'¿El I Ching es difícil de interpretar?',a:'Al principio los textos pueden parecer oscuros, porque hablan con imágenes: «el dragón oculto», «atravesar la gran agua». El truco es leer primero el nombre y el juicio general del hexagrama, luego las líneas mutantes, y preguntarse qué describe esa imagen de la propia situación concreta.'},
+        {q:'¿Cuántas veces al día se puede consultar?',a:'La tradición aconseja una pregunta cada vez y no repetir la misma consulta hasta que la situación cambie. En la práctica: una consulta meditada vale más que cinco lanzamientos seguidos hechos por ansiedad. Aquí lo proponemos para reflexión y entretenimiento, sin promesas de predicciones.'},
+        {q:'¿Qué diferencia hay entre trigramas y hexagramas?',a:'El trigrama tiene tres líneas y hay ocho: Cielo, Tierra, Trueno, Agua, Montaña, Viento, Fuego, Lago. El hexagrama superpone dos, seis líneas en total, y las combinaciones posibles son sesenta y cuatro. El trigrama inferior y el superior describen respectivamente la situación interna y la externa.'}
       ]
     },
     faq:[
-      {q:'¿Cómo se consulta el I Ching con monedas?',a:'Concéntrate en tu pregunta, luego lanza tres monedas seis veces. Cara = 3 (Yang), cruz = 2 (Yin). La suma de cada lanzamiento determina el tipo de línea: 6 = Yin mutante, 7 = Yang estable, 8 = Yin estable, 9 = Yang mutante.'},
-      {q:'¿Qué son las líneas mutantes?',a:'Las líneas con valor 6 o 9 están "en movimiento". Cuando hay líneas mutantes, se genera un segundo hexagrama que muestra la evolución futura de la situación.'},
-      {q:'¿Es difícil interpretar el I Ching?',a:'El texto original es muy poético y metafórico. En MYSTICA las interpretaciones están adaptadas al lenguaje contemporáneo. La clave es leer con mente abierta, sin buscar confirmación de decisiones ya tomadas.'},
-      {q:'¿Cuántas veces al día se puede consultar el I Ching?',a:'La tradición sugiere una sola consulta por pregunta específica. Repetir el lanzamiento sobre la misma pregunta se considera irrespetuoso. Puedes hacer múltiples consultas al día si se refieren a preguntas diferentes.'},
-      {q:'¿Cuál es la diferencia entre los 64 hexagramas y los trigramas?',a:'Los 8 trigramas (Ba Gua) son las unidades fundamentales. Los 64 hexagramas nacen de todas las posibles superposiciones de dos trigramas. El trigrama inferior representa la situación interna/pasada, el superior la situación externa/futura.'},
-      {q:'¿Qué significa "Wu Wei" en el I Ching?',a:'Wu Wei (無為) es el principio taoísta del "no-actuar" — no pasividad, sino acción espontánea en armonía con el flujo natural. El sabio no lucha contra el río — nada en la dirección en que ya fluye.'}
+      {q:'¿Cómo se consulta el I Ching con monedas?',a:'Tres monedas, seis lanzamientos. En cada lanzamiento sumas los valores (cara 3, cruz 2): 6 y 8 dan líneas Yin, 7 y 9 dan líneas Yang, y las líneas se dibujan de abajo hacia arriba. En esta página el lanzamiento es digital, pero el procedimiento es idéntico.'},
+      {q:'¿Qué son las líneas mutantes?',a:'Son las líneas «viejas», obtenidas con un 6 o un 9: están a punto de transformarse en su opuesto. Al cambiarlas se obtiene un segundo hexagrama, que describe la dirección hacia la que tiende la situación. Sin líneas mutantes, la situación es estable y se lee solo el primer hexagrama.'},
+      {q:'¿El I Ching es difícil de interpretar?',a:'Al principio los textos pueden parecer oscuros, porque hablan con imágenes: «el dragón oculto», «atravesar la gran agua». El truco es leer primero el nombre y el juicio general del hexagrama, luego las líneas mutantes, y preguntarse qué describe esa imagen de la propia situación concreta.'},
+      {q:'¿Cuántas veces al día se puede consultar?',a:'La tradición aconseja una pregunta cada vez y no repetir la misma consulta hasta que la situación cambie. En la práctica: una consulta meditada vale más que cinco lanzamientos seguidos hechos por ansiedad. Aquí lo proponemos para reflexión y entretenimiento, sin promesas de predicciones.'},
+      {q:'¿Qué diferencia hay entre trigramas y hexagramas?',a:'El trigrama tiene tres líneas y hay ocho: Cielo, Tierra, Trueno, Agua, Montaña, Viento, Fuego, Lago. El hexagrama superpone dos, seis líneas en total, y las combinaciones posibles son sesenta y cuatro. El trigrama inferior y el superior describen respectivamente la situación interna y la externa.'},
+      {q:'¿Qué significa «Wu Wei»?',a:'Literalmente «no-acción»: no es pereza, es no forzar las cosas contra su naturaleza. En el I Ching vuelve a menudo como consejo práctico: cuando la situación está bloqueada, a veces el movimiento correcto es esperar el momento oportuno en lugar de empujar más fuerte.'}
     ]
   }
 };

@@ -850,8 +850,22 @@ body {
   clip: rect(0,0,0,0); white-space: nowrap; border: 0;
 }
 </style>
+
+<style>
+/* Schede categoria uniformi verticali (poster) — titolo sempre visibile sotto immagine piena */
+.nf-poster .dash-card,.nf-poster .dash-card.span2,.nf-poster .dash-card.wide-rect{flex:0 0 155px;width:155px}
+#sec-astro-occ + .dash-grid .dash-card,#sec-astro-occ + .dash-grid .dash-card.span2{flex-basis:173px;width:173px}
+.nf-poster .dash-img-wrap,.nf-poster .dash-card.span2 .dash-img-wrap,.nf-poster .dash-card.wide-rect .dash-img-wrap{aspect-ratio:9/16;width:100%}
+.nf-poster .dash-img-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.nf-poster .dash-label{display:block;min-height:2.4em}
+.nf-poster .dash-sub{display:block}
+.nf-genre-card{aspect-ratio:4/5}
+.nf-genre-card img{object-position:center 18%}
+.nf-top10 .dash-label{position:absolute;left:0;right:0;bottom:0;width:auto;height:auto;clip:auto;overflow:visible;white-space:normal;background:linear-gradient(transparent,rgba(5,2,12,.88) 45%);color:#fff;padding:18px 6px 8px;font-size:13px;text-align:center;z-index:2}
+</style>
+<meta name="google-adsense-account" content="ca-pub-0522720046244970">
 </head>
-<body>
+<body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span><span id="premiumBanner"></span><span id="premiumBadgeActive"></span><span id="banner-text"></span><span id="banner-btn"></span><span id="banner-active"></span><span id="nav-premium"></span></div>
 <a href="#main-content" class="skip-link" id="skip-link">Vai al contenuto principale</a>
 <div class="cosmos" aria-hidden="true"></div>
 
@@ -926,7 +940,7 @@ body {
      HERO BANNER IN EVIDENZA (stile Netflix)
 ══════════════════════════ -->
 <section class="nf-hero" aria-label="In evidenza" id="nfHero">
-  <img class="nf-hero-img" id="hero-img" src="./images/icone/home/hero-tarocchi.webp" alt="" loading="eager" fetchpriority="high"
+  <img class="nf-hero-img" id="hero-img" src="./images/icone/home/hero-tarocchi.webp?v=406" alt="Hero Tarocchi — MYSTICA" loading="eager" fetchpriority="high"
        onerror="this.src='./images/mystica-orizzontale.webp'; this.onerror=null;">
   <div class="nf-hero-content">
     <span class="nf-hero-badge" id="hero-badge">IN EVIDENZA</span>
@@ -977,23 +991,23 @@ body {
 <div class="dash-title" id="sec-top10">🏆 I Più Consultati</div>
 <div class="dash-grid nf-top10">
   <a class="dash-card c-gold" href="./tarocchi.html"><span class="nf-top10-badge">1</span>
-    <div class="dash-img-wrap"><img src="./images/icone/home/tarocchi-home.webp" alt="Tarocchi" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🃏</div>'"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/tarocchi-home.webp?v=406" alt="Tarocchi" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🃏</div>'"></div>
     <div class="dash-label" id="top10-1">Tarocchi</div>
   </a>
   <a class="dash-card c-purple" href="./oroscopo.html"><span class="nf-top10-badge">2</span>
-    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo-home.webp" alt="Oroscopo" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌟</div>'"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo-home.webp?v=406" alt="Oroscopo" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌟</div>'"></div>
     <div class="dash-label" id="top10-2">Oroscopo</div>
   </a>
   <a class="dash-card c-teal" href="./iching.html"><span class="nf-top10-badge">3</span>
-    <div class="dash-img-wrap"><img src="./images/icone/home/i-ching-home.webp" alt="I Ching" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☯️</div>'"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/i-ching-home.webp?v=406" alt="I Ching" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☯️</div>'"></div>
     <div class="dash-label" id="top10-3">I Ching</div>
   </a>
   <a class="dash-card c-orange" href="./rune.html"><span class="nf-top10-badge">4</span>
-    <div class="dash-img-wrap"><img src="./images/icone/home/rune-home.webp" alt="Rune" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>ᚱ</div>'"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/rune-home.webp?v=406" alt="Rune" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>ᚱ</div>'"></div>
     <div class="dash-label" id="top10-4">Rune</div>
   </a>
   <a class="dash-card c-blue" href="./numerologia.html"><span class="nf-top10-badge">5</span>
-    <div class="dash-img-wrap"><img src="./images/icone/home/numerologia-home.webp" alt="Numerologia" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔢</div>'"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/numerologia-home.webp?v=406" alt="Numerologia" loading="lazy" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔢</div>'"></div>
     <div class="dash-label" id="top10-5">Numerologia</div>
   </a>
 </div>
@@ -1011,10 +1025,10 @@ body {
 <!-- ══ Esplora per Categoria (immagini grandi) ══ -->
 <div class="dash-title" id="sec-explore-cat">🔮 Esplora per Categoria</div>
 <div class="nf-genre-grid">
-  <a class="nf-genre-card" href="./guida-i-ching.html"><img src="./images/icone/home/cat-divinazione.webp" alt="" loading="lazy" onerror="this.style.display='none'"><span id="genre-1">Divinazione</span></a>
-  <a class="nf-genre-card" href="./astrologia-avanzata.html"><img src="./images/icone/home/cat-astrologia.webp" alt="" loading="lazy" onerror="this.style.display='none'"><span id="genre-2">Astrologia</span></a>
-  <a class="nf-genre-card" href="./magia-bianca.html"><img src="./images/icone/home/cat-magia-rituale.webp" alt="" loading="lazy" onerror="this.style.display='none'"><span id="genre-3">Magia Rituale</span></a>
-  <a class="nf-genre-card" href="./tradizioni-spirituali.html"><img src="./images/icone/home/cat-tradizioni.webp" alt="" loading="lazy" onerror="this.style.display='none'"><span id="genre-4">Tradizioni</span></a>
+  <a class="nf-genre-card" href="./guida-i-ching.html"><img src="./images/icone/home/cat-divinazione.webp?v=406" alt="Cat Divinazione — MYSTICA" loading="lazy" onerror="this.style.display='none'"><span id="genre-1">Divinazione</span></a>
+  <a class="nf-genre-card" href="./astrologia-avanzata.html"><img src="./images/icone/home/cat-astrologia.webp?v=406" alt="Cat Astrologia — MYSTICA" loading="lazy" onerror="this.style.display='none'"><span id="genre-2">Astrologia</span></a>
+  <a class="nf-genre-card" href="./magia-bianca.html"><img src="./images/icone/home/cat-magia-rituale.webp?v=406" alt="Cat Magia Rituale — MYSTICA" loading="lazy" onerror="this.style.display='none'"><span id="genre-3">Magia Rituale</span></a>
+  <a class="nf-genre-card" href="./tradizioni-spirituali.html"><img src="./images/icone/home/cat-tradizioni.webp?v=406" alt="Cat Tradizioni — MYSTICA" loading="lazy" onerror="this.style.display='none'"><span id="genre-4">Tradizioni</span></a>
 </div>
 
 <!-- AdSense top -->
@@ -1024,16 +1038,16 @@ body {
      SEZIONE 1 — SPAZIO PERSONALE (libera)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-spazio">✨ Il Tuo Spazio Personale</div>
-<div class="dash-grid">
+<div class="dash-grid nf-poster">
   <a class="dash-card c-gold sp-featured" href="./profilo-mistico.html" data-cat="profilo_mistico">
-    <div class="dash-img-wrap"><img src="./images/icone/home/profilo-mistico.webp" width="600" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⭐</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/profilo-mistico.webp?v=406" width="600" height="300" alt="Profilo mistico personale" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⭐</div>'"></div>
+    <div class="dash-label">Profilo Mistico</div>
+    <div class="dash-sub" style="color:#d4af37">La tua mappa astrale</div>
   </a>
   <a class="dash-card c-purple sp-featured" href="./archivio.html" data-cat="archivio">
-    <div class="dash-img-wrap"><img src="./images/icone/home/archivio.webp" width="600" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📂</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/archivio.webp?v=406" width="600" height="300" alt="Archivio letture personali" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📂</div>'"></div>
+    <div class="dash-label">Archivio</div>
+    <div class="dash-sub" style="color:#b88fe0">Le tue letture</div>
   </a>
 </div>
 
@@ -1041,31 +1055,31 @@ body {
      SEZIONE 2 — ASTROLOGIA OCCIDENTALE (libera)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-astro-occ">🌌 Astrologia Occidentale</div>
-<div class="dash-grid">
+<div class="dash-grid nf-poster">
   <a class="dash-card c-gold" href="./oroscopo-segni.html" data-cat="oroscopo_segni">
-    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌟</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo.webp?v=406" width="540" height="960" alt="Oroscopo del giorno online gratis" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌟</div>'"></div>
+    <div class="dash-label">Oroscopo</div>
+    <div class="dash-sub" style="color:#d4af37">Il tuo destino astrale</div>
   </a>
   <a class="dash-card c-pink" href="./compatibilita.html" data-cat="compatibilita">
-    <div class="dash-img-wrap"><img src="./images/icone/home/amore.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💕</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e91e8c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/amore.webp?v=406" width="540" height="960" alt="Compatibilità zodiacale amore" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💕</div>'"></div>
+    <div class="dash-label">Compatibilità</div>
+    <div class="dash-sub" style="color:#e91e8c">Affinità di coppia</div>
   </a>
   <a class="dash-card c-teal" href="./cicli-tempo.html#calendario-lunare" data-cat="cicli_tempo_calendario_lunare">
-    <div class="dash-img-wrap"><img src="./images/icone/home/fasi-lunari.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌙</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/fasi-lunari.webp?v=406" width="540" height="960" alt="Fasi lunari calendario luna" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌙</div>'"></div>
+    <div class="dash-label">Luna</div>
+    <div class="dash-sub" style="color:#5ecec4">Fasi &amp; calendario</div>
   </a>
   <a class="dash-card c-purple" href="./cicli-tempo.html#ore-planetarie" data-cat="cicli_tempo_ore_planetarie">
-    <div class="dash-img-wrap"><img src="./images/icone/home/transiti.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🪐</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/transiti.webp?v=406" width="540" height="960" alt="Pianeti transiti astrologia" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🪐</div>'"></div>
+    <div class="dash-label">Pianeti</div>
+    <div class="dash-sub" style="color:#b88fe0">Transiti &amp; ore</div>
   </a>
   <a class="dash-card c-gold span2" href="./astrologia-avanzata.html" data-cat="astrologia_avanzata">
-    <div class="dash-img-wrap"><img src="./images/icone/home/astrologia-avanzata.webp" width="600" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/astrologia-avanzata.webp?v=406" width="600" height="300" alt="Astrologia avanzata tema natale" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Astrologia Avanzata</div>
+    <div class="dash-sub" style="color:#d4af37">Tema natale · Ascendente · Case</div>
   </a>
 </div>
 
@@ -1073,46 +1087,46 @@ body {
      SEZIONE 3 — ASTROLOGIA ORIENTALE (libera)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-astro-ori">🌏 Astrologia Orientale & Moderna</div>
-<div class="dash-grid">
+<div class="dash-grid nf-poster">
   <a class="dash-card c-orange" href="./astrologia-vedica.html" data-cat="astrologia_vedica">
-    <div class="dash-img-wrap"><img src="./images/icone/home/astrologia-vedica.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/astrologia-vedica.webp?v=406" width="540" height="960" alt="Astrologia vedica jyotish" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Vedica</div>
+    <div class="dash-sub" style="color:#f0a060">Jyotish · Nakshatra</div>
   </a>
   <a class="dash-card c-orange" href="./oroscopo-cinese.html" data-cat="oroscopo_cinese">
-    <div class="dash-img-wrap"><img src="./images/icone/cinese/home-oroscopo-cinese.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/cinese/home-oroscopo-cinese.webp?v=406" width="540" height="960" alt="Oroscopo cinese zodiaco animali" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Oroscopo Cinese</div>
+    <div class="dash-sub" style="color:#f0a060">Anno &amp; segno lunare</div>
   </a>
   <a class="dash-card c-red" href="./bazi-cinese.html" data-cat="bazi_cinese">
-    <div class="dash-img-wrap"><img src="./images/icone/home/bazi-cinese.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e74c3c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/bazi-cinese.webp?v=406" width="540" height="960" alt="BaZi cinese pilastri del destino" loading="lazy" decoding="async"></div>
+    <div class="dash-label">BaZi</div>
+    <div class="dash-sub" style="color:#e74c3c">Pilastri del destino</div>
   </a>
   <a class="dash-card c-gold" href="./zi-wei-dou-shu.html" data-cat="zi_wei_dou_shu">
-    <div class="dash-img-wrap"><img src="./images/icone/home/zi-wei-dou-shu.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/zi-wei-dou-shu.webp?v=406" width="540" height="960" alt="Zi Wei Dou Shu stella imperiale" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Zi Wei Dou Shu</div>
+    <div class="dash-sub" style="color:#d4af37">Stella imperiale</div>
   </a>
   <a class="dash-card c-teal" href="./human-design.html" data-cat="human_design">
-    <div class="dash-img-wrap"><img src="./images/icone/home/human-design.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/human-design.webp?v=406" width="540" height="960" alt="Human Design tipo energetico" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Human Design</div>
+    <div class="dash-sub" style="color:#5ecec4">Il tuo tipo energetico</div>
   </a>
   <a class="dash-card c-green" href="./gene-keys.html" data-cat="gene_keys">
-    <div class="dash-img-wrap"><img src="./images/icone/home/gene-keys.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#6fcf97"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/gene-keys.webp?v=406" width="540" height="960" alt="Gene Keys Richard Rudd" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Gene Keys</div>
+    <div class="dash-sub" style="color:#6fcf97">Richard Rudd</div>
   </a>
   <a class="dash-card c-red" href="./oroscopo-zodcinese.html" data-cat="oroscopo_zodcinese">
-    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo-zodcinese.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🐉</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e74c3c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oroscopo-zodcinese.webp?v=406" width="540" height="960" alt="Zodiaco cinese trova il tuo animale" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🐉</div>'"></div>
+    <div class="dash-label">Zodiaco Cinese</div>
+    <div class="dash-sub" style="color:#e74c3c">Trova il tuo animale</div>
   </a>
   <a class="dash-card c-teal" href="./energia-chakra.html" data-cat="energia_chakra">
-    <div class="dash-img-wrap"><img src="./images/icone/home/energia-chakra.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔮</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/energia-chakra.webp?v=406" width="540" height="960" alt="Chakra Reiki Feng Shui strumenti energetici" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔮</div>'"></div>
+    <div class="dash-label">Chakra &amp; Reiki</div>
+    <div class="dash-sub" style="color:#5ecec4">Feng Shui · Energia</div>
   </a>
 </div>
 
@@ -1126,26 +1140,26 @@ body {
      SEZIONE 4 — CICLI & TEMPO (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-cicli">🌙 Cicli & Tempo</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card wide-rect c-teal" href="./cicli-tempo.html#calendario-lunare" data-cat="cicli_tempo_calendario_lunare_2">
-    <div class="dash-img-wrap"><img src="./images/icone/home/calendario-lunare.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌕</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/calendario-lunare.webp?v=406" width="540" height="960" alt="Calendario lunare" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌕</div>'"></div>
+    <div class="dash-label">Calendario Lunare</div>
+    <div class="dash-sub" style="color:#5ecec4">Fasi &amp; rituali</div>
   </a>
   <a class="dash-card wide-rect c-orange" href="./cicli-tempo.html#tzolkin" data-cat="cicli_tempo_tzolkin">
-    <div class="dash-img-wrap"><img src="./images/icone/home/calendario-maya.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/calendario-maya.webp?v=406" width="540" height="960" alt="Calendario Maya Tzolkin" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Calendario Maya</div>
+    <div class="dash-sub" style="color:#f0a060">Tzolkin</div>
   </a>
   <a class="dash-card wide-rect c-gold" href="./cicli-tempo.html#ore-planetarie" data-cat="cicli_tempo_ore_planetarie_2">
-    <div class="dash-img-wrap"><img src="./images/icone/home/giorni-e-ore.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/giorni-e-ore.webp?v=406" width="540" height="960" alt="Ore planetarie giorni magici" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Ore Planetarie</div>
+    <div class="dash-sub" style="color:#d4af37">Giorni &amp; momenti</div>
   </a>
   <a class="dash-card wide-rect c-green" href="./cicli-tempo.html#stagioni-magiche" data-cat="cicli_tempo_stagioni_magiche">
-    <div class="dash-img-wrap"><img src="./images/icone/home/stagioni-magiche.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#6fcf97"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/stagioni-magiche.webp?v=406" width="540" height="960" alt="Stagioni magiche sabbat" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Stagioni Magiche</div>
+    <div class="dash-sub" style="color:#6fcf97">Sabbat &amp; esbat</div>
   </a>
 </div>
 
@@ -1153,46 +1167,46 @@ body {
      SEZIONE 5 — DIVINAZIONE (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-divin">🃏 Divinazione</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-gold" href="./tarocchi.html" data-cat="tarocchi">
-    <div class="dash-img-wrap"><img src="./images/icone/home/tarocchi.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🎴</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/tarocchi.webp?v=406" width="540" height="960" alt="Tarocchi online gratis 78 carte" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🎴</div>'"></div>
+    <div class="dash-label">Tarocchi</div>
+    <div class="dash-sub" style="color:#d4af37">78 carte complete</div>
   </a>
   <a class="dash-card c-orange" href="./rune.html" data-cat="rune">
-    <div class="dash-img-wrap"><img src="./images/icone/home/rune.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>ᚱ</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/rune.webp?v=406" width="540" height="960" alt="Rune Elder Futhark oracolo nordico" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>ᚱ</div>'"></div>
+    <div class="dash-label">Rune</div>
+    <div class="dash-sub" style="color:#f0a060">Elder Futhark</div>
   </a>
   <a class="dash-card c-teal" href="./iching.html" data-cat="iching">
-    <div class="dash-img-wrap"><img src="./images/icone/home/i-ching.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☯️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/i-ching.webp?v=406" width="540" height="960" alt="I Ching 64 esagrammi" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☯️</div>'"></div>
+    <div class="dash-label">I Ching</div>
+    <div class="dash-sub" style="color:#5ecec4">64 esagrammi</div>
   </a>
   <a class="dash-card c-blue" href="./libro-delle-risposte.html" data-cat="libro_delle_risposte">
-    <div class="dash-img-wrap"><img src="./images/icone/home/libro-delle-risposte.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/libro-delle-risposte.webp?v=406" width="540" height="960" alt="Libro delle risposte oracolo" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
+    <div class="dash-label">Libro Risposte</div>
+    <div class="dash-sub" style="color:#7eb8f7">100 risposte</div>
   </a>
   <a class="dash-card c-green" href="./geomanzia.html" data-cat="geomanzia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/geomanzia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#6fcf97"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/geomanzia.webp?v=406" width="540" height="960" alt="Geomanzia figure della terra" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Geomanzia</div>
+    <div class="dash-sub" style="color:#6fcf97">16 figure della terra</div>
   </a>
   <a class="dash-card c-gold" href="./bibliomanzia-tasseomanzia.html" data-cat="bibliomanzia_tasseomanzia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/bibliomanzia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/bibliomanzia.webp?v=406" width="540" height="960" alt="Bibliomanzia tasseomanzia oracoli" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Bibliomanzia</div>
+    <div class="dash-sub" style="color:#d4af37">Libri &amp; fondi di tè</div>
   </a>
   <a class="dash-card c-delfi" href="./oracoli.html" data-cat="oracoli">
-    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-di-delfi.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f1c40f"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-di-delfi.webp?v=406" width="540" height="960" alt="Oracolo di Delfi" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Oracolo di Delfi</div>
+    <div class="dash-sub" style="color:#f1c40f">Apollo &amp; Pizia</div>
   </a>
   <a class="dash-card c-purple" href="./sogni.html" data-cat="sogni">
-    <div class="dash-img-wrap"><img src="./images/icone/home/i-sogni.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/i-sogni.webp?v=406" width="540" height="960" alt="Interpretazione sogni oniromanzia" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Sogni</div>
+    <div class="dash-sub" style="color:#b88fe0">Oniromanzia</div>
   </a>
 </div>
 
@@ -1200,36 +1214,36 @@ body {
      SEZIONE 6 — DIVINAZIONE ALTERNATIVA (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-divin-alt">🎴 Divinazione Alternativa</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-red" href="./divinazione-alternativa.html#cartomanzia" data-cat="divinazione_alternativa_cartomanzia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/cartomanzia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e74c3c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/cartomanzia.webp?v=406" width="540" height="960" alt="Cartomanzia carte da gioco" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Cartomanzia</div>
+    <div class="dash-sub" style="color:#e74c3c">Carte da gioco</div>
   </a>
   <a class="dash-card c-green" href="./divinazione-alternativa.html#lenormand" data-cat="divinazione_alternativa_lenormand">
-    <div class="dash-img-wrap"><img src="./images/icone/home/lenormand.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#6fcf97"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/lenormand.webp?v=406" width="540" height="960" alt="Carte Lenormand" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Lenormand</div>
+    <div class="dash-sub" style="color:#6fcf97">36 carte</div>
   </a>
   <a class="dash-card c-blue" href="./divinazione-alternativa.html#angeli-oracolo" data-cat="divinazione_alternativa_angeli_oracolo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-angeli.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-angeli.webp?v=406" width="540" height="960" alt="Oracolo degli angeli" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Oracolo Angeli</div>
+    <div class="dash-sub" style="color:#7eb8f7">Messaggi celesti</div>
   </a>
   <a class="dash-card c-orange" href="./divinazione-alternativa.html#celti" data-cat="divinazione_alternativa_celti">
-    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-celti.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/oracolo-celti.webp?v=406" width="540" height="960" alt="Oracolo dei Celti" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Oracolo Celti</div>
+    <div class="dash-sub" style="color:#f0a060">Tradizione nordica</div>
   </a>
   <a class="dash-card c-purple" href="./divinazione-alternativa.html#specchio" data-cat="divinazione_alternativa_specchio">
-    <div class="dash-img-wrap"><img src="./images/icone/home/specchio-nero.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/specchio-nero.webp?v=406" width="540" height="960" alt="Specchio nero catottromanza" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Specchio Nero</div>
+    <div class="dash-sub" style="color:#b88fe0">Catottromanza</div>
   </a>
   <a class="dash-card c-pink" href="./divinazione-alternativa.html#cromomanzia" data-cat="divinazione_alternativa_cromomanzia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/cromomanzia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e91e8c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/cromomanzia.webp?v=406" width="540" height="960" alt="Cromomanzia colori" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Cromomanzia</div>
+    <div class="dash-sub" style="color:#e91e8c">Divinazione dei colori</div>
   </a>
 </div>
 
@@ -1240,26 +1254,26 @@ body {
      SEZIONE 7 — ORACOLI NUMERICI (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-oracoli">🔢 Oracoli Numerici & Simbolici</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-gold" href="./numerologia.html" data-cat="numerologia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/numerologia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/numerologia.webp?v=406" width="540" height="960" alt="Numerologia pitagorica" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Numerologia</div>
+    <div class="dash-sub" style="color:#d4af37">Numero del destino</div>
   </a>
   <a class="dash-card c-purple" href="./ore-specchio.html" data-cat="ore_specchio">
-    <div class="dash-img-wrap"><img src="./images/icone/home/ore-specchio.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/ore-specchio.webp?v=406" width="540" height="960" alt="Ore specchio numeri doppi" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Ore Specchio</div>
+    <div class="dash-sub" style="color:#b88fe0">Numeri doppi</div>
   </a>
   <a class="dash-card c-orange" href="./totem.html" data-cat="totem">
-    <div class="dash-img-wrap"><img src="./images/icone/home/animali-guida.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/animali-guida.webp?v=406" width="540" height="960" alt="Animale totem spirito guida" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Animale Totem</div>
+    <div class="dash-sub" style="color:#f0a060">Il tuo spirito guida</div>
   </a>
   <a class="dash-card c-blue" href="./angeli.html" data-cat="angeli">
-    <div class="dash-img-wrap"><img src="./images/icone/home/angelologia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/angelologia.webp?v=406" width="540" height="960" alt="Angeli custodi angelologia" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Angeli</div>
+    <div class="dash-sub" style="color:#7eb8f7">Numeri angelici</div>
   </a>
 </div>
 
@@ -1269,39 +1283,39 @@ body {
 <div class="dash-title" id="sec-amore">💜 Amore & Magia Rituale</div>
 <div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-pink" href="./compatibilita.html" data-cat="compatibilita_2">
-    <div class="dash-img-wrap"><img src="./images/icone/home/amore.webp" width="540" height="960" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e91e8c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/amore.webp?v=406" width="540" height="960" alt="Compatibilità zodiacale" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Compatibilità</div>
+    <div class="dash-sub" style="color:#e91e8c">Affinità astrale</div>
   </a>
   <a class="dash-card c-blue" href="./magia-bianca.html" data-cat="magia_bianca">
-    <div class="dash-img-wrap"><img src="./images/icone/home/magia-bianca.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🤍</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/magia-bianca.webp?v=406" width="540" height="960" alt="Magia bianca rituali di protezione" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🤍</div>'"></div>
+    <div class="dash-label">Magia Bianca</div>
+    <div class="dash-sub" style="color:#7eb8f7">Protezione &amp; luce</div>
   </a>
   <a class="dash-card c-red" href="./magia-rossa.html" data-cat="magia_rossa">
-    <div class="dash-img-wrap"><img src="./images/icone/home/magia-rossa.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>❤️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e74c3c"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/magia-rossa.webp?v=406" width="540" height="960" alt="Magia rossa rituali d amore" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>❤️</div>'"></div>
+    <div class="dash-label">Magia Rossa</div>
+    <div class="dash-sub" style="color:#e74c3c">Passione &amp; desiderio</div>
   </a>
   <a class="dash-card c-purple" href="./magia-nera.html" data-cat="magia_nera">
-    <div class="dash-img-wrap"><img src="./images/icone/home/magia-nera.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🖤</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/magia-nera.webp?v=406" width="540" height="960" alt="Magia nera rituali oscuri" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🖤</div>'"></div>
+    <div class="dash-label">Magia Nera</div>
+    <div class="dash-sub" style="color:#b88fe0">Rituali dell\&#x27;ombra</div>
   </a>
   <a class="dash-card c-teal" href="./malocchio.html" data-cat="malocchio">
-    <div class="dash-img-wrap"><img src="./images/icone/home/malocchio.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🧿</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/malocchio.webp?v=406" width="540" height="960" alt="Malocchio rimedi protezione" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🧿</div>'"></div>
+    <div class="dash-label">Malocchio</div>
+    <div class="dash-sub" style="color:#5ecec4">Rimedi &amp; protezioni</div>
   </a>
   <a class="dash-card c-purple" href="./sigilli-salomone.html" data-cat="sigilli_salomone">
-    <div class="dash-img-wrap"><img src="./images/icone/home/sigilli.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⭐</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/sigilli.webp?v=406" width="540" height="960" alt="Sigilli di Salomone" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⭐</div>'"></div>
+    <div class="dash-label">Sigilli di Salomone</div>
+    <div class="dash-sub" style="color:#b88fe0">Magia cerimoniale</div>
   </a>
   <a class="dash-card c-orange" href="./60-magie.html" data-cat="60_magie">
-    <div class="dash-img-wrap"><img src="./images/icone/home/60magie.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/60magie.webp?v=406" width="540" height="960" alt="60 Magie tradizione esoterica" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
+    <div class="dash-label">60 Magie</div>
+    <div class="dash-sub" style="color:#f0a060">Tradizione esoterica</div>
   </a>
 </div>
 
@@ -1311,34 +1325,34 @@ body {
 <div class="dash-title" id="sec-trad">🌿 Tradizioni Esoteriche</div>
 <div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-teal" href="./stregoneria-wicca.html" data-cat="stregoneria_wicca">
-    <div class="dash-img-wrap"><img src="./images/icone/home/stregoneria.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌙</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/stregoneria.webp?v=406" width="540" height="960" alt="Stregoneria Wicca sabbat" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌙</div>'"></div>
+    <div class="dash-label">Stregoneria &amp; Wicca</div>
+    <div class="dash-sub" style="color:#5ecec4">Sabbat &amp; incantesimi</div>
   </a>
   <a class="dash-card c-orange" href="./alchimia.html" data-cat="alchimia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/alchimia.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⚗️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/alchimia.webp?v=406" width="540" height="960" alt="Alchimia trasmutazione" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>⚗️</div>'"></div>
+    <div class="dash-label">Alchimia</div>
+    <div class="dash-sub" style="color:#f0a060">Trasmutazione</div>
   </a>
   <a class="dash-card c-blue" href="./cabala.html" data-cat="cabala">
-    <div class="dash-img-wrap"><img src="./images/icone/home/cabala.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌳</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/cabala.webp?v=406" width="540" height="960" alt="Cabala ebraica albero della vita" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌳</div>'"></div>
+    <div class="dash-label">Cabala</div>
+    <div class="dash-sub" style="color:#7eb8f7">Albero della vita</div>
   </a>
   <a class="dash-card c-gold" href="./ermetismo.html" data-cat="ermetismo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/ermetismo.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔯</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/ermetismo.webp?v=406" width="540" height="960" alt="Ermetismo principi ermetici" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🔯</div>'"></div>
+    <div class="dash-label">Ermetismo</div>
+    <div class="dash-sub" style="color:#d4af37">Principi ermetici</div>
   </a>
   <a class="dash-card c-purple" href="./negromanzia.html" data-cat="negromanzia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/negromanzia.webp" width="540" height="960" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💀</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/negromanzia.webp?v=406" width="540" height="960" alt="Negromanzia spiriti" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💀</div>'"></div>
+    <div class="dash-label">Negromanzia</div>
+    <div class="dash-sub" style="color:#b88fe0">Spiriti &amp; anime</div>
   </a>
   <a class="dash-card c-purple" href="./bibliomanzia-tasseomanzia.html" data-cat="bibliomanzia_tasseomanzia_2">
-    <div class="dash-img-wrap"><img src="./images/icone/home/bibliomanzia.webp" width="540" height="960" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/bibliomanzia.webp?v=406" width="540" height="960" alt="Bibliomanzia tasseomanzia" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Bibliomanzia</div>
+    <div class="dash-sub" style="color:#b88fe0">Figure dell\&#x27;ombra</div>
   </a>
 </div>
 
@@ -1346,36 +1360,36 @@ body {
      SEZIONE 10 — TRADIZIONI DEL MONDO (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-mondo">🌍 Tradizioni & Spiritualità del Mondo</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-orange" href="./tradizioni-spirituali.html#sciamanesimo" data-cat="tradizioni_spirituali_sciamanesimo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/sciamanesimo.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🪶</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/sciamanesimo.webp?v=406" width="540" height="960" alt="Sciamanesimo pratiche sciamaniche" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🪶</div>'"></div>
+    <div class="dash-label">Sciamanesimo</div>
+    <div class="dash-sub" style="color:#f0a060">Spiriti guida &amp; trance</div>
   </a>
   <a class="dash-card c-pink" href="./tradizioni-spirituali.html#buddismo-esoterico" data-cat="tradizioni_spirituali_buddismo_esoterico">
-    <div class="dash-img-wrap"><img src="./images/icone/home/buddismo-esoterico.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☸️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#e893c4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/buddismo-esoterico.webp?v=406" width="540" height="960" alt="Buddismo esoterico Vajrayana" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☸️</div>'"></div>
+    <div class="dash-label">Buddismo Esoterico</div>
+    <div class="dash-sub" style="color:#e893c4">Tantra &amp; mandala</div>
   </a>
   <a class="dash-card c-blue" href="./tradizioni-spirituali.html#sufismo" data-cat="tradizioni_spirituali_sufismo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/sufismo.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☪️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/sufismo.webp?v=406" width="540" height="960" alt="Sufismo mistica islamica" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>☪️</div>'"></div>
+    <div class="dash-label">Sufismo</div>
+    <div class="dash-sub" style="color:#7eb8f7">Mistica islamica</div>
   </a>
   <a class="dash-card c-green" href="./tradizioni-spirituali.html#druidismo" data-cat="tradizioni_spirituali_druidismo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/druidismo.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌳</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#6fcf97"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/druidismo.webp?v=406" width="540" height="960" alt="Druidismo tradizione celtica" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌳</div>'"></div>
+    <div class="dash-label">Druidismo</div>
+    <div class="dash-sub" style="color:#6fcf97">Tradizione celtica</div>
   </a>
   <a class="dash-card c-purple" href="./tradizioni-spirituali.html#voodoo" data-cat="tradizioni_spirituali_voodoo">
-    <div class="dash-img-wrap"><img src="./images/icone/home/voodoo-hoodoo.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🕯️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/voodoo-hoodoo.webp?v=406" width="540" height="960" alt="Voodoo Hoodoo" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🕯️</div>'"></div>
+    <div class="dash-label">Voodoo &amp; Hoodoo</div>
+    <div class="dash-sub" style="color:#b88fe0">Tradizione afrocaraibica</div>
   </a>
   <a class="dash-card c-gold" href="./tradizioni-spirituali.html#rosacroce" data-cat="tradizioni_spirituali_rosacroce">
-    <div class="dash-img-wrap"><img src="./images/icone/home/rosacroce.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌹</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/rosacroce.webp?v=406" width="540" height="960" alt="Rosacroce ordine esoterico" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌹</div>'"></div>
+    <div class="dash-label">Rosacroce</div>
+    <div class="dash-sub" style="color:#d4af37">Ordine esoterico</div>
   </a>
 </div>
 
@@ -1386,26 +1400,26 @@ body {
      SEZIONE 11 — ANIMA, ENERGIA & STRUMENTI (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-anima">🌌 Anima, Energia & Strumenti</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-purple" href="./viaggio-astrale.html" data-cat="viaggio_astrale">
-    <div class="dash-img-wrap"><img src="./images/icone/home/viaggio-astrale.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/viaggio-astrale.webp?v=406" width="540" height="960" alt="Viaggio astrale proiezione fuori corpo" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Proiezione Astrale</div>
+    <div class="dash-sub" style="color:#b88fe0">Viaggio fuori corpo</div>
   </a>
   <a class="dash-card c-orange" href="./mente-energia.html" data-cat="mente_energia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/energia.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#f0a060"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/energia.webp?v=406" width="540" height="960" alt="Energia chakra reiki" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Energia</div>
+    <div class="dash-sub" style="color:#f0a060">Chakra &amp; cristalli</div>
   </a>
   <a class="dash-card c-teal" href="./pietre-magiche.html" data-cat="pietre_magiche">
-    <div class="dash-img-wrap"><img src="./images/pietre/pietre-magiche-home.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💎</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/pietre/pietre-magiche-home.webp?v=406" width="540" height="960" alt="Pietre magiche cristalli curativi" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💎</div>'"></div>
+    <div class="dash-label">Pietre Magiche</div>
+    <div class="dash-sub" style="color:#5ecec4">Cristalli &amp; usi</div>
   </a>
   <a class="dash-card c-gold" href="./strumenti.html" data-cat="strumenti">
-    <div class="dash-img-wrap"><img src="./images/icone/home/strumenti.webp" width="300" height="300" alt="" loading="lazy" decoding="async"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/strumenti.webp?v=406" width="540" height="960" alt="Strumenti esoterici pendolo grimorio" loading="lazy" decoding="async"></div>
+    <div class="dash-label">Strumenti</div>
+    <div class="dash-sub" style="color:#d4af37">Pendolo &amp; grimorio</div>
   </a>
 </div>
 
@@ -1413,26 +1427,26 @@ body {
      SEZIONE 12 — MENTE & ENERGIA (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-mente">🧠 Mente & Energia</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-purple" href="./mente-energia.html#meditazione" data-cat="mente_energia_meditazione">
-    <div class="dash-img-wrap"><img src="./images/icone/home/meditazione.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🧘</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/meditazione.webp?v=406" width="540" height="960" alt="Meditazione guidata online" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🧘</div>'"></div>
+    <div class="dash-label">Meditazione</div>
+    <div class="dash-sub" style="color:#b88fe0">Percorsi guidati</div>
   </a>
   <a class="dash-card c-teal" href="./mente-energia.html#pranayama" data-cat="mente_energia_pranayama">
-    <div class="dash-img-wrap"><img src="./images/icone/home/pranayama.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌬️</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#5ecec4"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/pranayama.webp?v=406" width="540" height="960" alt="Pranayama respirazione" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌬️</div>'"></div>
+    <div class="dash-label">Pranayama</div>
+    <div class="dash-sub" style="color:#5ecec4">Breathwork guidato</div>
   </a>
   <a class="dash-card c-blue" href="./mente-energia.html#ipnosi" data-cat="mente_energia_ipnosi">
-    <div class="dash-img-wrap"><img src="./images/icone/home/ipnosi.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌀</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#7eb8f7"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/ipnosi.webp?v=406" width="540" height="960" alt="Ipnosi guidata vite passate" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🌀</div>'"></div>
+    <div class="dash-label">Ipnosi</div>
+    <div class="dash-sub" style="color:#7eb8f7">Vite passate</div>
   </a>
   <a class="dash-card c-gold" href="./mente-energia.html#eft" data-cat="mente_energia_eft">
-    <div class="dash-img-wrap"><img src="./images/icone/home/eft-tapping.webp" width="300" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🤲</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/eft-tapping.webp?v=406" width="540" height="960" alt="EFT Tapping" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>🤲</div>'"></div>
+    <div class="dash-label">EFT Tapping</div>
+    <div class="dash-sub" style="color:#d4af37">Libera i blocchi</div>
   </a>
 </div>
 
@@ -1440,16 +1454,16 @@ body {
      SEZIONE 13 — ENCICLOPEDIA (gated)
 ════════════════════════════════ -->
 <div class="dash-title" id="sec-enc">📚 Enciclopedia & Conoscenza</div>
-<div class="dash-grid gated-section">
+<div class="dash-grid gated-section nf-poster">
   <a class="dash-card c-gold span2" href="./enciclopedia.html" data-cat="enciclopedia">
-    <div class="dash-img-wrap"><img src="./images/icone/home/icona_enciclopedia.webp" width="600" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#d4af37"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/icona_enciclopedia.webp?v=406" width="600" height="300" alt="Enciclopedia esoterica MYSTICA" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>📖</div>'"></div>
+    <div class="dash-label">Enciclopedia Esoterica</div>
+    <div class="dash-sub" style="color:#d4af37">Glossario completo · articoli · tradizioni del mondo</div>
   </a>
   <a class="dash-card c-purple span2" href="./community.html" data-cat="community">
-    <div class="dash-img-wrap"><img src="./images/icone/home/community-commenti.webp" width="600" height="300" alt="" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💬</div>'"></div>
-    <div class="dash-label"></div>
-    <div class="dash-sub" style="color:#b88fe0"></div>
+    <div class="dash-img-wrap"><img src="./images/icone/home/community-commenti.webp?v=406" width="600" height="300" alt="Community commenti esperienze mistiche" loading="lazy" decoding="async" onerror="this.parentNode.innerHTML='<div style=font-size:42px;padding:18px>💬</div>'"></div>
+    <div class="dash-label">Community &amp; Commenti</div>
+    <div class="dash-sub" style="color:#b88fe0">Condividi le tue esperienze mistiche</div>
   </a>
 </div>
 
@@ -1460,7 +1474,7 @@ body {
 <!-- ══ SEZIONE EDITORIALE ══ -->
 <article class="article-section editorial-section">
   <h2 id="art-title">MYSTICA — Il Portale Esoterico Italiano</h2>
-  <img src="./images/mystica-orizzontale.webp"
+  <img src="./images/mystica-orizzontale.webp?v=406"
        id="art-hero" alt="MYSTICA Oracoli — portale esoterico italiano" loading="lazy" class="art-hero"
        width="480" height="200" onerror="this.style.display='none'">
   <h3 id="art-h2">Le Origini dell'Esoterismo: dalla Mesopotamia all'Era Digitale</h3>
@@ -1612,11 +1626,11 @@ const LANG = {
     heroDesc: "Consulta l'Arcano che ti guida oggi: interpretazioni autentiche, stesa a tre carte e archivio delle tue letture personali.",
     heroBtnInfo: 'ℹ️ Maggiori Info', heroBtnStart: '▶ Inizia Ora',
     heroSlides: [
-      { title: 'Tarocchi', meta: 'Divinazione · 78 Carte · Gratis', desc: "Consulta l'Arcano che ti guida oggi: interpretazioni autentiche, stesa a tre carte e archivio delle tue letture personali.", img: './images/icone/home/hero-tarocchi.webp', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
-      { title: 'Oroscopo', meta: 'Astrologia · 12 Segni · Gratis', desc: 'Il tuo oroscopo del giorno, della settimana e del mese: previsioni dettagliate segno per segno.', img: './images/icone/home/hero-oroscopo.webp', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
+      { title: 'Tarocchi', meta: 'Divinazione · 78 Carte · Gratis', desc: "Consulta l'Arcano che ti guida oggi: interpretazioni autentiche, stesa a tre carte e archivio delle tue letture personali.", img: './images/icone/home/hero-tarocchi.webp?v=406', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
+      { title: 'Oroscopo', meta: 'Astrologia · 12 Segni · Gratis', desc: 'Il tuo oroscopo del giorno, della settimana e del mese: previsioni dettagliate segno per segno.', img: './images/icone/home/hero-oroscopo.webp?v=406', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
       { title: 'I Ching', meta: 'Oracolo Cinese · 64 Esagrammi', desc: "Consulta il Libro dei Mutamenti: la millenaria saggezza cinese per interpretare il presente e orientare le tue scelte.", img: './images/icone/home/hero-iching.webp', link: './iching.html', infoLink: './guida-i-ching.html' },
-      { title: 'Rune', meta: 'Elder Futhark · 24 Rune', desc: "Lascia che le rune norrene, autentiche e documentate, ti guidino con la saggezza degli antichi popoli scandinavi.", img: './images/icone/home/hero-rune.webp', link: './rune.html', infoLink: './significato-rune.html' },
-      { title: 'Numerologia', meta: 'Oracoli Numerici · Gratis', desc: 'Scopri il tuo Numero del Destino e il significato nascosto dietro le cifre che accompagnano la tua vita.', img: './images/icone/home/hero-numerologia.webp', link: './numerologia.html', infoLink: './numerologia.html' },
+      { title: 'Rune', meta: 'Elder Futhark · 24 Rune', desc: "Lascia che le rune norrene, autentiche e documentate, ti guidino con la saggezza degli antichi popoli scandinavi.", img: './images/icone/home/hero-rune.webp?v=406', link: './rune.html', infoLink: './significato-rune.html' },
+      { title: 'Numerologia', meta: 'Oracoli Numerici · Gratis', desc: 'Scopri il tuo Numero del Destino e il significato nascosto dietro le cifre che accompagnano la tua vita.', img: './images/icone/home/hero-numerologia.webp?v=406', link: './numerologia.html', infoLink: './numerologia.html' },
     ],
     regTitle: 'Benvenuto su MYSTICA', regSub: "Il tuo portale esoterico personale: crea un profilo per salvare letture, preferiti e ricevere il tuo oroscopo ogni giorno.",
     regEmailPh: 'La tua email', regBtnSignup: 'Registrati Gratis', regBtnLogin: 'Ho già un account', regBtnGuest: 'Continua come Ospite', regNote: 'Gratuito · Nessuna carta richiesta',
@@ -1772,11 +1786,11 @@ const LANG = {
     heroDesc: "Consult the Arcana guiding you today: authentic interpretations, three-card spread and your personal reading archive.",
     heroBtnInfo: 'ℹ️ More Info', heroBtnStart: '▶ Start Now',
     heroSlides: [
-      { title: 'Tarot', meta: 'Divination · 78 Cards · Free', desc: "Consult the Arcana guiding you today: authentic interpretations, three-card spread and your personal reading archive.", img: './images/icone/home/hero-tarocchi.webp', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
-      { title: 'Horoscope', meta: 'Astrology · 12 Signs · Free', desc: 'Your daily, weekly and monthly horoscope: detailed predictions sign by sign.', img: './images/icone/home/hero-oroscopo.webp', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
+      { title: 'Tarot', meta: 'Divination · 78 Cards · Free', desc: "Consult the Arcana guiding you today: authentic interpretations, three-card spread and your personal reading archive.", img: './images/icone/home/hero-tarocchi.webp?v=406', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
+      { title: 'Horoscope', meta: 'Astrology · 12 Signs · Free', desc: 'Your daily, weekly and monthly horoscope: detailed predictions sign by sign.', img: './images/icone/home/hero-oroscopo.webp?v=406', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
       { title: 'I Ching', meta: 'Chinese Oracle · 64 Hexagrams', desc: 'Consult the Book of Changes: ancient Chinese wisdom to interpret the present and guide your choices.', img: './images/icone/home/hero-iching.webp', link: './iching.html', infoLink: './guida-i-ching.html' },
-      { title: 'Runes', meta: 'Elder Futhark · 24 Runes', desc: 'Let the authentic, documented Norse runes guide you with the wisdom of ancient Scandinavian peoples.', img: './images/icone/home/hero-rune.webp', link: './rune.html', infoLink: './significato-rune.html' },
-      { title: 'Numerology', meta: 'Numeric Oracles · Free', desc: 'Discover your Destiny Number and the hidden meaning behind the numbers that accompany your life.', img: './images/icone/home/hero-numerologia.webp', link: './numerologia.html', infoLink: './numerologia.html' },
+      { title: 'Runes', meta: 'Elder Futhark · 24 Runes', desc: 'Let the authentic, documented Norse runes guide you with the wisdom of ancient Scandinavian peoples.', img: './images/icone/home/hero-rune.webp?v=406', link: './rune.html', infoLink: './significato-rune.html' },
+      { title: 'Numerology', meta: 'Numeric Oracles · Free', desc: 'Discover your Destiny Number and the hidden meaning behind the numbers that accompany your life.', img: './images/icone/home/hero-numerologia.webp?v=406', link: './numerologia.html', infoLink: './numerologia.html' },
     ],
     regTitle: 'Welcome to MYSTICA', regSub: 'Your personal esoteric portal: create a profile to save readings, favorites and get your daily horoscope.',
     regEmailPh: 'Your email', regBtnSignup: 'Sign Up Free', regBtnLogin: 'I already have an account', regBtnGuest: 'Continue as Guest', regNote: 'Free · No card required',
@@ -1932,11 +1946,11 @@ const LANG = {
     heroDesc: 'Consulta el Arcano que te guía hoy: interpretaciones auténticas, tirada de tres cartas y archivo de tus lecturas personales.',
     heroBtnInfo: 'ℹ️ Más Información', heroBtnStart: '▶ Empezar Ahora',
     heroSlides: [
-      { title: 'Tarot', meta: 'Adivinación · 78 Cartas · Gratis', desc: 'Consulta el Arcano que te guía hoy: interpretaciones auténticas, tirada de tres cartas y archivo de tus lecturas personales.', img: './images/icone/home/hero-tarocchi.webp', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
-      { title: 'Horóscopo', meta: 'Astrología · 12 Signos · Gratis', desc: 'Tu horóscopo diario, semanal y mensual: predicciones detalladas signo por signo.', img: './images/icone/home/hero-oroscopo.webp', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
+      { title: 'Tarot', meta: 'Adivinación · 78 Cartas · Gratis', desc: 'Consulta el Arcano que te guía hoy: interpretaciones auténticas, tirada de tres cartas y archivo de tus lecturas personales.', img: './images/icone/home/hero-tarocchi.webp?v=406', link: './tarocchi.html', infoLink: './guida-tarocchi.html' },
+      { title: 'Horóscopo', meta: 'Astrología · 12 Signos · Gratis', desc: 'Tu horóscopo diario, semanal y mensual: predicciones detalladas signo por signo.', img: './images/icone/home/hero-oroscopo.webp?v=406', link: './oroscopo.html', infoLink: './oroscopo-segni.html' },
       { title: 'I Ching', meta: 'Oráculo Chino · 64 Hexagramas', desc: 'Consulta el Libro de los Cambios: la sabiduría milenaria china para interpretar el presente y guiar tus decisiones.', img: './images/icone/home/hero-iching.webp', link: './iching.html', infoLink: './guida-i-ching.html' },
-      { title: 'Runas', meta: 'Elder Futhark · 24 Runas', desc: 'Deja que las runas nórdicas, auténticas y documentadas, te guíen con la sabiduría de los antiguos pueblos escandinavos.', img: './images/icone/home/hero-rune.webp', link: './rune.html', infoLink: './significato-rune.html' },
-      { title: 'Numerología', meta: 'Oráculos Numéricos · Gratis', desc: 'Descubre tu Número del Destino y el significado oculto detrás de las cifras que acompañan tu vida.', img: './images/icone/home/hero-numerologia.webp', link: './numerologia.html', infoLink: './numerologia.html' },
+      { title: 'Runas', meta: 'Elder Futhark · 24 Runas', desc: 'Deja que las runas nórdicas, auténticas y documentadas, te guíen con la sabiduría de los antiguos pueblos escandinavos.', img: './images/icone/home/hero-rune.webp?v=406', link: './rune.html', infoLink: './significato-rune.html' },
+      { title: 'Numerología', meta: 'Oráculos Numéricos · Gratis', desc: 'Descubre tu Número del Destino y el significado oculto detrás de las cifras que acompañan tu vida.', img: './images/icone/home/hero-numerologia.webp?v=406', link: './numerologia.html', infoLink: './numerologia.html' },
     ],
     regTitle: 'Bienvenido a MYSTICA', regSub: 'Tu portal esotérico personal: crea un perfil para guardar lecturas, favoritos y recibir tu horóscopo diario.',
     regEmailPh: 'Tu email', regBtnSignup: 'Regístrate Gratis', regBtnLogin: 'Ya tengo una cuenta', regBtnGuest: 'Continuar como Invitado', regNote: 'Gratis · Sin tarjeta requerida',
@@ -2236,7 +2250,7 @@ function closePremiumModal() {
   document.getElementById('premiumModal').classList.remove('show');
   document.getElementById('premiumModal').setAttribute('aria-hidden','true');
 }
-document.getElementById('premiumModal').addEventListener('click', e => { if (e.target.classList.contains('modal-overlay')) closePremiumModal(); });
+document.getElementById('premiumModal')?.addEventListener('click', e => { if (e.target.classList.contains('modal-overlay')) closePremiumModal(); });
 
 const FREE_PAGES = [
   'profilo-mistico.html','archivio.html','oroscopo.html',

@@ -37,7 +37,7 @@ signalGooglefcPresent();
 <meta property="og:description" content="La tua mappa cosmica completa: segno zodiacale, animale cinese, numero del destino e oggetti fortunati.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mysticaoracoli.it/profilo-mistico.html">
-<meta property="og:image" content="https://mysticaoracoli.it/images/icone/home/profilo-mistico.webp">
+<meta property="og:image" content="https://mysticaoracoli.it/images/icone/home/profilo-mistico.webp?v=406">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="it_IT">
@@ -48,7 +48,7 @@ signalGooglefcPresent();
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Profilo Mistico Personale | MYSTICA Oracoli">
 <meta name="twitter:description" content="La tua mappa cosmica completa: segno zodiacale, animale cinese, numero del destino e oggetti fortunati.">
-<meta name="twitter:image" content="https://mysticaoracoli.it/images/icone/home/profilo-mistico.webp">
+<meta name="twitter:image" content="https://mysticaoracoli.it/images/icone/home/profilo-mistico.webp?v=406">
 
 <script type="application/ld+json">
 {
@@ -356,9 +356,113 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
 .btn-premium-skip{background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;padding:6px}
 
 @media (max-width:360px){.hero-meta{gap:10px}.share-btn{min-width:80px}}
+
+/* ═══ REDESIGN 2026-12-23 — locandina cinematografica nero/blu-violetto/oro ═══ */
+.profile-output{--poster-ink:#f5ecd7;--poster-gold:#e8c476;--poster-gold2:#b98a3e;--poster-line:rgba(232,196,118,.45);color:var(--poster-ink)}
+.profile-output>*{animation:posterIn .7s cubic-bezier(.2,.7,.2,1) both}
+.profile-output>*:nth-child(2){animation-delay:.08s}.profile-output>*:nth-child(3){animation-delay:.16s}
+.profile-output>*:nth-child(4){animation-delay:.24s}.profile-output>*:nth-child(5){animation-delay:.32s}
+.profile-output>*:nth-child(6){animation-delay:.4s}.profile-output>*:nth-child(7){animation-delay:.48s}
+@keyframes posterIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.profile-output>*{animation:none}}
+
+/* Poster base condiviso */
+.hero-card,.profile-output .section-card,.cosmic-msg{position:relative;overflow:hidden;border:1px solid var(--poster-line);border-radius:10px;
+  background:linear-gradient(165deg,#171233 0%,#0a0a1c 46%,#050510 100%);color:var(--poster-ink);
+  box-shadow:0 24px 60px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.08)}
+html.theme-day .hero-card,html.theme-day .profile-output .section-card{background:linear-gradient(165deg,#1d1740 0%,#0d0d24 46%,#070714 100%);color:var(--poster-ink)}
+.poster-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.5;filter:saturate(1.15) contrast(1.08)}
+.hero-card>*:not(.poster-bg),.destiny-card>*:not(.poster-bg){position:relative;z-index:2}
+.profile-output .section-card{padding:26px 22px;margin-bottom:18px}
+.profile-output .section-card h3{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--poster-gold);margin-bottom:20px}
+.profile-output .section-card h3::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--poster-line),transparent)}
+
+/* HERO — locandina del segno */
+.hero-card{padding:52px 24px 40px;margin-bottom:18px;text-align:center}
+.hero-card::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,5,20,.55) 0%,rgba(10,8,36,.25) 38%,rgba(4,4,14,.94) 100%),radial-gradient(ellipse 70% 45% at 50% 32%,rgba(99,72,220,.35),transparent 70%)}
+.hero-sign-emoji{font-family:'Cinzel',serif;font-size:clamp(110px,26vw,168px);line-height:1.05;font-weight:700;margin:0;
+  background:linear-gradient(180deg,#fff3cf 0%,#e8c476 45%,#9a6f2a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 34px rgba(232,196,118,.55)) drop-shadow(0 10px 26px rgba(0,0,0,.8))}
+.hero-name{font-size:15px;letter-spacing:.42em;text-transform:uppercase;color:var(--poster-gold);margin:14px 0 6px;font-weight:600}
+.hero-sign{font-family:'Cinzel',serif;font-size:clamp(38px,9vw,56px);letter-spacing:.14em;text-transform:uppercase;color:#fff;line-height:1.1;text-shadow:0 4px 30px rgba(0,0,0,.9)}
+.hero-dates{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--poster-gold);margin:10px 0 20px}
+.hero-meta{gap:8px}
+.hero-meta span{background:rgba(4,4,16,.72);border:1px solid var(--poster-line);border-radius:999px;padding:7px 14px;font-size:13px;letter-spacing:.06em;color:var(--poster-ink);backdrop-filter:blur(4px)}
+.keywords-row{margin-top:14px}
+.kw{background:transparent;border:1px solid rgba(232,196,118,.35);color:#d9c9a3;letter-spacing:.14em;text-transform:uppercase;font-size:10px;padding:6px 12px}
+
+/* Messaggio cosmico — cartello cinematografico */
+.cosmic-msg{padding:34px 28px 26px;margin-bottom:18px;background:linear-gradient(120deg,#120e33,#050514 70%)}
+.cosmic-msg::before{content:'✦';display:block;font-size:22px;color:var(--poster-gold);margin-bottom:12px;text-shadow:0 0 18px rgba(232,196,118,.8)}
+.cosmic-msg .msg-text{font-size:19px;line-height:1.65;color:#fff}
+.cosmic-msg .msg-src{letter-spacing:.32em;text-transform:uppercase;font-size:10px;color:var(--poster-gold);margin-top:16px}
+
+/* Numero del destino — cifra-locandina */
+.destiny-card .poster-bg{opacity:.34;object-position:center 25%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 55%);mask-image:linear-gradient(90deg,transparent,#000 55%)}
+.destiny-card::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,5,18,.92) 30%,rgba(5,5,18,.25))}
+.destiny-display{gap:26px}
+.destiny-num{font-family:'Cinzel',serif;font-size:clamp(110px,24vw,164px);font-weight:700;min-width:0;line-height:.95;
+  background:linear-gradient(180deg,#fff3cf,#e8c476 48%,#9a6f2a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 30px rgba(232,196,118,.5))}
+.destiny-info h4{font-family:'Cinzel',serif;font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:10px}
+.destiny-info p{font-size:15.5px;line-height:1.7;color:#e9e2d2}
+@media(max-width:520px){.destiny-display{flex-direction:column;text-align:center;gap:8px}}
+
+/* Animale cinese — poster grande a tutta larghezza */
+.cinese-poster{position:relative;margin:0 -22px 20px;aspect-ratio:4/5;max-height:600px;width:calc(100% + 44px);overflow:hidden;background:radial-gradient(ellipse 80% 60% at 50% 35%,#2a1e5e,#070714 75%)}
+@media(min-width:681px){.cinese-poster{aspect-ratio:16/11}}
+.cinese-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}
+.cinese-poster::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,4,16,.18) 45%,rgba(4,4,14,.96) 100%)}
+.cinese-emoji{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font-size:150px;filter:drop-shadow(0 0 40px rgba(232,196,118,.6))}
+.cinese-poster.no-img .cinese-emoji{display:flex}
+.cinese-poster.no-img img{display:none}
+.cinese-caption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 24px;text-align:left}
+.cinese-caption h4{font-family:'Cinzel',serif;font-size:clamp(34px,8vw,50px);letter-spacing:.12em;text-transform:uppercase;color:#fff;line-height:1.05;text-shadow:0 4px 28px rgba(0,0,0,.95)}
+.cinese-caption .anni{font-size:12px;letter-spacing:.22em;color:var(--poster-gold);margin-top:8px}
+.cinese-desc{font-size:16px;line-height:1.75;color:#e9e2d2}
+.profile-output .divider{background:linear-gradient(90deg,transparent,var(--poster-line),transparent);margin:20px 0}
+.cinese-fact{font-size:14.5px;color:#cbbd97;margin-top:8px;letter-spacing:.03em}
+.cinese-fact span:last-child{color:#fff}
+
+/* Pietre & oggetti — griglia di mini-locandine */
+.poster-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:430px){.poster-grid{grid-template-columns:1fr}}
+.poster-mini{position:relative;overflow:hidden;border:1px solid rgba(232,196,118,.35);border-radius:8px;padding:22px 18px 18px;min-height:168px;
+  display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.poster-mini:nth-child(1){background:linear-gradient(160deg,#241657,#08081c 72%)}
+.poster-mini:nth-child(2){background:linear-gradient(160deg,#0d2a4a,#060818 72%)}
+.poster-mini:nth-child(3){background:linear-gradient(160deg,#33104d,#090716 72%)}
+.poster-mini:nth-child(4){background:linear-gradient(160deg,#123a3a,#060a18 72%)}
+.poster-mini-icon{font-size:46px;line-height:1;margin-bottom:auto;padding-bottom:26px;filter:drop-shadow(0 0 18px rgba(232,196,118,.55))}
+.poster-mini-title{font-family:'Cinzel',serif;font-size:16.5px;letter-spacing:.05em;color:#fff;line-height:1.35}
+.poster-mini-text{font-size:13.5px;line-height:1.55;color:#d8cdb2;margin-top:6px}
+
+/* Compatibili — tre locandine verticali */
+.compat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:520px){.compat-grid{gap:8px}}
+.compat-poster{position:relative;overflow:hidden;border:1px solid rgba(232,196,118,.4);border-radius:8px;aspect-ratio:3/4.4;padding:18px 10px 14px;
+  display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.compat-poster:nth-child(1){background:linear-gradient(170deg,#2a1a66,#07071a 74%)}
+.compat-poster:nth-child(2){background:linear-gradient(170deg,#0e2c52,#060818 74%)}
+.compat-poster:nth-child(3){background:linear-gradient(170deg,#3a1254,#080716 74%)}
+.compat-glyph{font-family:'Cinzel',serif;font-size:clamp(44px,11vw,68px);line-height:1.1;font-weight:700;
+  background:linear-gradient(180deg,#fff3cf,#e8c476 50%,#9a6f2a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 0 20px rgba(232,196,118,.5))}
+.compat-name{font-family:'Cinzel',serif;font-size:clamp(13px,3.6vw,18px);letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-top:8px}
+.compat-meta{font-size:11px;letter-spacing:.08em;color:#cbbd97;margin-top:5px}
+.compat-score{margin-top:auto;font-family:'Cinzel',serif;font-size:clamp(24px,6vw,34px);font-weight:700;color:var(--poster-gold)}
+.compat-bar{width:100%;height:3px;background:rgba(255,255,255,.14);border-radius:2px;margin-top:8px;overflow:hidden}
+.compat-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--poster-gold2),#ffe9b0)}
+.compat-link{text-align:center;margin-top:16px;font-size:13px}
+.compat-link a{color:var(--poster-gold);text-decoration:none;letter-spacing:.06em}
+
+/* Pulsanti finali */
+.profile-output .btn-reset{background:transparent;border:1px solid rgba(232,196,118,.4);color:#d9c9a3;border-radius:8px;letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding:14px}
+.profile-output .btn-premium-cta{background:linear-gradient(120deg,#1c1445,#0a0a20);border:1px solid var(--poster-line);color:var(--poster-gold);border-radius:8px;letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding:15px}
 </style>
+<meta name="google-adsense-account" content="ca-pub-0522720046244970">
 </head>
-<body>
+<body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span></div>
 
 <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
 <div class="cosmos" aria-hidden="true"></div>
@@ -420,6 +524,7 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
 
     <!-- HERO -->
     <div class="hero-card" id="heroCard">
+      <img class="poster-bg" src="images/icone/home/profilo-mistico.webp?v=406" alt="Profilo Mistico — MYSTICA" aria-hidden="true" loading="lazy" onerror="this.remove()">
       <span class="hero-sign-emoji" id="heroEmoji">♈</span>
       <div class="hero-name" id="heroName">—</div>
       <div class="hero-sign" id="heroSign">—</div>
@@ -435,7 +540,8 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
     </div>
 
     <!-- NUMERO DESTINO -->
-    <div class="section-card">
+    <div class="section-card destiny-card">
+      <img class="poster-bg" src="images/icone/home/numerologia.webp?v=406" alt="Numerologia — MYSTICA" aria-hidden="true" loading="lazy" onerror="this.remove()">
       <h3 id="destinySectionTitle">🔢 Numero del Destino</h3>
       <div class="destiny-display">
         <div class="destiny-num" id="destNum">—</div>
@@ -449,17 +555,18 @@ html.theme-day .faq-section{background:var(--card);border-color:var(--border)}
     <!-- ANIMALE CINESE -->
     <div class="section-card" id="cineseCard">
       <h3 id="cineseSectionTitle">🐉 Animale dello Zodiaco Cinese</h3>
-      <div class="cinese-display">
+      <figure class="cinese-poster" id="cinesePoster">
+        <img id="cineseImg" src="images/icone/cinese/topo.webp" alt="Topo — MYSTICA" loading="lazy">
         <div class="cinese-emoji" id="cineseEmoji">🐭</div>
-        <div class="cinese-info">
+        <figcaption class="cinese-caption">
           <h4 id="cineseName">—</h4>
           <div class="anni" id="cineseAnni">—</div>
-          <p id="cineseDesc">—</p>
-        </div>
-      </div>
+        </figcaption>
+      </figure>
+      <p class="cinese-desc" id="cineseDesc">—</p>
       <div class="divider"></div>
-      <div style="font-size:13px;color:var(--muted)"><span id="cineseFortunaLabel">🎨 Colori fortunati:</span> <span id="cineseFortuna" style="color:var(--gold)"></span></div>
-      <div style="font-size:13px;color:var(--muted);margin-top:6px"><span id="cineseOggettoLabel">🔮 Oggetto totemico:</span> <span id="cineseOggetto" style="color:var(--text)"></span></div>
+      <div class="cinese-fact"><span id="cineseFortunaLabel">🎨 Colori fortunati:</span> <span id="cineseFortuna"></span></div>
+      <div class="cinese-fact"><span id="cineseOggettoLabel">🔮 Oggetto totemico:</span> <span id="cineseOggetto"></span></div>
     </div>
 
     <!-- PIETRE -->
@@ -1540,11 +1647,12 @@ function renderProfileOutput(L){
   const cz=L.zodCinese[cKey];
   const ndInfo=L.numeriDestino[numDest]||L.numeriDestino[9];
 
-  document.getElementById('heroEmoji').textContent=sg.s;
+  document.getElementById('heroEmoji').textContent=sg.e;
   document.getElementById('heroName').textContent=name;
-  document.getElementById('heroSign').textContent=`${sg.e} ${sg.n}`;
+  document.getElementById('heroSign').textContent=sg.n;
   document.getElementById('heroDates').textContent=sg.d;
   document.getElementById('heroMeta').innerHTML=`
+    <span>${sg.s} ${sg.n}</span>
     <span>🪐 ${sg.p}</span>
     <span>🌿 ${sg.el}</span>
     <span>🐉 ${cz.n}</span>
@@ -1559,46 +1667,46 @@ function renderProfileOutput(L){
   document.getElementById('destDesc').textContent=ndInfo.desc;
 
   document.getElementById('cineseEmoji').textContent=cz.e;
+  const _cPoster=document.getElementById('cinesePoster'), _cImg=document.getElementById('cineseImg');
+  _cPoster.classList.remove('no-img');
+  _cImg.onerror=()=>_cPoster.classList.add('no-img');
+  _cImg.alt=cz.n;
+  _cImg.src=`images/icone/cinese/${cKey}.webp`;
   document.getElementById('cineseName').textContent=cz.n;
   document.getElementById('cineseAnni').textContent=`${year} · ${cz.anni}`;
   document.getElementById('cineseDesc').textContent=cz.desc;
   document.getElementById('cineseFortuna').textContent=cz.fortuna;
   document.getElementById('cineseOggetto').textContent=cz.oggetto;
 
-  document.getElementById('pietreList').innerHTML=sg.pietre.map(p=>`
-    <div class="list-item">
-      <div class="list-item-icon">💎</div>
-      <div class="list-item-text">${p}</div>
-    </div>`).join('');
+  document.getElementById('pietreList').innerHTML='<div class="poster-grid">'+sg.pietre.map(p=>{
+    const _i=p.indexOf(' — ');
+    return `<div class="poster-mini"><div class="poster-mini-icon">💎</div>
+      <div class="poster-mini-title">${_i>0?p.slice(0,_i):p}</div>
+      ${_i>0?`<div class="poster-mini-text">${p.slice(_i+3)}</div>`:''}</div>`;}).join('')+'</div>';
 
-  document.getElementById('oggettiList').innerHTML=sg.oggetti.map(o=>`
-    <div class="list-item">
-      <div class="list-item-icon">${o.split(' ')[0]}</div>
-      <div class="list-item-text">${o.slice(o.indexOf(' ')+1)}</div>
-    </div>`).join('');
+  document.getElementById('oggettiList').innerHTML='<div class="poster-grid">'+sg.oggetti.map(o=>{
+    const _t=o.slice(o.indexOf(' ')+1), _i=_t.indexOf(' — ');
+    return `<div class="poster-mini"><div class="poster-mini-icon">${o.split(' ')[0]}</div>
+      <div class="poster-mini-title">${_i>0?_t.slice(0,_i):_t}</div>
+      ${_i>0?`<div class="poster-mini-text">${_t.slice(_i+3)}</div>`:''}</div>`;}).join('')+'</div>';
 
   const row=COMPAT[segnoKey]||{};
   const top3=Object.entries(row).sort(([,a],[,b])=>b-a).slice(0,3);
   document.getElementById('compatTop').innerHTML=`
-    <div style="display:flex;flex-direction:column;gap:10px">
+    <div class="compat-grid">
       ${top3.map(([k,sc])=>{
         const s=L.segni[k];
-        const col=sc>=85?'#4ade80':sc>=70?'#ffd700':'#fb923c';
-        return `<div style="display:flex;align-items:center;gap:12px;padding:10px;background:rgba(255,255,255,0.04);border-radius:12px">
-          <span style="font-size:28px">${s.e}</span>
-          <div style="flex:1">
-            <div style="font-size:14px;color:var(--text);font-weight:600">${s.n}</div>
-            <div style="font-size:11px;color:var(--muted)">${s.p} · ${s.el}</div>
-          </div>
-          <div style="font-size:18px;font-weight:700;color:${col}">${sc}%</div>
+        return `<div class="compat-poster">
+          <div class="compat-glyph">${s.e}</div>
+          <div class="compat-name">${s.s} ${s.n}</div>
+          <div class="compat-meta">${s.p} · ${s.el}</div>
+          <div class="compat-score">${sc}%</div>
+          <div class="compat-bar"><i style="width:${sc}%"></i></div>
         </div>`;
       }).join('')}
     </div>
-    <p style="font-size:12px;color:var(--muted);margin-top:10px;text-align:center">
-      <a href="./compatibilita.html" style="color:var(--gold);text-decoration:none">${L.compatLink}</a>
-    </p>
-  `;
-}
+    <p class="compat-link"><a href="./compatibilita.html">${L.compatLink}</a></p>
+  `;}
 
 function resetProfilo(){
   document.getElementById('formCard').style.display='block';

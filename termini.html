@@ -344,8 +344,9 @@ signalGooglefcPresent();
   ]
 }
 </script>
+<style>html.theme-day{--bg:#f5f2ed;--card:#ede8df;--purple:#6b5b7f;--text:#2a1748;--muted:#6b5b7f;--gold:#a67c1a;--gold-dim:#b8860b;--border:rgba(166,124,26,.4)}html.theme-day body{background:#f5f2ed!important;color:#2a1748!important}.myst-theme-bar{position:fixed;top:10px;right:10px;z-index:9999}.myst-theme-bar button{background:rgba(42,23,72,.85);color:#d4af37;border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}html.theme-day .myst-theme-bar button{background:#ede8df;color:#2a1748}</style>
 </head>
-<body>
+<body><div class="myst-theme-bar" data-mystica-theme-bar="1"><button type="button" id="themeToggle" aria-label="Cambia tema giorno o notte">☀️ Giorno</button></div><script>(function(){var d=localStorage.getItem('myst_theme')==='day';function a(){document.documentElement.classList.toggle('theme-day',d);document.body.classList.toggle('day-mode',d);document.body.classList.toggle('light-mode',d);var b=document.getElementById('themeToggle');if(b)b.textContent=d?'🌙 Notte':'☀️ Giorno';localStorage.setItem('myst_theme',d?'day':'night');}document.getElementById('themeToggle').addEventListener('click',function(){d=!d;a();});a();})();</script>
 
 <header class="header">
   <a href="./index.html">← Torna all'App</a>
@@ -375,7 +376,7 @@ signalGooglefcPresent();
       <li>Oroscopo e astrologia personalizzata</li>
       <li>I Ching (Libro dei Mutamenti)</li>
       <li>Rune Elder Futhark</li>
-      <li>Numerologia, Geomanzia, Cabala e oltre 25 oracoli</li>
+      <li>Numerologia, Geomanzia, Cabala e decine di altri strumenti e guide</li>
       <li>Contenuti informativi sull'esoterismo e le tradizioni spirituali</li>
     </ul>
     <p>Il servizio è accessibile tramite browser web su smartphone, tablet e PC senza necessità di installazione o registrazione.</p>
@@ -456,7 +457,7 @@ signalGooglefcPresent();
   <!-- 9. Modifiche ai termini -->
   <div class="section-card">
     <h2><span class="num">9</span> Modifiche ai Termini</h2>
-    <p>MYSTICA si riserva il diritto di modificare i presenti Termini di Servizio in qualsiasi momento. Le modifiche saranno pubblicate su questa pagina con aggiornamento della data in calce.</p>
+    <p>MYSTICA si riserva il diritto di modificare i presenti Termini di Servizio in qualsiasi momento. Le modifiche saranno pubblicate su questa pagina con aggiornamento della data in cima a questa pagina.</p>
     <p>L'utilizzo continuato del sito dopo la pubblicazione delle modifiche costituisce accettazione dei nuovi termini. Ti invitiamo a controllare periodicamente questa pagina.</p>
   </div>
 

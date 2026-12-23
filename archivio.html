@@ -40,7 +40,7 @@ signalGooglefcPresent();
 <meta property="og:description" content="Il tuo diario mistico personale: tarocchi, oroscopi, rune, I Ching e numerologia sempre a portata di mano.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mysticaoracoli.it/archivio.html">
-<meta property="og:image" content="https://mysticaoracoli.it/images/icone/home/archivio.webp">
+<meta property="og:image" content="https://mysticaoracoli.it/images/icone/home/archivio.webp?v=406">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="it_IT">
@@ -52,7 +52,7 @@ signalGooglefcPresent();
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Archivio Mistico – Le Tue Letture | MYSTICA">
 <meta name="twitter:description" content="Il tuo diario mistico personale: tarocchi, oroscopi, rune, I Ching e numerologia sempre a portata di mano.">
-<meta name="twitter:image" content="https://mysticaoracoli.it/images/icone/home/archivio.webp">
+<meta name="twitter:image" content="https://mysticaoracoli.it/images/icone/home/archivio.webp?v=406">
 
 <!-- JSON-LD — inizialmente vuoto, rigenerato da updateSEO() -->
 <script type="application/ld+json">
@@ -104,10 +104,10 @@ signalGooglefcPresent();
         },
         {
           "@type": "Question",
-          "name": "L'archivio funziona anche per le funzioni premium?",
+          "name": "L'archivio registra tutte le letture?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sì, l'archivio registra sia le letture gratuite sia quelle avanzate. L'accesso all'archivio stesso resta sempre completamente gratuito."
+            "text": "Sì: registra le letture degli strumenti che usi sul sito, che sono tutti gratuiti. Anche consultare ed esportare l'archivio è gratuito, senza account."
           }
         }
       ]
@@ -432,8 +432,9 @@ html.theme-day .modal-content{background:linear-gradient(145deg,#f5f2ed,#ede8df)
 .btn-premium-buy{width:100%;padding:14px;background:linear-gradient(135deg,#d4af37,#b8860b);color:#0a0514;border:none;border-radius:50px;font-family:'Cinzel',serif;font-size:13px;font-weight:700;letter-spacing:1px;cursor:pointer;margin-top:10px}
 .btn-premium-skip{width:100%;padding:12px;background:transparent;border:1px solid rgba(212,175,55,0.3);color:var(--muted);border-radius:50px;font-family:'Cinzel',serif;font-size:12px;letter-spacing:1px;cursor:pointer;margin-top:10px}
 </style>
+<meta name="google-adsense-account" content="ca-pub-0522720046244970">
 </head>
-<body>
+<body><div hidden aria-hidden="true" data-mystica-legacy-ids="1"><span id="premiumModal"></span><span id="premium-title"></span><span id="premium-text"></span><span id="premium-price"></span><span id="premium-btn"></span><span id="premium-skip"></span></div>
 
 <a href="#main-content" class="skip-link" id="skip-link">Vai al contenuto principale</a>
 <div class="cosmos" aria-hidden="true"></div>
@@ -464,7 +465,7 @@ html.theme-day .modal-content{background:linear-gradient(145deg,#f5f2ed,#ede8df)
   <div class="hero">
     <span class="hero-icon" aria-hidden="true">📿</span>
     <h2 class="hero-title" id="hero-title">Archivio Mistico</h2>
-    <p class="hero-sub" id="hero-sub">Qui riposano tutte le tue letture mistiche. Ogni consultazione è un filo nel tessuto del tuo cammino spirituale — custodito per te.</p>
+    <p class="hero-sub" id="hero-sub">Le letture che hai salvato restano qui, sul tuo dispositivo, come appunti in un cassetto: rileggile quando vuoi e guarda che cosa è cambiato nel frattempo.</p>
   </div>
 
   <!-- Stats (visibili solo se ci sono letture) -->
@@ -558,10 +559,10 @@ html.theme-day .modal-content{background:linear-gradient(145deg,#f5f2ed,#ede8df)
   <!-- Articolo editoriale -->
   <article class="article-section">
     <h2 id="art-title">L'Archivio Mistico: Il Tuo Diario di Bordo Spirituale</h2>
-    <img src="./images/archivio.webp"
-         srcset="./images/archivio.webp 1x"
+    <img src="./images/archivio.webp?v=406"
+         srcset="./images/archivio.webp?v=406 1x"
          id="art-hero"
-         alt=""
+         alt="Archivio — MYSTICA"
          width="640" height="360"
          loading="eager"
          decoding="async">
@@ -637,11 +638,11 @@ html.theme-day .modal-content{background:linear-gradient(145deg,#f5f2ed,#ede8df)
   
     <div class="faq-item" id="faq-5">
       <button class="faq-question" onclick="toggleFAQ(5)" aria-expanded="false">
-        <span>L'archivio funziona anche per le funzioni premium?</span>
+        <span>L'archivio registra tutte le letture?</span>
         <span class="faq-icon">+</span>
       </button>
       <div class="faq-answer" id="faq-ans-5" hidden="">
-        <p>Sì, l'archivio registra sia le letture gratuite sia quelle avanzate. L'accesso e la consultazione dell'archivio stesso restano sempre completamente gratuiti, senza alcuna limitazione.</p>
+        <p>Sì: registra le letture degli strumenti che usi sul sito, che sono tutti gratuiti. Anche consultare ed esportare l'archivio è gratuito, senza account e senza limitazioni.</p>
       </div>
     </div>
   </div>
@@ -694,7 +695,7 @@ const LANG = {
     breadcrumbCurrent: 'Archivio Mistico',
     pageTitle: '📿 Archivio Mistico',
     heroTitle: 'Archivio Mistico',
-    heroSub: 'Qui riposano tutte le tue letture mistiche. Ogni consultazione è un filo nel tessuto del tuo cammino spirituale — custodito per te.',
+    heroSub: "Le letture che hai salvato restano qui, sul tuo dispositivo, come appunti in un cassetto: rileggile quando vuoi e guarda che cosa è cambiato nel frattempo.",
     statLabelTotale: 'Letture totali',
     statLabelTipi: 'Discipline diverse',
     statLabelGiorni: 'Giorni di pratica',
@@ -752,7 +753,7 @@ const LANG = {
         { q: 'Posso esportare o cancellare il mio archivio?', a: 'Sì. Il pulsante "Esporta .txt" genera un file di testo scaricabile con tutte le tue letture. Il pulsante "Svuota archivio" cancella definitivamente lo storico, con una richiesta di conferma per evitare cancellazioni accidentali.' },
         { q: 'Cosa succede se cambio dispositivo o cancello la cache?', a: "Poiché i dati vivono solo nel browser locale, cambiare dispositivo o svuotare la cache comporta la perdita dello storico non esportato. Consigliamo di esportare periodicamente l'archivio." },
         { q: 'Perché conviene tenere un archivio delle proprie consultazioni?', a: 'Rivedere le letture passate aiuta a riconoscere pattern e ricorrenze, offrendo una prospettiva più ampia sul proprio percorso interiore rispetto a una singola consultazione isolata.' },
-        { q: "L'archivio funziona anche per le funzioni premium?", a: "Sì, l'archivio registra sia le letture gratuite sia quelle avanzate. L'accesso all'archivio stesso resta sempre completamente gratuito." }
+        { q: "L'archivio registra tutte le letture?", a: "Sì: registra le letture degli strumenti che usi sul sito, che sono tutti gratuiti. Anche consultare ed esportare l'archivio è gratuito, senza account." }
       ]
     },
     artTitle: "L'Archivio Mistico: Il Tuo Diario di Bordo Spirituale",
@@ -774,7 +775,7 @@ const LANG = {
       { q: 'Posso esportare o cancellare il mio archivio?', a: 'Sì. Il pulsante "Esporta .txt" genera un file di testo scaricabile con tutte le tue letture, utile come diario mistico permanente. Il pulsante "Svuota archivio" cancella definitivamente lo storico dal tuo dispositivo, con una richiesta di conferma per evitare cancellazioni accidentali.' },
       { q: 'Cosa succede se cambio dispositivo o cancello la cache del browser?', a: 'Poiché i dati vivono solo nel browser locale, cambiare dispositivo, disinstallare l\'app o svuotare la cache comporta la perdita dello storico non esportato. Per questo consigliamo di esportare periodicamente l\'archivio se desideri conservarlo a lungo termine.' },
       { q: 'Perché conviene tenere un archivio delle proprie consultazioni esoteriche?', a: 'Rivedere le letture passate aiuta a riconoscere pattern e ricorrenze — carte, segni o simboli che tornano più volte — offrendo una prospettiva più ampia sul proprio percorso interiore rispetto a una singola consultazione isolata nel tempo.' },
-      { q: "L'archivio funziona anche per le funzioni premium?", a: "Sì, l'archivio registra sia le letture gratuite sia quelle avanzate. L'accesso e la consultazione dell'archivio stesso restano sempre completamente gratuiti, senza alcuna limitazione." }
+      { q: "L'archivio registra tutte le letture?", a: "Sì: registra le letture degli strumenti che usi sul sito, che sono tutti gratuiti. Anche consultare ed esportare l'archivio è gratuito, senza account e senza limitazioni." }
     ]
   },
 
@@ -785,7 +786,7 @@ const LANG = {
     breadcrumbCurrent: 'Mystic Archive',
     pageTitle: '📿 Mystic Archive',
     heroTitle: 'Mystic Archive',
-    heroSub: 'This is where all your mystic readings rest. Every consultation is a thread in the fabric of your spiritual journey — kept safe for you.',
+    heroSub: "The readings you saved stay here, on your device, like notes in a drawer: read them again whenever you like and see what has changed in the meantime.",
     statLabelTotale: 'Total readings',
     statLabelTipi: 'Different disciplines',
     statLabelGiorni: 'Days of practice',
@@ -843,7 +844,7 @@ const LANG = {
         { q: 'Can I export or delete my archive?', a: 'Yes. The "Export .txt" button generates a downloadable text file with all your readings. The "Clear archive" button permanently deletes your history, with a confirmation prompt to prevent accidental deletion.' },
         { q: 'What happens if I switch devices or clear my cache?', a: 'Since the data lives only in the local browser, switching devices or clearing the cache means losing any unexported history. We recommend exporting the archive periodically.' },
         { q: 'Why is it worth keeping a record of your consultations?', a: 'Reviewing past readings helps you spot patterns and recurrences, giving you a broader perspective on your inner journey than any single isolated consultation.' },
-        { q: 'Does the archive also track premium features?', a: 'Yes, the archive logs both free readings and the advanced ones. Access to the archive itself always remains completely free.' }
+        { q: 'Does the archive record every reading?', a: 'Yes: it records readings from the tools you use on the site, which are all free. Viewing and exporting your archive is free too, with no account.' }
       ]
     },
     artTitle: 'The Mystic Archive: Your Spiritual Logbook',
@@ -865,7 +866,7 @@ const LANG = {
       { q: 'Can I export or delete my archive?', a: 'Yes. The "Export .txt" button generates a downloadable text file with all your readings, useful as a permanent mystic journal. The "Clear archive" button permanently deletes your history from the device, with a confirmation prompt to prevent accidental deletion.' },
       { q: 'What happens if I switch devices or clear my browser cache?', a: "Since the data lives only in the local browser, switching devices, uninstalling the app or clearing the cache means losing any history you haven't exported. We recommend exporting the archive periodically if you want to keep it long-term." },
       { q: 'Why is it worth keeping a record of your esoteric consultations?', a: 'Reviewing past readings helps you spot patterns and recurrences — cards, signs or symbols that keep coming back — giving you a broader perspective on your inner journey than any single isolated consultation ever could.' },
-      { q: 'Does the archive also track premium features?', a: 'Yes, the archive logs both free readings and the advanced ones. Access to the archive itself always remains completely free, with no restrictions.' }
+      { q: 'Does the archive record every reading?', a: 'Yes: it records readings from the tools you use on the site, which are all free. Viewing and exporting your archive is free too, with no account and no restrictions.' }
     ]
   },
 
@@ -876,7 +877,7 @@ const LANG = {
     breadcrumbCurrent: 'Archivo Místico',
     pageTitle: '📿 Archivo Místico',
     heroTitle: 'Archivo Místico',
-    heroSub: 'Aquí reposan todas tus lecturas místicas. Cada consulta es un hilo en el tejido de tu camino espiritual — guardado para ti.',
+    heroSub: "Las lecturas que guardaste quedan aquí, en tu dispositivo, como notas en un cajón: vuelve a leerlas cuando quieras y mira qué ha cambiado entretanto.",
     statLabelTotale: 'Lecturas totales',
     statLabelTipi: 'Disciplinas distintas',
     statLabelGiorni: 'Días de práctica',
@@ -934,7 +935,7 @@ const LANG = {
         { q: '¿Puedo exportar o borrar mi archivo?', a: 'Sí. El botón "Exportar .txt" genera un archivo de texto descargable con todas tus lecturas. El botón "Vaciar archivo" elimina definitivamente el historial, con una confirmación previa para evitar borrados accidentales.' },
         { q: '¿Qué ocurre si cambio de dispositivo o borro la caché?', a: 'Como los datos viven solo en el navegador local, cambiar de dispositivo o vaciar la caché supone perder el historial no exportado. Recomendamos exportar el archivo periódicamente.' },
         { q: '¿Por qué conviene guardar un registro de las propias consultas?', a: 'Releer las lecturas pasadas ayuda a reconocer patrones y recurrencias, ofreciendo una perspectiva más amplia sobre tu camino interior que una sola consulta aislada.' },
-        { q: '¿El archivo también registra las funciones premium?', a: 'Sí, el archivo registra tanto las lecturas gratuitas como las avanzadas. El acceso al propio archivo siempre es completamente gratuito.' }
+        { q: '¿El archivo registra todas las lecturas?', a: 'Sí: registra las lecturas de las herramientas que usas en el sitio, que son todas gratuitas. Consultar y exportar tu archivo también es gratuito, sin cuenta.' }
       ]
     },
     artTitle: 'El Archivo Místico: Tu Diario de a Bordo Espiritual',
@@ -956,7 +957,7 @@ const LANG = {
       { q: '¿Puedo exportar o borrar mi archivo?', a: 'Sí. El botón "Exportar .txt" genera un archivo de texto descargable con todas tus lecturas, útil como diario místico permanente. El botón "Vaciar archivo" elimina definitivamente el historial de tu dispositivo, con una confirmación previa para evitar borrados accidentales.' },
       { q: '¿Qué ocurre si cambio de dispositivo o borro la caché del navegador?', a: 'Como los datos viven solo en el navegador local, cambiar de dispositivo, desinstalar la app o vaciar la caché supone perder el historial no exportado. Por eso recomendamos exportar el archivo periódicamente si quieres conservarlo a largo plazo.' },
       { q: '¿Por qué conviene guardar un registro de las propias consultas esotéricas?', a: 'Releer las lecturas pasadas ayuda a reconocer patrones y recurrencias — cartas, signos o símbolos que se repiten — ofreciendo una perspectiva más amplia sobre tu camino interior que una sola consulta aislada.' },
-      { q: '¿El archivo también registra las funciones premium?', a: 'Sí, el archivo registra tanto las lecturas gratuitas como las avanzadas. El acceso y la consulta del propio archivo siempre son completamente gratuitos, sin ninguna limitación.' }
+      { q: '¿El archivo registra todas las lecturas?', a: 'Sí: registra las lecturas de las herramientas que usas en el sitio, que son todas gratuitas. Consultar y exportar tu archivo también es gratuito, sin cuenta y sin limitaciones.' }
     ]
   }
 };

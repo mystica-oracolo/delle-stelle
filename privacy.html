@@ -105,8 +105,9 @@ signalGooglefcPresent();
 <meta property="og:image" content="https://mysticaoracoli.it/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<style>html.theme-day{--bg:#f5f2ed;--card:#ede8df;--purple:#6b5b7f;--text:#2a1748;--muted:#6b5b7f;--gold:#a67c1a;--gold-dim:#b8860b;--border:rgba(166,124,26,.4)}html.theme-day body{background:#f5f2ed!important;color:#2a1748!important}.myst-theme-bar{position:fixed;top:10px;right:10px;z-index:9999}.myst-theme-bar button{background:rgba(42,23,72,.85);color:#d4af37;border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}html.theme-day .myst-theme-bar button{background:#ede8df;color:#2a1748}</style>
 </head>
-<body>
+<body id="top"><div class="myst-theme-bar" data-mystica-theme-bar="1"><button type="button" id="themeToggle" aria-label="Cambia tema giorno o notte">☀️ Giorno</button></div><script>(function(){var d=localStorage.getItem('myst_theme')==='day';function a(){document.documentElement.classList.toggle('theme-day',d);document.body.classList.toggle('day-mode',d);document.body.classList.toggle('light-mode',d);var b=document.getElementById('themeToggle');if(b)b.textContent=d?'🌙 Notte':'☀️ Giorno';localStorage.setItem('myst_theme',d?'day':'night');}document.getElementById('themeToggle').addEventListener('click',function(){d=!d;a();});a();})();</script>
 
 <header>
   <div class="logo"><a href="https://mysticaoracoli.it/">✦ MYSTICA ✦</a></div>
@@ -128,7 +129,7 @@ signalGooglefcPresent();
   </div>
 
   <div class="highlight-box">
-    <p>📋 <strong>In sintesi:</strong> MYSTICA salva i tuoi dati (nome, data di nascita, letture) <strong>esclusivamente sul tuo dispositivo</strong>, tramite localStorage. Non vengono mai inviati a server esterni. Con il tuo consenso opzionale vengono attivate statistiche anonime tramite Google Analytics per migliorare l'app.</p>
+    <p>📋 <strong>In sintesi:</strong> MYSTICA salva i tuoi dati (nome, data di nascita, letture) <strong>esclusivamente sul tuo dispositivo</strong>, tramite localStorage. Questi dati del profilo non vengono inviati a server di MYSTICA. Solo con il tuo consenso possono attivarsi statistiche anonime (Google Analytics) e pubblicità (Google AdSense), come spiegato nella sezione 3.</p>
   </div>
 
   <nav class="toc">

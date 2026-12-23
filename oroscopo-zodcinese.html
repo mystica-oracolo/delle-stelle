@@ -173,8 +173,9 @@ footer a{color:var(--gold);text-decoration:none}
   .hero-hanzi{font-size:52px}
 }
 </style>
+<style>html.theme-day{--bg:#f5f2ed;--card:#ede8df;--purple:#6b5b7f;--text:#2a1748;--muted:#6b5b7f;--gold:#a67c1a;--gold-dim:#b8860b;--border:rgba(166,124,26,.4)}html.theme-day body{background:#f5f2ed!important;color:#2a1748!important}.myst-theme-bar{position:fixed;top:10px;right:10px;z-index:9999}.myst-theme-bar button{background:rgba(42,23,72,.85);color:#d4af37;border:1px solid rgba(212,175,55,.5);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer}html.theme-day .myst-theme-bar button{background:#ede8df;color:#2a1748}</style>
 </head>
-<body>
+<body><div class="myst-theme-bar" data-mystica-theme-bar="1"><button type="button" id="themeToggle" aria-label="Cambia tema giorno o notte">☀️ Giorno</button></div><script>(function(){var d=localStorage.getItem('myst_theme')==='day';function a(){document.documentElement.classList.toggle('theme-day',d);document.body.classList.toggle('day-mode',d);document.body.classList.toggle('light-mode',d);var b=document.getElementById('themeToggle');if(b)b.textContent=d?'🌙 Notte':'☀️ Giorno';localStorage.setItem('myst_theme',d?'day':'night');}document.getElementById('themeToggle').addEventListener('click',function(){d=!d;a();});a();})();</script>
 
 <header>
   <div class="logo"><a href="./">✦ MYSTICA ✦</a></div>
@@ -192,7 +193,7 @@ footer a{color:var(--gold);text-decoration:none}
   <div class="hero">
     <span class="hero-hanzi">生肖</span>
     <h1>Zodiaco Cinese</h1>
-    <p class="hero-sub">Inserisci l'anno di nascita e scopri il tuo animale totemico orientale — carattere, colori fortunati, oggetto magico e compatibilità tra i 12 animali dello Shengxiao.</p>
+    <p class="hero-sub">Inserisci l&#x27;anno di nascita e scopri il tuo animale dello shengxiao: carattere secondo la tradizione, colori associati, oggetto simbolico e affinità con gli altri undici animali.</p>
     <span class="hero-badge">✦ CICLO DEI 12 ANIMALI ✦</span>
   </div>
 
@@ -210,7 +211,7 @@ footer a{color:var(--gold);text-decoration:none}
   <div id="result">
     <div class="result-card">
       <div class="result-img-wrap">
-        <img loading="lazy" decoding="async" id="resImg" src="" alt="">
+        <img loading="lazy" decoding="async" id="resImg" src="" alt="MYSTICA — MYSTICA">
         <div class="result-title" id="resNome"></div>
         <div class="result-hanzi" id="resHanzi"></div>
         <div class="result-year-tag" id="resYearTag"></div>
@@ -295,39 +296,39 @@ footer a{color:var(--gold);text-decoration:none}
 
   <!-- INFO BOX -->
   <div class="info-box">
-    <p>⚠️ <strong>Nota sul Capodanno Cinese:</strong> Il ciclo zodiacale cinese inizia con il Capodanno lunare, che cade tra fine gennaio e metà febbraio — non il 1° gennaio. Se sei nato prima del Capodanno cinese del tuo anno, il tuo animale potrebbe essere quello dell'anno precedente.</p>
-    <p>Per un calcolo preciso considera la data esatta del Capodanno cinese del tuo anno di nascita. Il 2026, ad esempio, inizia il 17 febbraio con l'Anno del Cavallo di Fuoco.</p>
+    <p>⚠️ <strong>Nota sul Capodanno cinese:</strong> l'anno zodiacale non comincia il 1° gennaio, ma al Capodanno lunare, che cade tra il 21 gennaio e il 20 febbraio. Se sei nato prima del Capodanno del tuo anno, il tuo animale è ancora quello dell'anno precedente.</p>
+    <p>Esempio concreto: chi è nato il 5 febbraio 2024 è Coniglio, non Drago, perché il Capodanno 2024 cadeva il 10 febbraio. Il 2026 invece comincia il 17 febbraio, con l&#x27;anno del Cavallo di Fuoco.</p>
   </div>
 
   <!-- ARTICOLO -->
   <article class="article-section" style="margin-bottom:36px">
-    <div class="section-title">📜 Storia e Significato dello Zodiaco Cinese</div>
-    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">Il Shengxiao (生肖), il ciclo dei 12 animali che oggi conosciamo come "zodiaco cinese", nasce dall'incontro tra osservazione astronomica e mitologia. Le prime attestazioni scritte risalgono al periodo degli Stati Combattenti (V-III secolo a.C.), quando il ciclo sessagesimale — usato in Cina per contare anni, mesi e giorni fin dalla dinastia Shang — venne progressivamente associato a dodici animali simbolici, ciascuno legato a un anno del ciclo lunare.</p>
-    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">La leggenda più raccontata attribuisce l'ordine dei 12 animali a una gara voluta dall'Imperatore di Giada: il Topo arrivò primo grazie all'astuzia, salendo sul dorso del Bue paziente e superandolo solo all'ultimo istante — motivo per cui, nella tradizione popolare, Topo e Bue sono anche simbolo di alleanze inattese. Il Gatto, assente dal ciclo, sarebbe stato ingannato dal Topo sull'orario della gara: da qui nascerebbe la storica rivalità tra i due animali in molte fiabe cinesi.</p>
-    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">A differenza dell'astrologia occidentale, che assegna un segno in base al mese di nascita, il sistema cinese lega l'animale all'intero <strong>anno lunisolare</strong>: ogni anno viene inoltre combinato con uno dei cinque elementi (Legno, Fuoco, Terra, Metallo, Acqua) e con la polarità Yin o Yang, generando un ciclo completo che si ripete esattamente ogni 60 anni — non ogni 12. Due persone "Cavallo" nate a 12 anni di distanza condividono l'animale, ma non necessariamente lo stesso elemento, e quindi — secondo la tradizione — non lo stesso carattere di fondo.</p>
-    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9">Un dettaglio che sorprende molti occidentali: il capodanno cinese non cade mai il 1° gennaio, ma alla prima Luna nuova dopo il solstizio d'inverno, tra il 21 gennaio e il 20 febbraio. Chi nasce in quella finestra dovrebbe sempre verificare la data esatta del capodanno del proprio anno di nascita, perché il suo animale zodiacale potrebbe appartenere ancora al ciclo dell'anno precedente.</p>
+    <div class="section-title">📜 Storia e significato dello zodiaco cinese</div>
+    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">Lo shengxiao è il ciclo dei dodici animali con cui la cultura cinese, da secoli, ordina gli anni e racconta le persone. A differenza dello zodiaco occidentale, che dipende dal mese di nascita, qui conta l&#x27;intero anno lunisolare: tutti i nati in quell&#x27;anno condividono lo stesso animale, dal Topo al Maiale. Riferimenti ai dodici animali compaiono già in testi del periodo degli Stati Combattenti (V–III secolo a.C.), intrecciati con il calendario tradizionale che regolava agricoltura, feste e ricorrenze di famiglia. In Cina chiedere «di che animale sei?» è un modo gentile per chiedere l&#x27;età e, insieme, per collocarti in una storia condivisa.</p>
+    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">L&#x27;ordine degli animali si racconta con la leggenda della gara indetta dall&#x27;Imperatore di Giada: gli animali dovevano attraversare un fiume e presentarsi al suo cospetto. Il Topo, furbo, si fece trasportare sul dorso del Bue paziente e balzò a terra per primo; il Maiale arrivò ultimo, distratto lungo la strada. Il Gatto, assente dal ciclo, sarebbe stato ingannato dal Topo sull&#x27;orario della gara: da qui la loro rivalità nelle fiabe. È un racconto popolare, non un documento storico, ma spiega bene il carattere attribuito a ciascun animale e perché in Vietnam il quarto segno è il Gatto invece del Coniglio.</p>
+    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9;margin-bottom:14px">L&#x27;animale da solo è però solo metà del ritratto. Ogni anno porta anche uno dei cinque elementi — Legno, Fuoco, Terra, Metallo, Acqua — e una polarità yin o yang: combinando dodici animali e cinque elementi si ottiene il ciclo completo di sessant&#x27;anni. Il 2026, per esempio, è Cavallo di Fuoco, combinazione che ritorna solo nel 2086; un Cavallo di Legno del 2014 viene descritto dalla tradizione con un temperamento più riflessivo e collaborativo. Due persone dello stesso animale ma di elementi diversi condividono la «specie», non necessariamente il carattere.</p>
+    <p style="font-size:14.5px;line-height:1.8;color:var(--text);opacity:.9">Il dettaglio che sorprende molti occidentali è la data di inizio: il Capodanno cinese cade alla luna nuova che apre il primo mese del calendario lunisolare, tra il 21 gennaio e il 20 febbraio, e cambia ogni anno. Chi nasce in quella finestra deve verificare la data esatta del Capodanno del proprio anno, perché potrebbe appartenere ancora all&#x27;animale precedente. E un&#x27;ultima onestà: le descrizioni degli animali sono ritratti tradizionali, non misure della personalità. Usale come spunto per confrontarti con familiari e amici — un tratto in cui ti riconosci, uno che ti sembra lontanissimo — e lascia che sia la conversazione a dire il resto.</p>
   </article>
 
   <!-- FAQ -->
   <section class="faq-section" style="margin-bottom:36px">
-    <div class="section-title">❓ Domande Frequenti sullo Zodiaco Cinese</div>
+    <div class="section-title">❓ Domande frequenti sullo zodiaco cinese</div>
     <div class="info-box" style="margin-bottom:10px">
-      <p><strong>Come si calcola il proprio segno zodiacale cinese?</strong><br>Dall'anno di nascita, secondo il ciclo dei 12 animali. L'unica attenzione riguarda chi nasce a gennaio o all'inizio di febbraio: va verificata la data esatta del capodanno lunare di quell'anno.</p>
+      <p><strong>Come si calcola il proprio segno cinese?</strong><br>Dall&#x27;anno lunisolare di nascita: si cerca l&#x27;animale corrispondente nel ciclo di dodici. L&#x27;unica trappola è il Capodanno lunare: chi nasce tra il 1° gennaio e il Capodanno del proprio anno appartiene all&#x27;animale precedente. Nato il 20 gennaio 2023, per esempio, sei ancora Tigre, perché il Capodanno 2023 cadeva il 22 gennaio.</p>
     </div>
     <div class="info-box" style="margin-bottom:10px">
-      <p><strong>Perché il capodanno cinese cambia data ogni anno?</strong><br>Il calendario cinese tradizionale è lunisolare: i mesi seguono le fasi della Luna e il capodanno cade sempre alla prima Luna nuova dopo il solstizio d'inverno.</p>
+      <p><strong>Perché il Capodanno cinese cambia data ogni anno?</strong><br>Perché il calendario tradizionale cinese è lunisolare: i mesi seguono le fasi della Luna, ma vengono riallineati alle stagioni solari con mesi intercalari. Il Capodanno cade così alla luna nuova che apre il primo mese, tra il 21 gennaio e il 20 febbraio, in una data diversa ogni anno.</p>
     </div>
     <div class="info-box" style="margin-bottom:10px">
-      <p><strong>Cos'è il ciclo dei 60 anni e i cinque elementi?</strong><br>I 12 animali si combinano con i cinque elementi (Legno, Fuoco, Terra, Metallo, Acqua) e con la polarità Yin-Yang, generando un ciclo completo di 60 anni prima che la stessa combinazione esatta si ripeta.</p>
+      <p><strong>Cos&#x27;è il ciclo dei sessant&#x27;anni?</strong><br>È la combinazione completa di dodici animali e cinque elementi, con polarità yin e yang alternate: la stessa coppia animale-elemento si ripete solo dopo sessant&#x27;anni. Il Cavallo di Fuoco del 2026, per esempio, tornerà nel 2086. Nella tradizione il sessantesimo compleanno è una festa speciale proprio perché si chiude un ciclo intero.</p>
     </div>
     <div class="info-box" style="margin-bottom:10px">
-      <p><strong>Il segno cinese ha anche un aspetto Yin o Yang?</strong><br>Sì: Topo, Tigre, Drago, Cavallo, Scimmia e Cane sono Yang; Bue, Coniglio, Serpente, Capra, Gallo e Maiale sono Yin. La polarità si alterna regolarmente lungo il ciclo.</p>
+      <p><strong>Il segno cinese ha anche un aspetto yin o yang?</strong><br>Sì, la polarità si alterna lungo il ciclo: Topo, Tigre, Drago, Cavallo, Scimmia e Cane sono yang; Bue, Coniglio, Serpente, Capra, Gallo e Maiale sono yin. Nella lettura tradizionale lo yang indica un&#x27;energia più estroversa e attiva, lo yin una più ricettiva e riflessiva: sono sfumature simboliche, non tratti misurati.</p>
     </div>
     <div class="info-box" style="margin-bottom:10px">
-      <p><strong>Qual è l'origine della leggenda dei 12 animali?</strong><br>La gara voluta dall'Imperatore di Giada: il Topo arrivò primo con l'astuzia, il Gatto rimase escluso perché ingannato sull'orario — da qui la loro rivalità nelle fiabe cinesi.</p>
+      <p><strong>Qual è l&#x27;origine della leggenda dei dodici animali?</strong><br>La gara voluta dall&#x27;Imperatore di Giada: il Topo arrivò primo con l&#x27;astuzia, facendosi trasportare dal Bue; il Gatto rimase escluso perché ingannato sull&#x27;orario, e da lì nascerebbe la loro rivalità nelle fiabe. È una leggenda popolare che spiega l&#x27;ordine degli animali, mentre le attestazioni storiche del ciclo risalgono a più di duemila anni fa.</p>
     </div>
     <div class="info-box">
-      <p><strong>Zodiaco cinese e occidentale si possono usare insieme?</strong><br>Sì, sono due sistemi indipendenti e complementari: uno segue il Sole e i mesi, l'altro la Luna e i cicli di 12 anni. Molti li leggono insieme, non in contraddizione.</p>
+      <p><strong>Zodiaco cinese e occidentale si possono usare insieme?</strong><br>Sì, sono due sistemi indipendenti: uno segue il Sole e i mesi, l&#x27;altro gli anni lunisolari. Molti li leggono insieme come due ritratti diversi della stessa persona — per esempio un Leone impulsivo con animale Coniglio prudente — e si chiedono in quali contesti emerge l&#x27;uno o l&#x27;altro. È un gioco culturale: nessuno dei due sistemi ha basi scientifiche dimostrate.</p>
     </div>
   </section>
 

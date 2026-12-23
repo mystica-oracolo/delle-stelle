@@ -2,7 +2,7 @@
 // MYSTICA ORACOLI — Service Worker
 // Versione cache: incrementa questo valore ad ogni deploy
 // ============================================================
-const CACHE_NAME = 'mystica-v405';
+const CACHE_NAME = 'mystica-v406';
 
 // File da mettere in cache per il funzionamento offline
 const URLS_TO_CACHE = [
@@ -85,22 +85,21 @@ const URLS_TO_CACHE = [
   './commenti.js',
   './consulente.js',
   './auth.js',
-  './premium.js',
   './mystica.css',
   // ── Icone home ──
-  './images/icone/home/astrologia-avanzata.webp',
-  './images/icone/home/cartomanzia.webp',
-  './images/icone/home/lenormand.webp',
-  './images/icone/home/oracolo-angeli.webp',
-  './images/icone/home/oracolo-celti.webp',
-  './images/icone/home/specchio-nero.webp',
-  './images/icone/home/cromomanzia.webp',
-  './images/icone/home/meditazione.webp',
-  './images/icone/home/pranayama.webp',
-  './images/icone/home/ipnosi.webp',
-  './images/icone/home/eft-tapping.webp',
+  './images/icone/home/astrologia-avanzata.webp?v=406',
+  './images/icone/home/cartomanzia.webp?v=406',
+  './images/icone/home/lenormand.webp?v=406',
+  './images/icone/home/oracolo-angeli.webp?v=406',
+  './images/icone/home/oracolo-celti.webp?v=406',
+  './images/icone/home/specchio-nero.webp?v=406',
+  './images/icone/home/cromomanzia.webp?v=406',
+  './images/icone/home/meditazione.webp?v=406',
+  './images/icone/home/pranayama.webp?v=406',
+  './images/icone/home/ipnosi.webp?v=406',
+  './images/icone/home/eft-tapping.webp?v=406',
   './images/icone/home/sincronicita.webp',
-  './images/icone/home/voodoo-hoodoo.webp'
+  './images/icone/home/voodoo-hoodoo.webp?v=406'
 ];
 
 // ── INSTALL ──────────────────────────────────────────────────
@@ -109,7 +108,7 @@ const URLS_TO_CACHE = [
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(URLS_TO_CACHE))
+      .then(cache => Promise.allSettled(URLS_TO_CACHE.map(u => cache.add(u))))
       .then(() => self.skipWaiting()) // ← attivazione immediata
   );
 });
@@ -152,7 +151,7 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // auth.js, premium.js e profilo-mistico.html: network first, fallback cache.
+  // auth.js e profilo-mistico.html: network first, fallback cache.
   // Sono i file che gestiscono login, pagamento Premium e salvataggio profilo:
   // un utente non deve MAI restare bloccato su una versione vecchia dopo un
   // tuo aggiornamento (stesso motivo per cui index.html è già network first).
