@@ -634,7 +634,7 @@ img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!importan
     <!-- ARTICOLO EDITORIALE -->
     <article class="article-section">
       <h2 id="art-title"></h2>
-      <img src="./images/icone/home/community-commenti.webp?v=409"
+      <img src="./images/icone/home/community-commenti.webp?v=410"
            id="art-hero"
            class="article-hero"
            alt="Community Commenti — MYSTICA"
@@ -694,7 +694,6 @@ img[style*="max-height"]{height:auto;aspect-ratio:16/10;max-height:none!importan
   </main>
 </div><!-- fine #app -->
 
-<script src="./auth.js"></script>
 <script>
 /* ═══════════════════════════════════════════════
    COMMUNITY.HTML — Firebase lazy (solo questa pagina)
@@ -1126,7 +1125,7 @@ async function _initFirebase() {
     console.error('Firebase init error:', e);
     _fbInitDone = false; // permetti retry
     document.getElementById('fb-loading').innerHTML =
-      '<div style="color:var(--muted);font-size:13px;font-family:Cinzel,serif">La community non è raggiungibile in questo momento. Riprova tra poco.<br><button onclick="_initFirebase()" style="margin-top:10px;background:rgba(212,175,55,0.1);border:1px solid var(--gold);color:var(--gold);padding:8px 18px;border-radius:10px;font-family:Cinzel,serif;font-size:11px;cursor:pointer">Riprova</button></div>';
+      '<div style="color:var(--muted);font-size:13px;font-family:Cinzel,serif">'+({it:'La community non è raggiungibile in questo momento. Riprova tra poco.',en:'The community cannot be reached right now. Please try again shortly.',es:'La comunidad no está disponible en este momento. Inténtalo de nuevo en un momento.'}[currentLang]||'La community non è raggiungibile in questo momento. Riprova tra poco.')+'<br><button onclick="_initFirebase()" style="margin-top:10px;background:rgba(212,175,55,0.1);border:1px solid var(--gold);color:var(--gold);padding:8px 18px;border-radius:10px;font-family:Cinzel,serif;font-size:11px;cursor:pointer">'+({it:'Riprova',en:'Try again',es:'Reintentar'}[currentLang]||'Riprova')+'</button></div>';
   }
 }
 
@@ -1662,6 +1661,6 @@ document.addEventListener('DOMContentLoaded', () => {
 <a href="./index.html">Home</a> · <a href="./enciclopedia.html">Catalogo strumenti</a> · <a href="./oroscopo.html">Oroscopo</a> · <a href="./about.html">Chi siamo</a> · <a href="./contatti.html">Contatti</a> · <a href="./privacy.html">Privacy</a> · <a href="./termini.html">Termini</a>
 <div style="opacity:.75">A cura della redazione MYSTICA · Ultimo aggiornamento: dicembre 2026 · Contenuti di intrattenimento e riflessione personale</div>
 </nav>
-<script src="./i18n-extra.js?v=409" defer></script>
+<script src="./i18n-extra.js?v=410" defer></script>
 </body>
 </html>
