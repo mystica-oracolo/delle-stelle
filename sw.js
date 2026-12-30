@@ -2,7 +2,7 @@
 // MYSTICA ORACOLI — Service Worker
 // Versione cache: incrementa questo valore ad ogni deploy
 // ============================================================
-const CACHE_NAME = 'mystica-v421';
+const CACHE_NAME = 'mystica-v422';
 
 // File da mettere in cache per il funzionamento offline
 const URLS_TO_CACHE = [
@@ -76,6 +76,7 @@ const URLS_TO_CACHE = [
   // ── Archivio & Community ──
   './archivio.html',
   './blog.html',
+  './blog-oroscopo-bilancia-venere-equilibrio.html',
   './blog-oroscopo-vergine-astrea-spica.html',
   './blog-oroscopo-leone-sole-apollo.html',
   './blog-oroscopo-cancro-luna-tre-dee.html',
