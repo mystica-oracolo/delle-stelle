@@ -2,12 +2,14 @@
 // MYSTICA ORACOLI — Service Worker
 // Versione cache: incrementa questo valore ad ogni deploy
 // ============================================================
-const CACHE_NAME = 'mystica-v422';
+const CACHE_NAME = 'mystica-v423';
 
 // File da mettere in cache per il funzionamento offline
 const URLS_TO_CACHE = [
   './',
   './index.html',
+  './metodo-fonti.html',
+  './blog.html',
   './manifest.json',
   './i18n-extra.js',
   './mystica-themes.css',

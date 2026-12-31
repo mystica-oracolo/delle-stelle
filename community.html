@@ -500,7 +500,7 @@ img[style*="max-height"]{height:auto;aspect-ratio:4/5;max-height:none!important;
     <!-- LOADING FIREBASE -->
     <div id="fb-loading">
       <div class="ld-ring"></div>
-      <span id="fb-loading-text">Connessione alla sfera mistica...</span>
+      <span id="fb-loading-text">Caricamento dei messaggi della community…</span>
     </div>
 
     <!-- ══════════ TAB COMMUNITY ══════════ -->
@@ -555,7 +555,7 @@ img[style*="max-height"]{height:auto;aspect-ratio:4/5;max-height:none!important;
       <div id="commenti-lista">
         <div style="text-align:center;padding:30px;color:var(--muted);font-size:14px">
           <div style="font-size:32px;margin-bottom:8px">🔮</div>
-          <span id="comm-waiting-text">In attesa della connessione...</span>
+          <span id="comm-waiting-text">I messaggi più recenti appariranno qui tra pochi secondi. Intanto puoi scrivere il tuo: bastano poche righe e una domanda concreta.</span>
         </div>
       </div>
 
@@ -568,7 +568,7 @@ img[style*="max-height"]{height:auto;aspect-ratio:4/5;max-height:none!important;
       <div class="card gold-border" id="rec-media-card" style="text-align:center;padding:20px 16px">
         <div id="rec-media-numero" style="font-size:52px;font-family:'Cinzel Decorative',serif;color:var(--gold);line-height:1">—</div>
         <div id="rec-media-stelle" style="font-size:24px;margin:6px 0">☆☆☆☆☆</div>
-        <div id="rec-media-count" style="font-size:12px;color:var(--muted)">Nessuna recensione ancora</div>
+        <div id="rec-media-count" style="font-size:12px;color:var(--muted)">Le recensioni dei lettori appariranno qui. Se MYSTICA ti è stata utile, la tua può aiutare chi arriva per la prima volta.</div>
         <div id="rec-barre" style="margin-top:14px;text-align:left"></div>
       </div>
 
@@ -606,7 +606,7 @@ img[style*="max-height"]{height:auto;aspect-ratio:4/5;max-height:none!important;
       <div id="recensioni-lista">
         <div style="text-align:center;padding:30px;color:var(--muted);font-size:14px">
           <div style="font-size:32px;margin-bottom:8px">⭐</div>
-          <span id="rec-waiting-text">In attesa della connessione...</span>
+          <span id="rec-waiting-text">I messaggi più recenti appariranno qui tra pochi secondi. Intanto puoi scrivere il tuo: bastano poche righe e una domanda concreta.</span>
         </div>
       </div>
 
@@ -743,14 +743,14 @@ const LANG = {
     headerTitle: '✨ Community', back: '← Torna',
     heroTitle: '✨ Community & Recensioni', heroSubtitle: "Racconta un sogno, una carta che ti ha colpito o lascia una recensione: qui si chiacchiera con rispetto, senza dover convincere nessuno.",
     tabCommunity: '💬 Community', tabReviews: '⭐ Recensioni',
-    loadingText: 'Connessione alla sfera mistica...',
-    commWaiting: 'In attesa della connessione...', recWaiting: 'In attesa della connessione...',
+    loadingText: 'Caricamento dei messaggi della community…',
+    commWaiting: 'I messaggi più recenti appariranno qui tra pochi secondi. Intanto puoi scrivere il tuo: bastano poche righe e una domanda concreta.', recWaiting: 'I messaggi più recenti appariranno qui tra pochi secondi. Intanto puoi scrivere il tuo: bastano poche righe e una domanda concreta.',
     commFormTitle: '✍️ Lascia un messaggio', labelNome: 'Il tuo nome *', labelTopic: 'Argomento', labelMessaggio: 'Il tuo messaggio *',
     topics: { generale:'🔮 Generale', tarocchi:'🃏 Tarocchi', astrologia:'🌙 Astrologia', sogni:'😴 Sogni & Visioni', rune:'ᚱ Rune', chakra:'🕉️ Chakra & Energia', wicca:'🌿 Wicca & Magia', iching:'☯️ I Ching', numerologia:'🔢 Numerologia', esperienze:'✨ Esperienze Mistiche' },
     filters: { tutti:'Tutti', tarocchi:'🃏 Tarocchi', astrologia:'🌙 Astri', sogni:'😴 Sogni', esperienze:'✨ Esperienze', wicca:'🌿 Wicca', generale:'🔮 Generale' },
     btnInvia: '🔮 Invia Messaggio',
     recFormTitle: '⭐ Scrivi una recensione', labelNomeRec: 'Il tuo nome *', labelVoto: 'Valutazione *', stelleHint: 'Tocca le stelle', labelCommento: 'Commento (opzionale)', btnPubblica: '⭐ Pubblica Recensione',
-    mediaNessuna: 'Nessuna recensione ancora',
+    mediaNessuna: 'Le recensioni dei lettori appariranno qui. Se MYSTICA ti è stata utile, la tua può aiutare chi arriva per la prima volta.',
     stelleLabel: ['','⭐ Pessima','⭐⭐ Scarsa','⭐⭐⭐ Nella media','⭐⭐⭐⭐ Buona','⭐⭐⭐⭐⭐ Eccellente!'],
     ctaExplore: '🔍 Scopri le Altre Categorie',
     shareTitle: 'MYSTICA Oracoli', shareText: 'Unisciti alla community di MYSTICA Oracoli: condividi esperienze e leggi le recensioni!', shareCopy: '🔗 Copia Link', shareCopied: '✓ Copiato!', shareLabel: '📤 Condividi',
@@ -1496,7 +1496,7 @@ function _renderRecensioni() {
   if (!lista) return;
   const approvate = _recensioniTutte.filter(r=>r.approvato!==false);
   if (approvate.length===0) {
-    const noRec = { it:'Nessuna recensione ancora. Sii il primo!', en:'No reviews yet. Be the first!', es:'Todavía no hay reseñas. ¡Sé el primero!' }[currentLang] || 'Nessuna recensione ancora. Sii il primo!';
+    const noRec = { it:'Le recensioni dei lettori appariranno qui. Se MYSTICA ti è stata utile, la tua può aiutare chi arriva per la prima volta.. Sii il primo!', en:'No reviews yet. Be the first!', es:'Todavía no hay reseñas. ¡Sé el primero!' }[currentLang] || 'Le recensioni dei lettori appariranno qui. Se MYSTICA ti è stata utile, la tua può aiutare chi arriva per la prima volta.. Sii il primo!';
     lista.innerHTML='<div style="text-align:center;padding:30px;color:var(--muted);font-size:14px"><div style="font-size:32px;margin-bottom:8px">⭐</div>'+noRec+'</div>';
     return;
   }
@@ -1525,7 +1525,7 @@ function _renderMedia() {
   if (n===0) {
     elN.textContent='—';
     if (elS) elS.textContent='☆☆☆☆☆';
-    if (elC) elC.textContent = LANG[currentLang].mediaNessuna || 'Nessuna recensione ancora';
+    if (elC) elC.textContent = LANG[currentLang].mediaNessuna || 'Le recensioni dei lettori appariranno qui. Se MYSTICA ti è stata utile, la tua può aiutare chi arriva per la prima volta.';
     if (elB) elB.innerHTML='';
     return;
   }
